@@ -1,0 +1,442 @@
+{
+  "project": "ZODIAC / SPILLWAY",
+  "generator": "ADVANTAGE tools/assets (propgeo/proppaint/propkit)",
+  "units": "metres",
+  "convention": "Blender Z-up, origin at centre of ground footprint, front faces -Y; GLB exported Y-up (glTF)",
+  "props": [
+    {
+      "id": "relay_cabinet_a",
+      "description": "Relay / protection cabinet RZ-14 (110 kV feeder 2).",
+      "files": {
+        "blend": "relay_cabinet_a/relay_cabinet_a.blend",
+        "glb": "relay_cabinet_a/relay_cabinet_a.glb",
+        "textures": [
+          "relay_cabinet_a/textures/relay_cabinet_a_albedo.png",
+          "relay_cabinet_a/textures/relay_cabinet_a_normal.png",
+          "relay_cabinet_a/textures/relay_cabinet_a_orm.png"
+        ],
+        "preview": "relay_cabinet_a/preview.png",
+        "preview_detail": "relay_cabinet_a/preview_detail.png",
+        "uv_layout": "relay_cabinet_a/uv_layout.png",
+        "mesh_source": "relay_cabinet_a/mesh.json"
+      },
+      "dimensions_m": {
+        "width_x_m": 0.83,
+        "depth_y_m": 0.661,
+        "height_z_m": 2.131
+      },
+      "bounds_note": "from exported GLB bounds, glTF axes mapped back: width=x, depth=glTF z, height=glTF y",
+      "triangles": 4124,
+      "vertices": 4919,
+      "objects": [
+        "door",
+        "body",
+        "plinth",
+        "lid",
+        "nameplate",
+        "meters",
+        "lamps",
+        "switches",
+        "louvres",
+        "hinges",
+        "handle",
+        "tag",
+        "roof"
+      ],
+      "texture_sizes_px": {
+        "albedo": [
+          1024,
+          1024
+        ],
+        "normal": [
+          1024,
+          1024
+        ],
+        "orm": [
+          1024,
+          1024
+        ]
+      },
+      "texture_channels": {
+        "albedo": "sRGB",
+        "normal": "OpenGL tangent-space (+Y up)",
+        "orm": "R=AO G=roughness B=metallic"
+      },
+      "uv_overlap_check": {
+        "result": "PASS",
+        "overlapping_pixels": 0,
+        "overlap_fraction": 0.0
+      },
+      "texel_density_px_per_m_1024": {
+        "p10": 82.8,
+        "median": 227.6,
+        "p90": 529.5
+      },
+      "uv_stretch_ratio_area_weighted": {
+        "median": 1.001,
+        "p95": 1.011
+      },
+      "intended_use": "Hero prop for the control building and switchyard relay rooms. Interactable searchable container (electronics/wiring salvage); also solid cover. Reuse with per-instance wear variants.",
+      "maturity": "reference asset"
+    },
+    {
+      "id": "control_desk_a",
+      "description": "Unit 3 generator control console with mimic diagram.",
+      "files": {
+        "blend": "control_desk_a/control_desk_a.blend",
+        "glb": "control_desk_a/control_desk_a.glb",
+        "textures": [
+          "control_desk_a/textures/control_desk_a_albedo.png",
+          "control_desk_a/textures/control_desk_a_normal.png",
+          "control_desk_a/textures/control_desk_a_orm.png"
+        ],
+        "preview": "control_desk_a/preview.png",
+        "preview_detail": "control_desk_a/preview_detail.png",
+        "uv_layout": "control_desk_a/uv_layout.png",
+        "mesh_source": "control_desk_a/mesh.json"
+      },
+      "dimensions_m": {
+        "width_x_m": 1.6,
+        "depth_y_m": 0.925,
+        "height_z_m": 1.1
+      },
+      "bounds_note": "from exported GLB bounds, glTF axes mapped back: width=x, depth=glTF z, height=glTF y",
+      "triangles": 5832,
+      "vertices": 7758,
+      "objects": [
+        "panel",
+        "meters",
+        "buttons",
+        "toggles",
+        "lamps",
+        "side_l",
+        "side_r",
+        "ledge",
+        "fascia",
+        "handles",
+        "kick",
+        "back",
+        "ridge",
+        "logbook",
+        "props"
+      ],
+      "texture_sizes_px": {
+        "albedo": [
+          1024,
+          1024
+        ],
+        "normal": [
+          1024,
+          1024
+        ],
+        "orm": [
+          1024,
+          1024
+        ]
+      },
+      "texture_channels": {
+        "albedo": "sRGB",
+        "normal": "OpenGL tangent-space (+Y up)",
+        "orm": "R=AO G=roughness B=metallic"
+      },
+      "uv_overlap_check": {
+        "result": "PASS",
+        "overlapping_pixels": 0,
+        "overlap_fraction": 0.0
+      },
+      "texel_density_px_per_m_1024": {
+        "p10": 28.4,
+        "median": 154.0,
+        "p90": 335.4
+      },
+      "uv_stretch_ratio_area_weighted": {
+        "median": 1.001,
+        "p95": 1.045
+      },
+      "intended_use": "Centrepiece of the turbine-hall control room; keycard/quest-document location; line-of-sight blocker (waist-high ledge, chest-high panel); readable storytelling (frozen meters, shift log, mug).",
+      "maturity": "reference asset"
+    },
+    {
+      "id": "steel_locker_double",
+      "description": "Double personnel locker, left door padlocked, right door ajar.",
+      "files": {
+        "blend": "steel_locker_double/steel_locker_double.blend",
+        "glb": "steel_locker_double/steel_locker_double.glb",
+        "textures": [
+          "steel_locker_double/textures/steel_locker_double_albedo.png",
+          "steel_locker_double/textures/steel_locker_double_normal.png",
+          "steel_locker_double/textures/steel_locker_double_orm.png"
+        ],
+        "preview": "steel_locker_double/preview.png",
+        "preview_detail": "steel_locker_double/preview_detail.png",
+        "uv_layout": "steel_locker_double/uv_layout.png",
+        "mesh_source": "steel_locker_double/mesh.json"
+      },
+      "dimensions_m": {
+        "width_x_m": 0.62,
+        "depth_y_m": 0.68,
+        "height_z_m": 1.8
+      },
+      "bounds_note": "from exported GLB bounds, glTF axes mapped back: width=x, depth=glTF z, height=glTF y",
+      "triangles": 1710,
+      "vertices": 2208,
+      "objects": [
+        "shell_back",
+        "shell_sides",
+        "shell_top",
+        "shell_bottom",
+        "shell_shelf",
+        "legs",
+        "door_left",
+        "door_right",
+        "plates",
+        "handles",
+        "hinges",
+        "padlock",
+        "hooks",
+        "vest",
+        "louvres",
+        "boots"
+      ],
+      "texture_sizes_px": {
+        "albedo": [
+          1024,
+          1024
+        ],
+        "normal": [
+          1024,
+          1024
+        ],
+        "orm": [
+          1024,
+          1024
+        ]
+      },
+      "texture_channels": {
+        "albedo": "sRGB",
+        "normal": "OpenGL tangent-space (+Y up)",
+        "orm": "R=AO G=roughness B=metallic"
+      },
+      "uv_overlap_check": {
+        "result": "PASS",
+        "overlapping_pixels": 0,
+        "overlap_fraction": 0.0
+      },
+      "texel_density_px_per_m_1024": {
+        "p10": 126.7,
+        "median": 211.1,
+        "p90": 422.5
+      },
+      "uv_stretch_ratio_area_weighted": {
+        "median": 1.001,
+        "p95": 1.022
+      },
+      "intended_use": "Searchable container for changing rooms and shift offices; padlocked variant = locked container needing a key; interior (vest, boots, calendar) tells the 'left in a hurry' story.",
+      "maturity": "reference asset"
+    },
+    {
+      "id": "gate_valve_dn300",
+      "description": "DN300 PN10 pipe spool with bolted rising-stem gate valve.",
+      "files": {
+        "blend": "gate_valve_dn300/gate_valve_dn300.blend",
+        "glb": "gate_valve_dn300/gate_valve_dn300.glb",
+        "textures": [
+          "gate_valve_dn300/textures/gate_valve_dn300_albedo.png",
+          "gate_valve_dn300/textures/gate_valve_dn300_normal.png",
+          "gate_valve_dn300/textures/gate_valve_dn300_orm.png"
+        ],
+        "preview": "gate_valve_dn300/preview.png",
+        "preview_detail": "gate_valve_dn300/preview_detail.png",
+        "uv_layout": "gate_valve_dn300/uv_layout.png",
+        "mesh_source": "gate_valve_dn300/mesh.json"
+      },
+      "dimensions_m": {
+        "width_x_m": 1.26,
+        "depth_y_m": 0.445,
+        "height_z_m": 1.297
+      },
+      "bounds_note": "from exported GLB bounds, glTF axes mapped back: width=x, depth=glTF z, height=glTF y",
+      "triangles": 7752,
+      "vertices": 10035,
+      "objects": [
+        "pipe",
+        "flanges",
+        "valve",
+        "yoke",
+        "stem",
+        "handwheel",
+        "bolts",
+        "supports"
+      ],
+      "texture_sizes_px": {
+        "albedo": [
+          1024,
+          1024
+        ],
+        "normal": [
+          1024,
+          1024
+        ],
+        "orm": [
+          1024,
+          1024
+        ]
+      },
+      "texture_channels": {
+        "albedo": "sRGB",
+        "normal": "OpenGL tangent-space (+Y up)",
+        "orm": "R=AO G=roughness B=metallic"
+      },
+      "uv_overlap_check": {
+        "result": "PASS",
+        "overlapping_pixels": 0,
+        "overlap_fraction": 0.0
+      },
+      "texel_density_px_per_m_1024": {
+        "p10": 121.7,
+        "median": 353.5,
+        "p90": 526.1
+      },
+      "uv_stretch_ratio_area_weighted": {
+        "median": 1.005,
+        "p95": 1.181
+      },
+      "intended_use": "Industrial set dressing for pump galleries and penstock service tunnels; interactable valve (handwheel) for environmental events (flooding / pressure); waist-high pipe cover.",
+      "maturity": "reference asset"
+    },
+    {
+      "id": "oil_drum_200l",
+      "description": "200 L steel drum of transformer oil, dented, hazard band.",
+      "files": {
+        "blend": "oil_drum_200l/oil_drum_200l.blend",
+        "glb": "oil_drum_200l/oil_drum_200l.glb",
+        "textures": [
+          "oil_drum_200l/textures/oil_drum_200l_albedo.png",
+          "oil_drum_200l/textures/oil_drum_200l_normal.png",
+          "oil_drum_200l/textures/oil_drum_200l_orm.png"
+        ],
+        "preview": "oil_drum_200l/preview.png",
+        "preview_detail": "oil_drum_200l/preview_detail.png",
+        "uv_layout": "oil_drum_200l/uv_layout.png",
+        "mesh_source": "oil_drum_200l/mesh.json"
+      },
+      "dimensions_m": {
+        "width_x_m": 0.603,
+        "depth_y_m": 0.603,
+        "height_z_m": 0.88
+      },
+      "bounds_note": "from exported GLB bounds, glTF axes mapped back: width=x, depth=glTF z, height=glTF y",
+      "triangles": 4672,
+      "vertices": 3981,
+      "objects": [
+        "body",
+        "bungs"
+      ],
+      "texture_sizes_px": {
+        "albedo": [
+          1024,
+          1024
+        ],
+        "normal": [
+          1024,
+          1024
+        ],
+        "orm": [
+          1024,
+          1024
+        ]
+      },
+      "texture_channels": {
+        "albedo": "sRGB",
+        "normal": "OpenGL tangent-space (+Y up)",
+        "orm": "R=AO G=roughness B=metallic"
+      },
+      "uv_overlap_check": {
+        "result": "PASS",
+        "overlapping_pixels": 0,
+        "overlap_fraction": 0.0
+      },
+      "texel_density_px_per_m_1024": {
+        "p10": 312.8,
+        "median": 559.5,
+        "p90": 574.1
+      },
+      "uv_stretch_ratio_area_weighted": {
+        "median": 1.003,
+        "p95": 1.111
+      },
+      "intended_use": "Scatter prop around the transformer yard and workshops; low-value flammable loot container / explosive-hazard candidate; repeatable with colour/wear variants.",
+      "maturity": "reference asset"
+    },
+    {
+      "id": "distribution_transformer_a",
+      "description": "630 kVA oil-filled auxiliary-services transformer on a skid.",
+      "files": {
+        "blend": "distribution_transformer_a/distribution_transformer_a.blend",
+        "glb": "distribution_transformer_a/distribution_transformer_a.glb",
+        "textures": [
+          "distribution_transformer_a/textures/distribution_transformer_a_albedo.png",
+          "distribution_transformer_a/textures/distribution_transformer_a_normal.png",
+          "distribution_transformer_a/textures/distribution_transformer_a_orm.png"
+        ],
+        "preview": "distribution_transformer_a/preview.png",
+        "preview_detail": "distribution_transformer_a/preview_detail.png",
+        "uv_layout": "distribution_transformer_a/uv_layout.png",
+        "mesh_source": "distribution_transformer_a/mesh.json"
+      },
+      "dimensions_m": {
+        "width_x_m": 1.36,
+        "depth_y_m": 0.974,
+        "height_z_m": 1.529
+      },
+      "bounds_note": "from exported GLB bounds, glTF axes mapped back: width=x, depth=glTF z, height=glTF y",
+      "triangles": 7058,
+      "vertices": 9551,
+      "objects": [
+        "skid",
+        "tank",
+        "bolts",
+        "fins",
+        "bushings",
+        "conservator",
+        "plates",
+        "valve"
+      ],
+      "texture_sizes_px": {
+        "albedo": [
+          1024,
+          1024
+        ],
+        "normal": [
+          1024,
+          1024
+        ],
+        "orm": [
+          1024,
+          1024
+        ]
+      },
+      "texture_channels": {
+        "albedo": "sRGB",
+        "normal": "OpenGL tangent-space (+Y up)",
+        "orm": "R=AO G=roughness B=metallic"
+      },
+      "uv_overlap_check": {
+        "result": "PASS",
+        "overlapping_pixels": 0,
+        "overlap_fraction": 0.0
+      },
+      "texel_density_px_per_m_1024": {
+        "p10": 53.1,
+        "median": 150.0,
+        "p90": 374.3
+      },
+      "uv_stretch_ratio_area_weighted": {
+        "median": 1.007,
+        "p95": 1.454
+      },
+      "intended_use": "Landmark prop for substation yards and town electrical rooms; large cover object; loot (copper) / quest objective; environmental hazard (oil spill) candidate.",
+      "maturity": "reference asset"
+    }
+  ]
+}
