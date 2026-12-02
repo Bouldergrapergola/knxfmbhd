@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "notes": "Visual condition presets. Values 0..1 scale the per-surface wear susceptibility. 'overpaint' adds a field-applied coat over coated/polymer surfaces that chips to reveal the original finish.",
+  "presets": {
+    "factory": {"label": "Factory new",  "edge": 0.10, "scratch": 0.00, "dirt": 0.10, "dust": 0.03, "smudge": 0.15, "fade": 0.00, "zone": 0.25, "soot": 0.05},
+    "field":   {"label": "Field issue",  "edge": 0.55, "scratch": 0.45, "dirt": 0.45, "dust": 0.25, "smudge": 0.55, "fade": 0.06, "zone": 0.85, "soot": 0.55},
+    "worn":    {"label": "Heavily worn", "edge": 0.92, "scratch": 0.90, "dirt": 0.80, "dust": 0.50, "smudge": 0.80, "fade": 0.28, "zone": 1.00, "soot": 0.95},
+    "repaint": {"label": "Field repaint (olive)", "edge": 0.50, "scratch": 0.35, "dirt": 0.40, "dust": 0.25, "smudge": 0.45, "fade": 0.05, "zone": 0.85, "soot": 0.6,
+                "overpaint": {"color": "#55583f", "rough": 0.78, "edge": 0.75, "scratch": 0.6, "depth": 4e-5,
+                              "skip": ["rubber_black", "rubber_ribbed", "glass_lens", "emissive_red", "alu_knurl", "polymer_stipple", "polymer_fde_stipple", "steel_bare"]}}
+  }
+}

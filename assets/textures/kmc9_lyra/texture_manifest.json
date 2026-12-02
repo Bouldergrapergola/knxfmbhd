@@ -1,0 +1,244 @@
+{
+ "att_optic_ara": {
+  "factory": {
+   "BaseColor": "assets/textures/kmc9_lyra/att_optic_ara/factory/T_att_optic_ara_factory_BaseColor.png",
+   "ORM": "assets/textures/kmc9_lyra/att_optic_ara/factory/T_att_optic_ara_factory_ORM.png",
+   "Normal": "assets/textures/kmc9_lyra/att_optic_ara/factory/T_att_optic_ara_factory_Normal.png"
+  },
+  "field": {
+   "BaseColor": "assets/textures/kmc9_lyra/att_optic_ara/field/T_att_optic_ara_field_BaseColor.png",
+   "ORM": "assets/textures/kmc9_lyra/att_optic_ara/field/T_att_optic_ara_field_ORM.png",
+   "Normal": "assets/textures/kmc9_lyra/att_optic_ara/field/T_att_optic_ara_field_Normal.png"
+  },
+  "worn": {
+   "BaseColor": "assets/textures/kmc9_lyra/att_optic_ara/worn/T_att_optic_ara_worn_BaseColor.png",
+   "ORM": "assets/textures/kmc9_lyra/att_optic_ara/worn/T_att_optic_ara_worn_ORM.png",
+   "Normal": "assets/textures/kmc9_lyra/att_optic_ara/worn/T_att_optic_ara_worn_Normal.png"
+  },
+  "repaint": {
+   "BaseColor": "assets/textures/kmc9_lyra/att_optic_ara/repaint/T_att_optic_ara_repaint_BaseColor.png",
+   "ORM": "assets/textures/kmc9_lyra/att_optic_ara/repaint/T_att_optic_ara_repaint_ORM.png",
+   "Normal": "assets/textures/kmc9_lyra/att_optic_ara/repaint/T_att_optic_ara_repaint_Normal.png"
+  }
+ },
+ "kmc9_body": {
+  "factory": {
+   "BaseColor": "assets/textures/kmc9_lyra/kmc9_body/factory/T_kmc9_body_factory_BaseColor.png",
+   "ORM": "assets/textures/kmc9_lyra/kmc9_body/factory/T_kmc9_body_factory_ORM.png",
+   "Normal": "assets/textures/kmc9_lyra/kmc9_body/factory/T_kmc9_body_factory_Normal.png"
+  },
+  "field": {
+   "BaseColor": "assets/textures/kmc9_lyra/kmc9_body/field/T_kmc9_body_field_BaseColor.png",
+   "ORM": "assets/textures/kmc9_lyra/kmc9_body/field/T_kmc9_body_field_ORM.png",
+   "Normal": "assets/textures/kmc9_lyra/kmc9_body/field/T_kmc9_body_field_Normal.png"
+  },
+  "worn": {
+   "BaseColor": "assets/textures/kmc9_lyra/kmc9_body/worn/T_kmc9_body_worn_BaseColor.png",
+   "ORM": "assets/textures/kmc9_lyra/kmc9_body/worn/T_kmc9_body_worn_ORM.png",
+   "Normal": "assets/textures/kmc9_lyra/kmc9_body/worn/T_kmc9_body_worn_Normal.png"
+  },
+  "repaint": {
+   "BaseColor": "assets/textures/kmc9_lyra/kmc9_body/repaint/T_kmc9_body_repaint_BaseColor.png",
+   "ORM": "assets/textures/kmc9_lyra/kmc9_body/repaint/T_kmc9_body_repaint_ORM.png",
+   "Normal": "assets/textures/kmc9_lyra/kmc9_body/repaint/T_kmc9_body_repaint_Normal.png"
+  }
+ },
+ "att_grip_g1": {
+  "factory": {
+   "BaseColor": "assets/textures/kmc9_lyra/att_grip_g1/factory/T_att_grip_g1_factory_BaseColor.png",
+   "ORM": "assets/textures/kmc9_lyra/att_grip_g1/factory/T_att_grip_g1_factory_ORM.png",
+   "Normal": "assets/textures/kmc9_lyra/att_grip_g1/factory/T_att_grip_g1_factory_Normal.png"
+  },
+  "field": {
+   "BaseColor": "assets/textures/kmc9_lyra/att_grip_g1/field/T_att_grip_g1_field_BaseColor.png",
+   "ORM": "assets/textures/kmc9_lyra/att_grip_g1/field/T_att_grip_g1_field_ORM.png",
+   "Normal": "assets/textures/kmc9_lyra/att_grip_g1/field/T_att_grip_g1_field_Normal.png"
+  },
+  "worn": {
+   "BaseColor": "assets/textures/kmc9_lyra/att_grip_g1/worn/T_att_grip_g1_worn_BaseColor.png",
+   "ORM": "assets/textures/kmc9_lyra/att_grip_g1/worn/T_att_grip_g1_worn_ORM.png",
+   "Normal": "assets/textures/kmc9_lyra/att_grip_g1/worn/T_att_grip_g1_worn_Normal.png"
+  },
+  "repaint": {
+   "BaseColor": "assets/textures/kmc9_lyra/att_grip_g1/repaint/T_att_grip_g1_repaint_BaseColor.png",
+   "ORM": "assets/textures/kmc9_lyra/att_grip_g1/repaint/T_att_grip_g1_repaint_ORM.png",
+   "Normal": "assets/textures/kmc9_lyra/att_grip_g1/repaint/T_att_grip_g1_repaint_Normal.png"
+  }
+ },
+ "att_grip_g2": {
+  "factory": {
+   "BaseColor": "assets/textures/kmc9_lyra/att_grip_g2/factory/T_att_grip_g2_factory_BaseColor.png",
+   "ORM": "assets/textures/kmc9_lyra/att_grip_g2/factory/T_att_grip_g2_factory_ORM.png",
+   "Normal": "assets/textures/kmc9_lyra/att_grip_g2/factory/T_att_grip_g2_factory_Normal.png"
+  },
+  "field": {
+   "BaseColor": "assets/textures/kmc9_lyra/att_grip_g2/field/T_att_grip_g2_field_BaseColor.png",
+   "ORM": "assets/textures/kmc9_lyra/att_grip_g2/field/T_att_grip_g2_field_ORM.png",
+   "Normal": "assets/textures/kmc9_lyra/att_grip_g2/field/T_att_grip_g2_field_Normal.png"
+  },
+  "worn": {
+   "BaseColor": "assets/textures/kmc9_lyra/att_grip_g2/worn/T_att_grip_g2_worn_BaseColor.png",
+   "ORM": "assets/textures/kmc9_lyra/att_grip_g2/worn/T_att_grip_g2_worn_ORM.png",
+   "Normal": "assets/textures/kmc9_lyra/att_grip_g2/worn/T_att_grip_g2_worn_Normal.png"
+  },
+  "repaint": {
+   "BaseColor": "assets/textures/kmc9_lyra/att_grip_g2/repaint/T_att_grip_g2_repaint_BaseColor.png",
+   "ORM": "assets/textures/kmc9_lyra/att_grip_g2/repaint/T_att_grip_g2_repaint_ORM.png",
+   "Normal": "assets/textures/kmc9_lyra/att_grip_g2/repaint/T_att_grip_g2_repaint_Normal.png"
+  }
+ },
+ "att_mag_p30": {
+  "factory": {
+   "BaseColor": "assets/textures/kmc9_lyra/att_mag_p30/factory/T_att_mag_p30_factory_BaseColor.png",
+   "ORM": "assets/textures/kmc9_lyra/att_mag_p30/factory/T_att_mag_p30_factory_ORM.png",
+   "Normal": "assets/textures/kmc9_lyra/att_mag_p30/factory/T_att_mag_p30_factory_Normal.png"
+  },
+  "field": {
+   "BaseColor": "assets/textures/kmc9_lyra/att_mag_p30/field/T_att_mag_p30_field_BaseColor.png",
+   "ORM": "assets/textures/kmc9_lyra/att_mag_p30/field/T_att_mag_p30_field_ORM.png",
+   "Normal": "assets/textures/kmc9_lyra/att_mag_p30/field/T_att_mag_p30_field_Normal.png"
+  },
+  "worn": {
+   "BaseColor": "assets/textures/kmc9_lyra/att_mag_p30/worn/T_att_mag_p30_worn_BaseColor.png",
+   "ORM": "assets/textures/kmc9_lyra/att_mag_p30/worn/T_att_mag_p30_worn_ORM.png",
+   "Normal": "assets/textures/kmc9_lyra/att_mag_p30/worn/T_att_mag_p30_worn_Normal.png"
+  },
+  "repaint": {
+   "BaseColor": "assets/textures/kmc9_lyra/att_mag_p30/repaint/T_att_mag_p30_repaint_BaseColor.png",
+   "ORM": "assets/textures/kmc9_lyra/att_mag_p30/repaint/T_att_mag_p30_repaint_ORM.png",
+   "Normal": "assets/textures/kmc9_lyra/att_mag_p30/repaint/T_att_mag_p30_repaint_Normal.png"
+  }
+ },
+ "att_mag_s30": {
+  "factory": {
+   "BaseColor": "assets/textures/kmc9_lyra/att_mag_s30/factory/T_att_mag_s30_factory_BaseColor.png",
+   "ORM": "assets/textures/kmc9_lyra/att_mag_s30/factory/T_att_mag_s30_factory_ORM.png",
+   "Normal": "assets/textures/kmc9_lyra/att_mag_s30/factory/T_att_mag_s30_factory_Normal.png"
+  },
+  "field": {
+   "BaseColor": "assets/textures/kmc9_lyra/att_mag_s30/field/T_att_mag_s30_field_BaseColor.png",
+   "ORM": "assets/textures/kmc9_lyra/att_mag_s30/field/T_att_mag_s30_field_ORM.png",
+   "Normal": "assets/textures/kmc9_lyra/att_mag_s30/field/T_att_mag_s30_field_Normal.png"
+  },
+  "worn": {
+   "BaseColor": "assets/textures/kmc9_lyra/att_mag_s30/worn/T_att_mag_s30_worn_BaseColor.png",
+   "ORM": "assets/textures/kmc9_lyra/att_mag_s30/worn/T_att_mag_s30_worn_ORM.png",
+   "Normal": "assets/textures/kmc9_lyra/att_mag_s30/worn/T_att_mag_s30_worn_Normal.png"
+  },
+  "repaint": {
+   "BaseColor": "assets/textures/kmc9_lyra/att_mag_s30/repaint/T_att_mag_s30_repaint_BaseColor.png",
+   "ORM": "assets/textures/kmc9_lyra/att_mag_s30/repaint/T_att_mag_s30_repaint_ORM.png",
+   "Normal": "assets/textures/kmc9_lyra/att_mag_s30/repaint/T_att_mag_s30_repaint_Normal.png"
+  }
+ },
+ "att_muzzle_prong": {
+  "factory": {
+   "BaseColor": "assets/textures/kmc9_lyra/att_muzzle_prong/factory/T_att_muzzle_prong_factory_BaseColor.png",
+   "ORM": "assets/textures/kmc9_lyra/att_muzzle_prong/factory/T_att_muzzle_prong_factory_ORM.png",
+   "Normal": "assets/textures/kmc9_lyra/att_muzzle_prong/factory/T_att_muzzle_prong_factory_Normal.png"
+  },
+  "field": {
+   "BaseColor": "assets/textures/kmc9_lyra/att_muzzle_prong/field/T_att_muzzle_prong_field_BaseColor.png",
+   "ORM": "assets/textures/kmc9_lyra/att_muzzle_prong/field/T_att_muzzle_prong_field_ORM.png",
+   "Normal": "assets/textures/kmc9_lyra/att_muzzle_prong/field/T_att_muzzle_prong_field_Normal.png"
+  },
+  "worn": {
+   "BaseColor": "assets/textures/kmc9_lyra/att_muzzle_prong/worn/T_att_muzzle_prong_worn_BaseColor.png",
+   "ORM": "assets/textures/kmc9_lyra/att_muzzle_prong/worn/T_att_muzzle_prong_worn_ORM.png",
+   "Normal": "assets/textures/kmc9_lyra/att_muzzle_prong/worn/T_att_muzzle_prong_worn_Normal.png"
+  },
+  "repaint": {
+   "BaseColor": "assets/textures/kmc9_lyra/att_muzzle_prong/repaint/T_att_muzzle_prong_repaint_BaseColor.png",
+   "ORM": "assets/textures/kmc9_lyra/att_muzzle_prong/repaint/T_att_muzzle_prong_repaint_ORM.png",
+   "Normal": "assets/textures/kmc9_lyra/att_muzzle_prong/repaint/T_att_muzzle_prong_repaint_Normal.png"
+  }
+ },
+ "att_muzzle_tri": {
+  "factory": {
+   "BaseColor": "assets/textures/kmc9_lyra/att_muzzle_tri/factory/T_att_muzzle_tri_factory_BaseColor.png",
+   "ORM": "assets/textures/kmc9_lyra/att_muzzle_tri/factory/T_att_muzzle_tri_factory_ORM.png",
+   "Normal": "assets/textures/kmc9_lyra/att_muzzle_tri/factory/T_att_muzzle_tri_factory_Normal.png"
+  },
+  "field": {
+   "BaseColor": "assets/textures/kmc9_lyra/att_muzzle_tri/field/T_att_muzzle_tri_field_BaseColor.png",
+   "ORM": "assets/textures/kmc9_lyra/att_muzzle_tri/field/T_att_muzzle_tri_field_ORM.png",
+   "Normal": "assets/textures/kmc9_lyra/att_muzzle_tri/field/T_att_muzzle_tri_field_Normal.png"
+  },
+  "worn": {
+   "BaseColor": "assets/textures/kmc9_lyra/att_muzzle_tri/worn/T_att_muzzle_tri_worn_BaseColor.png",
+   "ORM": "assets/textures/kmc9_lyra/att_muzzle_tri/worn/T_att_muzzle_tri_worn_ORM.png",
+   "Normal": "assets/textures/kmc9_lyra/att_muzzle_tri/worn/T_att_muzzle_tri_worn_Normal.png"
+  },
+  "repaint": {
+   "BaseColor": "assets/textures/kmc9_lyra/att_muzzle_tri/repaint/T_att_muzzle_tri_repaint_BaseColor.png",
+   "ORM": "assets/textures/kmc9_lyra/att_muzzle_tri/repaint/T_att_muzzle_tri_repaint_ORM.png",
+   "Normal": "assets/textures/kmc9_lyra/att_muzzle_tri/repaint/T_att_muzzle_tri_repaint_Normal.png"
+  }
+ },
+ "att_optic_norma": {
+  "factory": {
+   "BaseColor": "assets/textures/kmc9_lyra/att_optic_norma/factory/T_att_optic_norma_factory_BaseColor.png",
+   "ORM": "assets/textures/kmc9_lyra/att_optic_norma/factory/T_att_optic_norma_factory_ORM.png",
+   "Normal": "assets/textures/kmc9_lyra/att_optic_norma/factory/T_att_optic_norma_factory_Normal.png"
+  },
+  "field": {
+   "BaseColor": "assets/textures/kmc9_lyra/att_optic_norma/field/T_att_optic_norma_field_BaseColor.png",
+   "ORM": "assets/textures/kmc9_lyra/att_optic_norma/field/T_att_optic_norma_field_ORM.png",
+   "Normal": "assets/textures/kmc9_lyra/att_optic_norma/field/T_att_optic_norma_field_Normal.png"
+  },
+  "worn": {
+   "BaseColor": "assets/textures/kmc9_lyra/att_optic_norma/worn/T_att_optic_norma_worn_BaseColor.png",
+   "ORM": "assets/textures/kmc9_lyra/att_optic_norma/worn/T_att_optic_norma_worn_ORM.png",
+   "Normal": "assets/textures/kmc9_lyra/att_optic_norma/worn/T_att_optic_norma_worn_Normal.png"
+  },
+  "repaint": {
+   "BaseColor": "assets/textures/kmc9_lyra/att_optic_norma/repaint/T_att_optic_norma_repaint_BaseColor.png",
+   "ORM": "assets/textures/kmc9_lyra/att_optic_norma/repaint/T_att_optic_norma_repaint_ORM.png",
+   "Normal": "assets/textures/kmc9_lyra/att_optic_norma/repaint/T_att_optic_norma_repaint_Normal.png"
+  }
+ },
+ "att_stock_s1": {
+  "factory": {
+   "BaseColor": "assets/textures/kmc9_lyra/att_stock_s1/factory/T_att_stock_s1_factory_BaseColor.png",
+   "ORM": "assets/textures/kmc9_lyra/att_stock_s1/factory/T_att_stock_s1_factory_ORM.png",
+   "Normal": "assets/textures/kmc9_lyra/att_stock_s1/factory/T_att_stock_s1_factory_Normal.png"
+  },
+  "field": {
+   "BaseColor": "assets/textures/kmc9_lyra/att_stock_s1/field/T_att_stock_s1_field_BaseColor.png",
+   "ORM": "assets/textures/kmc9_lyra/att_stock_s1/field/T_att_stock_s1_field_ORM.png",
+   "Normal": "assets/textures/kmc9_lyra/att_stock_s1/field/T_att_stock_s1_field_Normal.png"
+  },
+  "worn": {
+   "BaseColor": "assets/textures/kmc9_lyra/att_stock_s1/worn/T_att_stock_s1_worn_BaseColor.png",
+   "ORM": "assets/textures/kmc9_lyra/att_stock_s1/worn/T_att_stock_s1_worn_ORM.png",
+   "Normal": "assets/textures/kmc9_lyra/att_stock_s1/worn/T_att_stock_s1_worn_Normal.png"
+  },
+  "repaint": {
+   "BaseColor": "assets/textures/kmc9_lyra/att_stock_s1/repaint/T_att_stock_s1_repaint_BaseColor.png",
+   "ORM": "assets/textures/kmc9_lyra/att_stock_s1/repaint/T_att_stock_s1_repaint_ORM.png",
+   "Normal": "assets/textures/kmc9_lyra/att_stock_s1/repaint/T_att_stock_s1_repaint_Normal.png"
+  }
+ },
+ "att_stock_s2": {
+  "factory": {
+   "BaseColor": "assets/textures/kmc9_lyra/att_stock_s2/factory/T_att_stock_s2_factory_BaseColor.png",
+   "ORM": "assets/textures/kmc9_lyra/att_stock_s2/factory/T_att_stock_s2_factory_ORM.png",
+   "Normal": "assets/textures/kmc9_lyra/att_stock_s2/factory/T_att_stock_s2_factory_Normal.png"
+  },
+  "field": {
+   "BaseColor": "assets/textures/kmc9_lyra/att_stock_s2/field/T_att_stock_s2_field_BaseColor.png",
+   "ORM": "assets/textures/kmc9_lyra/att_stock_s2/field/T_att_stock_s2_field_ORM.png",
+   "Normal": "assets/textures/kmc9_lyra/att_stock_s2/field/T_att_stock_s2_field_Normal.png"
+  },
+  "worn": {
+   "BaseColor": "assets/textures/kmc9_lyra/att_stock_s2/worn/T_att_stock_s2_worn_BaseColor.png",
+   "ORM": "assets/textures/kmc9_lyra/att_stock_s2/worn/T_att_stock_s2_worn_ORM.png",
+   "Normal": "assets/textures/kmc9_lyra/att_stock_s2/worn/T_att_stock_s2_worn_Normal.png"
+  },
+  "repaint": {
+   "BaseColor": "assets/textures/kmc9_lyra/att_stock_s2/repaint/T_att_stock_s2_repaint_BaseColor.png",
+   "ORM": "assets/textures/kmc9_lyra/att_stock_s2/repaint/T_att_stock_s2_repaint_ORM.png",
+   "Normal": "assets/textures/kmc9_lyra/att_stock_s2/repaint/T_att_stock_s2_repaint_Normal.png"
+  }
+ }
+}

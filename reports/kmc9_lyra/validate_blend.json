@@ -1,0 +1,672 @@
+{
+ "asset": "adv.wpn.carbine.kmc9_lyra",
+ "texture_sets": {
+  "att_optic_ara": {
+   "size": 512,
+   "uv_fill": 0.69293212890625,
+   "uv_overlap_frac": 0.0,
+   "uv_out_of_bounds_tris": 0,
+   "density_median_px_per_m": 2517.2896762029386,
+   "stretch_aniso_p95": 1.2028575145647107,
+   "area_frac_density_outside_35pct": 0.0
+  },
+  "kmc9_body": {
+   "size": 2048,
+   "uv_fill": 0.43625926971435547,
+   "uv_overlap_frac": 0.004461680048792111,
+   "uv_out_of_bounds_tris": 0,
+   "density_median_px_per_m": 2751.7241060138053,
+   "stretch_aniso_p95": 1.2859493392939507,
+   "area_frac_density_outside_35pct": 2.595475439807126e-06
+  },
+  "att_grip_g1": {
+   "size": 512,
+   "uv_fill": 0.6454839706420898,
+   "uv_overlap_frac": 0.0,
+   "uv_out_of_bounds_tris": 0,
+   "density_median_px_per_m": 3296.075763401682,
+   "stretch_aniso_p95": 1.1164254061593832,
+   "area_frac_density_outside_35pct": 0.0
+  },
+  "att_grip_g2": {
+   "size": 512,
+   "uv_fill": 0.700098991394043,
+   "uv_overlap_frac": 0.0,
+   "uv_out_of_bounds_tris": 0,
+   "density_median_px_per_m": 3562.7212505753137,
+   "stretch_aniso_p95": 1.3272022225910491,
+   "area_frac_density_outside_35pct": 0.0
+  },
+  "att_mag_p30": {
+   "size": 1024,
+   "uv_fill": 0.4080066680908203,
+   "uv_overlap_frac": 0.0,
+   "uv_out_of_bounds_tris": 0,
+   "density_median_px_per_m": 3512.2376612673643,
+   "stretch_aniso_p95": 1.0116030846753108,
+   "area_frac_density_outside_35pct": 1.48962217589334e-08
+  },
+  "att_mag_s30": {
+   "size": 512,
+   "uv_fill": 0.6497173309326172,
+   "uv_overlap_frac": 0.0,
+   "uv_out_of_bounds_tris": 0,
+   "density_median_px_per_m": 2277.196935909448,
+   "stretch_aniso_p95": 1.0414490604032596,
+   "area_frac_density_outside_35pct": 7.465295734732915e-09
+  },
+  "att_muzzle_prong": {
+   "size": 256,
+   "uv_fill": 0.6373376846313477,
+   "uv_overlap_frac": 0.00021397671993140776,
+   "uv_out_of_bounds_tris": 0,
+   "density_median_px_per_m": 2391.8711049743647,
+   "stretch_aniso_p95": 1.2961745435887104,
+   "area_frac_density_outside_35pct": 1.3714599685393425e-08
+  },
+  "att_muzzle_tri": {
+   "size": 256,
+   "uv_fill": 0.5705251693725586,
+   "uv_overlap_frac": 3.343145465273912e-06,
+   "uv_out_of_bounds_tris": 0,
+   "density_median_px_per_m": 2311.9641097897247,
+   "stretch_aniso_p95": 1.2940288150698893,
+   "area_frac_density_outside_35pct": 1.5716167480067985e-05
+  },
+  "att_optic_norma": {
+   "size": 1024,
+   "uv_fill": 0.4321327209472656,
+   "uv_overlap_frac": 0.0,
+   "uv_out_of_bounds_tris": 0,
+   "density_median_px_per_m": 3239.7917546063995,
+   "stretch_aniso_p95": 1.202848123487014,
+   "area_frac_density_outside_35pct": 0.0
+  },
+  "att_stock_s1": {
+   "size": 1024,
+   "uv_fill": 0.6431331634521484,
+   "uv_overlap_frac": 0.0,
+   "uv_out_of_bounds_tris": 0,
+   "density_median_px_per_m": 3429.492478638206,
+   "stretch_aniso_p95": 1.323423107857023,
+   "area_frac_density_outside_35pct": 0.0
+  },
+  "att_stock_s2": {
+   "size": 1024,
+   "uv_fill": 0.5666799545288086,
+   "uv_overlap_frac": 0.0,
+   "uv_out_of_bounds_tris": 0,
+   "density_median_px_per_m": 3739.128486835156,
+   "stretch_aniso_p95": 1.373758415947557,
+   "area_frac_density_outside_35pct": 9.264168625975495e-09
+  }
+ },
+ "objects": {
+  "ara_battery_cap": {
+   "texset": "att_optic_ara",
+   "tris": 504,
+   "verts": 254,
+   "non_manifold_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "custom_normals": true,
+   "materials": [
+    "M_att_optic_ara"
+   ]
+  },
+  "ara_buttons": {
+   "texset": "att_optic_ara",
+   "tris": 472,
+   "verts": 240,
+   "non_manifold_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "custom_normals": true,
+   "materials": [
+    "M_att_optic_ara"
+   ]
+  },
+  "ara_hood": {
+   "texset": "att_optic_ara",
+   "tris": 738,
+   "verts": 369,
+   "non_manifold_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "custom_normals": true,
+   "materials": [
+    "M_att_optic_ara"
+   ]
+  },
+  "ara_housing": {
+   "texset": "att_optic_ara",
+   "tris": 432,
+   "verts": 218,
+   "non_manifold_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "custom_normals": true,
+   "materials": [
+    "M_att_optic_ara"
+   ]
+  },
+  "ara_knob": {
+   "texset": "att_optic_ara",
+   "tris": 392,
+   "verts": 198,
+   "non_manifold_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "custom_normals": true,
+   "materials": [
+    "M_att_optic_ara"
+   ]
+  },
+  "ara_mount": {
+   "texset": "att_optic_ara",
+   "tris": 512,
+   "verts": 258,
+   "non_manifold_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "custom_normals": true,
+   "materials": [
+    "M_att_optic_ara"
+   ]
+  },
+  "barrel": {
+   "texset": "kmc9_body",
+   "tris": 2644,
+   "verts": 1324,
+   "non_manifold_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "custom_normals": true,
+   "materials": [
+    "M_kmc9_body"
+   ]
+  },
+  "castle_ring": {
+   "texset": "kmc9_body",
+   "tris": 396,
+   "verts": 200,
+   "non_manifold_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "custom_normals": true,
+   "materials": [
+    "M_kmc9_body"
+   ]
+  },
+  "grip_g1": {
+   "texset": "att_grip_g1",
+   "tris": 1544,
+   "verts": 774,
+   "non_manifold_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "custom_normals": true,
+   "materials": [
+    "M_att_grip_g1"
+   ]
+  },
+  "grip_g2": {
+   "texset": "att_grip_g2",
+   "tris": 1372,
+   "verts": 688,
+   "non_manifold_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "custom_normals": true,
+   "materials": [
+    "M_att_grip_g2"
+   ]
+  },
+  "handguard": {
+   "texset": "kmc9_body",
+   "tris": 2644,
+   "verts": 1272,
+   "non_manifold_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "custom_normals": true,
+   "materials": [
+    "M_kmc9_body"
+   ]
+  },
+  "handguard_screws": {
+   "texset": "kmc9_body",
+   "tris": 640,
+   "verts": 328,
+   "non_manifold_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "custom_normals": true,
+   "materials": [
+    "M_kmc9_body"
+   ]
+  },
+  "lower": {
+   "texset": "kmc9_body",
+   "tris": 2848,
+   "verts": 1426,
+   "non_manifold_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "custom_normals": true,
+   "materials": [
+    "M_kmc9_body"
+   ]
+  },
+  "mag_p30_body": {
+   "texset": "att_mag_p30",
+   "tris": 944,
+   "verts": 474,
+   "non_manifold_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "custom_normals": true,
+   "materials": [
+    "M_att_mag_p30"
+   ]
+  },
+  "mag_p30_plate": {
+   "texset": "att_mag_p30",
+   "tris": 552,
+   "verts": 278,
+   "non_manifold_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "custom_normals": true,
+   "materials": [
+    "M_att_mag_p30"
+   ]
+  },
+  "mag_s30_body": {
+   "texset": "att_mag_s30",
+   "tris": 2184,
+   "verts": 1094,
+   "non_manifold_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "custom_normals": true,
+   "materials": [
+    "M_att_mag_s30"
+   ]
+  },
+  "mag_s30_plate": {
+   "texset": "att_mag_s30",
+   "tris": 552,
+   "verts": 278,
+   "non_manifold_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "custom_normals": true,
+   "materials": [
+    "M_att_mag_s30"
+   ]
+  },
+  "muzzle_prong": {
+   "texset": "att_muzzle_prong",
+   "tris": 3048,
+   "verts": 1526,
+   "non_manifold_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "custom_normals": true,
+   "materials": [
+    "M_att_muzzle_prong"
+   ]
+  },
+  "muzzle_tri": {
+   "texset": "att_muzzle_tri",
+   "tris": 3224,
+   "verts": 1604,
+   "non_manifold_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "custom_normals": true,
+   "materials": [
+    "M_att_muzzle_tri"
+   ]
+  },
+  "norma_mount": {
+   "texset": "att_optic_norma",
+   "tris": 2976,
+   "verts": 1494,
+   "non_manifold_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "custom_normals": true,
+   "materials": [
+    "M_att_optic_norma"
+   ]
+  },
+  "norma_ring_screws": {
+   "texset": "att_optic_norma",
+   "tris": 560,
+   "verts": 288,
+   "non_manifold_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "custom_normals": true,
+   "materials": [
+    "M_att_optic_norma"
+   ]
+  },
+  "norma_saddle": {
+   "texset": "att_optic_norma",
+   "tris": 224,
+   "verts": 114,
+   "non_manifold_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "custom_normals": true,
+   "materials": [
+    "M_att_optic_norma"
+   ]
+  },
+  "norma_throw_lever": {
+   "texset": "att_optic_norma",
+   "tris": 252,
+   "verts": 128,
+   "non_manifold_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "custom_normals": true,
+   "materials": [
+    "M_att_optic_norma"
+   ]
+  },
+  "norma_tube": {
+   "texset": "att_optic_norma",
+   "tris": 2640,
+   "verts": 1322,
+   "non_manifold_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "custom_normals": true,
+   "materials": [
+    "M_att_optic_norma"
+   ]
+  },
+  "norma_turret_side": {
+   "texset": "att_optic_norma",
+   "tris": 576,
+   "verts": 290,
+   "non_manifold_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "custom_normals": true,
+   "materials": [
+    "M_att_optic_norma"
+   ]
+  },
+  "norma_turret_top": {
+   "texset": "att_optic_norma",
+   "tris": 576,
+   "verts": 290,
+   "non_manifold_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "custom_normals": true,
+   "materials": [
+    "M_att_optic_norma"
+   ]
+  },
+  "pin_heads": {
+   "texset": "kmc9_body",
+   "tris": 1280,
+   "verts": 656,
+   "non_manifold_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "custom_normals": true,
+   "materials": [
+    "M_kmc9_body"
+   ]
+  },
+  "port_cover": {
+   "texset": "kmc9_body",
+   "tris": 476,
+   "verts": 242,
+   "non_manifold_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "custom_normals": true,
+   "materials": [
+    "M_kmc9_body"
+   ]
+  },
+  "rear_tab": {
+   "texset": "kmc9_body",
+   "tris": 900,
+   "verts": 452,
+   "non_manifold_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "custom_normals": true,
+   "materials": [
+    "M_kmc9_body"
+   ]
+  },
+  "release_button": {
+   "texset": "kmc9_body",
+   "tris": 814,
+   "verts": 409,
+   "non_manifold_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "custom_normals": true,
+   "materials": [
+    "M_kmc9_body"
+   ]
+  },
+  "selector": {
+   "texset": "kmc9_body",
+   "tris": 584,
+   "verts": 296,
+   "non_manifold_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "custom_normals": true,
+   "materials": [
+    "M_kmc9_body"
+   ]
+  },
+  "stock_s1_body": {
+   "texset": "att_stock_s1",
+   "tris": 682,
+   "verts": 339,
+   "non_manifold_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "custom_normals": true,
+   "materials": [
+    "M_att_stock_s1"
+   ]
+  },
+  "stock_s1_latch": {
+   "texset": "att_stock_s1",
+   "tris": 236,
+   "verts": 120,
+   "non_manifold_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "custom_normals": true,
+   "materials": [
+    "M_att_stock_s1"
+   ]
+  },
+  "stock_s1_pad": {
+   "texset": "att_stock_s1",
+   "tris": 472,
+   "verts": 238,
+   "non_manifold_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "custom_normals": true,
+   "materials": [
+    "M_att_stock_s1"
+   ]
+  },
+  "stock_s2_collar": {
+   "texset": "att_stock_s2",
+   "tris": 896,
+   "verts": 448,
+   "non_manifold_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "custom_normals": true,
+   "materials": [
+    "M_att_stock_s2"
+   ]
+  },
+  "stock_s2_frame": {
+   "texset": "att_stock_s2",
+   "tris": 500,
+   "verts": 250,
+   "non_manifold_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "custom_normals": true,
+   "materials": [
+    "M_att_stock_s2"
+   ]
+  },
+  "stock_s2_pad": {
+   "texset": "att_stock_s2",
+   "tris": 296,
+   "verts": 150,
+   "non_manifold_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "custom_normals": true,
+   "materials": [
+    "M_att_stock_s2"
+   ]
+  },
+  "stock_tube": {
+   "texset": "kmc9_body",
+   "tris": 676,
+   "verts": 340,
+   "non_manifold_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "custom_normals": true,
+   "materials": [
+    "M_kmc9_body"
+   ]
+  },
+  "top_rail": {
+   "texset": "kmc9_body",
+   "tris": 6332,
+   "verts": 3168,
+   "non_manifold_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "custom_normals": true,
+   "materials": [
+    "M_kmc9_body"
+   ]
+  },
+  "trigger": {
+   "texset": "kmc9_body",
+   "tris": 228,
+   "verts": 116,
+   "non_manifold_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "custom_normals": true,
+   "materials": [
+    "M_kmc9_body"
+   ]
+  },
+  "trigger_guard": {
+   "texset": "kmc9_body",
+   "tris": 588,
+   "verts": 296,
+   "non_manifold_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "custom_normals": true,
+   "materials": [
+    "M_kmc9_body"
+   ]
+  },
+  "upper": {
+   "texset": "kmc9_body",
+   "tris": 1242,
+   "verts": 623,
+   "non_manifold_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "custom_normals": true,
+   "materials": [
+    "M_kmc9_body"
+   ]
+  }
+ },
+ "anchors": {
+  "ANC_optic": {
+   "exists": true,
+   "slot": "optic"
+  },
+  "ANC_muzzle": {
+   "exists": true,
+   "slot": "muzzle"
+  },
+  "ANC_grip": {
+   "exists": true,
+   "slot": "grip"
+  },
+  "ANC_stock": {
+   "exists": true,
+   "slot": "stock"
+  },
+  "ANC_mag": {
+   "exists": true,
+   "slot": "magazine"
+  },
+  "HND_primary": {
+   "exists": true,
+   "slot": "hand_ref"
+  },
+  "HND_support": {
+   "exists": true,
+   "slot": "hand_ref"
+  }
+ },
+ "intersections": {
+  "cfg_standard:adv.att.optic.lo1_ara": {
+   "tri_pairs_with_base": 0
+  },
+  "cfg_standard:adv.att.muzzle.kmc_tri_comp": {
+   "tri_pairs_with_base": 0
+  },
+  "cfg_standard:adv.att.grip.kmc_g1": {
+   "tri_pairs_with_base": 22
+  },
+  "cfg_standard:adv.att.stock.kmc_s1": {
+   "tri_pairs_with_base": 0
+  },
+  "cfg_standard:adv.att.mag.kmc_p30": {
+   "tri_pairs_with_base": 0
+  },
+  "cfg_recon:adv.att.optic.lo4_norma": {
+   "tri_pairs_with_base": 0
+  },
+  "cfg_recon:adv.att.muzzle.kmc_prong": {
+   "tri_pairs_with_base": 0
+  },
+  "cfg_recon:adv.att.grip.kmc_g2": {
+   "tri_pairs_with_base": 14
+  },
+  "cfg_recon:adv.att.stock.kmc_s2_lupus": {
+   "tri_pairs_with_base": 0
+  },
+  "cfg_recon:adv.att.mag.kmc_s30_od": {
+   "tri_pairs_with_base": 0
+  }
+ }
+}

@@ -1,0 +1,1171 @@
+{
+ "catalog": "ARMORY-001",
+ "namespace": "adv.*  (independent ADVANTAGE namespace, not a runtime id)",
+ "version": 1,
+ "generated": "2026-12-02T17:35:15Z",
+ "maturity_scale": "planned < A2 < A3-candidate (gates pass, art review open) < A3 (signed off) < A8 (integrated)",
+ "coordinate_convention": "WEAPON_TECHNICAL_DESIGN.md#coordinate-conventions",
+ "assets": [
+  {
+   "id": "adv.wpn.carbine.kmc9_lyra",
+   "display_name": "Kestrel Mechanica KMC-9 \"Lyra\"",
+   "kind": "base_weapon",
+   "category": "carbine",
+   "family": "kmc9",
+   "manufacturer": "kestrel_mechanica",
+   "maturity": "A3-candidate",
+   "source": {
+    "definition": "assets/defs/kmc9_lyra.py",
+    "blend": "assets/blend/kmc9_lyra.blend"
+   },
+   "exports": {
+    "base_glb": "assets/export/glb/kmc9_lyra__base.glb",
+    "configs": {
+     "cfg_standard": "assets/export/glb/kmc9_lyra__cfg_standard.glb",
+     "cfg_recon": "assets/export/glb/kmc9_lyra__cfg_recon.glb"
+    },
+    "lod1": "assets/export/lod/kmc9_lyra__cfg_standard__LOD1.glb",
+    "anim_demo": "assets/export/anim/kmc9_lyra__anim_demo.glb"
+   },
+   "texture_sets": {
+    "kmc9_body": {
+     "size": 2048,
+     "density_px_per_m": 2761,
+     "conditions": {
+      "factory": {
+       "BaseColor": "assets/textures/kmc9_lyra/kmc9_body/factory/T_kmc9_body_factory_BaseColor.png",
+       "ORM": "assets/textures/kmc9_lyra/kmc9_body/factory/T_kmc9_body_factory_ORM.png",
+       "Normal": "assets/textures/kmc9_lyra/kmc9_body/factory/T_kmc9_body_factory_Normal.png"
+      },
+      "field": {
+       "BaseColor": "assets/textures/kmc9_lyra/kmc9_body/field/T_kmc9_body_field_BaseColor.png",
+       "ORM": "assets/textures/kmc9_lyra/kmc9_body/field/T_kmc9_body_field_ORM.png",
+       "Normal": "assets/textures/kmc9_lyra/kmc9_body/field/T_kmc9_body_field_Normal.png"
+      },
+      "worn": {
+       "BaseColor": "assets/textures/kmc9_lyra/kmc9_body/worn/T_kmc9_body_worn_BaseColor.png",
+       "ORM": "assets/textures/kmc9_lyra/kmc9_body/worn/T_kmc9_body_worn_ORM.png",
+       "Normal": "assets/textures/kmc9_lyra/kmc9_body/worn/T_kmc9_body_worn_Normal.png"
+      },
+      "repaint": {
+       "BaseColor": "assets/textures/kmc9_lyra/kmc9_body/repaint/T_kmc9_body_repaint_BaseColor.png",
+       "ORM": "assets/textures/kmc9_lyra/kmc9_body/repaint/T_kmc9_body_repaint_ORM.png",
+       "Normal": "assets/textures/kmc9_lyra/kmc9_body/repaint/T_kmc9_body_repaint_Normal.png"
+      }
+     }
+    }
+   },
+   "materials": [
+    "M_kmc9_body"
+   ],
+   "library_surfaces": "library/materials.json",
+   "anchors": {
+    "ANC_optic": {
+     "loc": [
+      0,
+      0.0,
+      0.0283
+     ],
+     "slot": "optic"
+    },
+    "ANC_muzzle": {
+     "loc": [
+      0,
+      0.4545,
+      0.0
+     ],
+     "slot": "muzzle"
+    },
+    "ANC_grip": {
+     "loc": [
+      0,
+      -0.066,
+      -0.047
+     ],
+     "slot": "grip"
+    },
+    "ANC_stock": {
+     "loc": [
+      0,
+      -0.1035,
+      -0.004
+     ],
+     "slot": "stock"
+    },
+    "ANC_mag": {
+     "loc": [
+      0,
+      0.0235,
+      -0.034
+     ],
+     "slot": "magazine"
+    },
+    "HND_primary": {
+     "loc": [
+      0,
+      -0.08,
+      -0.085
+     ],
+     "slot": "hand_ref"
+    },
+    "HND_support": {
+     "loc": [
+      0,
+      0.3,
+      -0.03
+     ],
+     "slot": "hand_ref"
+    }
+   },
+   "configs": {
+    "cfg_standard": {
+     "optic": "adv.att.optic.lo1_ara",
+     "muzzle": "adv.att.muzzle.kmc_tri_comp",
+     "grip": "adv.att.grip.kmc_g1",
+     "stock": "adv.att.stock.kmc_s1",
+     "magazine": "adv.att.mag.kmc_p30"
+    },
+    "cfg_recon": {
+     "optic": "adv.att.optic.lo4_norma",
+     "muzzle": "adv.att.muzzle.kmc_prong",
+     "grip": "adv.att.grip.kmc_g2",
+     "stock": "adv.att.stock.kmc_s2_lupus",
+     "magazine": "adv.att.mag.kmc_s30_od"
+    }
+   },
+   "default_config": "cfg_standard",
+   "compatible_attachments": {
+    "grip": [
+     "adv.att.grip.kmc_g1",
+     "adv.att.grip.kmc_g2"
+    ],
+    "magazine": [
+     "adv.att.mag.kmc_p30",
+     "adv.att.mag.kmc_s30_od"
+    ],
+    "muzzle": [
+     "adv.att.muzzle.kmc_tri_comp",
+     "adv.att.muzzle.kmc_prong"
+    ],
+    "optic": [
+     "adv.att.optic.lo1_ara",
+     "adv.att.optic.lo4_norma"
+    ],
+    "stock": [
+     "adv.att.stock.kmc_s1",
+     "adv.att.stock.kmc_s2_lupus"
+    ]
+   },
+   "geometry": {
+    "base_tris": 22292,
+    "base_tris_glb": 22292,
+    "cfg_standard_tris_glb": 33074,
+    "cfg_recon_tris_glb": 39264,
+    "lod1_tris_glb": 11604
+   },
+   "icons": {
+    "cfg_standard": {
+     "path": "assets/icons/kmc9_lyra/kmc9_lyra__cfg_standard.png",
+     "cells": [
+      5,
+      2
+     ],
+     "px": [
+      1280,
+      469
+     ]
+    },
+    "cfg_recon": {
+     "path": "assets/icons/kmc9_lyra/kmc9_lyra__cfg_recon.png",
+     "cells": [
+      5,
+      2
+     ],
+     "px": [
+      1280,
+      479
+     ]
+    },
+    "base": {
+     "path": "assets/icons/kmc9_lyra/kmc9_lyra__base.png",
+     "cells": [
+      5,
+      2
+     ],
+     "px": [
+      1280,
+      479
+     ]
+    }
+   },
+   "previews": [
+    "renders/kmc9_lyra/CONDITIONS_SHEET.png",
+    "renders/kmc9_lyra/CONTACT_SHEET.png",
+    "renders/kmc9_lyra/ICONS_SHEET.png",
+    "renders/kmc9_lyra/closeup_grip_stock.png",
+    "renders/kmc9_lyra/closeup_handguard_muzzle.png",
+    "renders/kmc9_lyra/closeup_optic_rear.png",
+    "renders/kmc9_lyra/closeup_receiver_L.png",
+    "renders/kmc9_lyra/closeup_receiver_R.png",
+    "renders/kmc9_lyra/condition_factory.png",
+    "renders/kmc9_lyra/condition_field.png",
+    "renders/kmc9_lyra/condition_repaint.png",
+    "renders/kmc9_lyra/condition_worn.png",
+    "renders/kmc9_lyra/fp_sim_ads.png",
+    "renders/kmc9_lyra/fp_sim_ads_captioned.png",
+    "renders/kmc9_lyra/fp_sim_ready.png",
+    "renders/kmc9_lyra/fp_sim_ready_captioned.png",
+    "renders/kmc9_lyra/studio_34L_cfg_standard.png",
+    "renders/kmc9_lyra/studio_34_cfg_recon.png",
+    "renders/kmc9_lyra/studio_34_cfg_standard.png",
+    "renders/kmc9_lyra/studio_side_cfg_recon.png",
+    "renders/kmc9_lyra/studio_side_cfg_standard.png"
+   ],
+   "validation": {
+    "automated_pass": 87,
+    "automated_total": 90,
+    "failed": [
+     "UV overlap: kmc9_body",
+     "no base intersection: cfg_standard:adv.att.grip.kmc_g1",
+     "no base intersection: cfg_recon:adv.att.grip.kmc_g2"
+    ],
+    "report": "reports/kmc9_lyra/VALIDATION.md",
+    "art_review": "reports/kmc9_lyra/ART_REVIEW.md"
+   },
+   "known_limitations": [
+    "UV atlas fill about 41% on body set (convex packing), so texture memory is not optimal",
+    "LOD1 is automatic collapse-decimation; dropped-item LOD2 not produced yet",
+    "Runtime compatibility unverified (see INTEGRATION_PENDING.md)"
+   ],
+   "provenance": {
+    "author": "ADVANTAGE ARMORY-001 (AI production session)",
+    "created": "2026-12-02",
+    "third_party_assets": "none; fonts Roboto Condensed (Apache-2.0) / DejaVu (free license) used for markings",
+    "generator": "pipeline/*.py + Blender 4.2.3 LTS"
+   }
+  },
+  {
+   "id": "adv.att.grip.kmc_g1",
+   "display_name": "KMC G1 stippled grip",
+   "kind": "attachment",
+   "slot": "grip",
+   "parent_family": "kmc9",
+   "manufacturer": "kestrel_mechanica",
+   "maturity": "A3-candidate",
+   "source": {
+    "definition": "assets/defs/kmc9_lyra.py",
+    "blend": "assets/blend/kmc9_lyra.blend",
+    "collection": "ATT_att_grip_g1"
+   },
+   "exports": {
+    "glb": "assets/export/glb/att/adv_att_grip_kmc_g1.glb"
+   },
+   "texture_sets": {
+    "att_grip_g1": {
+     "size": 512,
+     "density_px_per_m": 3314,
+     "conditions": {
+      "factory": {
+       "BaseColor": "assets/textures/kmc9_lyra/att_grip_g1/factory/T_att_grip_g1_factory_BaseColor.png",
+       "ORM": "assets/textures/kmc9_lyra/att_grip_g1/factory/T_att_grip_g1_factory_ORM.png",
+       "Normal": "assets/textures/kmc9_lyra/att_grip_g1/factory/T_att_grip_g1_factory_Normal.png"
+      },
+      "field": {
+       "BaseColor": "assets/textures/kmc9_lyra/att_grip_g1/field/T_att_grip_g1_field_BaseColor.png",
+       "ORM": "assets/textures/kmc9_lyra/att_grip_g1/field/T_att_grip_g1_field_ORM.png",
+       "Normal": "assets/textures/kmc9_lyra/att_grip_g1/field/T_att_grip_g1_field_Normal.png"
+      },
+      "worn": {
+       "BaseColor": "assets/textures/kmc9_lyra/att_grip_g1/worn/T_att_grip_g1_worn_BaseColor.png",
+       "ORM": "assets/textures/kmc9_lyra/att_grip_g1/worn/T_att_grip_g1_worn_ORM.png",
+       "Normal": "assets/textures/kmc9_lyra/att_grip_g1/worn/T_att_grip_g1_worn_Normal.png"
+      },
+      "repaint": {
+       "BaseColor": "assets/textures/kmc9_lyra/att_grip_g1/repaint/T_att_grip_g1_repaint_BaseColor.png",
+       "ORM": "assets/textures/kmc9_lyra/att_grip_g1/repaint/T_att_grip_g1_repaint_ORM.png",
+       "Normal": "assets/textures/kmc9_lyra/att_grip_g1/repaint/T_att_grip_g1_repaint_Normal.png"
+      }
+     }
+    }
+   },
+   "materials": [
+    "M_att_grip_g1"
+   ],
+   "mount": {
+    "root": "ATT_att_grip_g1",
+    "slot": "grip",
+    "eye_point": null
+   },
+   "compatible_with": [
+    "adv.wpn.carbine.kmc9_lyra"
+   ],
+   "geometry": {
+    "tris": 1544,
+    "tris_glb": 1544
+   },
+   "icon": {
+    "path": "assets/icons/kmc9_lyra/adv_att_grip_kmc_g1.png",
+    "cells": [
+     1,
+     1
+    ],
+    "px": [
+     311,
+     452
+    ]
+   },
+   "validation": {
+    "intersections": {
+     "cfg_standard:adv.att.grip.kmc_g1": {
+      "tri_pairs_with_base": 22
+     }
+    }
+   },
+   "provenance": {
+    "author": "ADVANTAGE ARMORY-001 (AI production session)",
+    "created": "2026-12-02",
+    "third_party_assets": "none; fonts Roboto Condensed (Apache-2.0) / DejaVu (free license) used for markings",
+    "generator": "pipeline/*.py + Blender 4.2.3 LTS"
+   }
+  },
+  {
+   "id": "adv.att.grip.kmc_g2",
+   "display_name": "KMC G2 overmolded grip",
+   "kind": "attachment",
+   "slot": "grip",
+   "parent_family": "kmc9",
+   "manufacturer": "kestrel_mechanica",
+   "maturity": "A3-candidate",
+   "source": {
+    "definition": "assets/defs/kmc9_lyra.py",
+    "blend": "assets/blend/kmc9_lyra.blend",
+    "collection": "ATT_att_grip_g2"
+   },
+   "exports": {
+    "glb": "assets/export/glb/att/adv_att_grip_kmc_g2.glb"
+   },
+   "texture_sets": {
+    "att_grip_g2": {
+     "size": 512,
+     "density_px_per_m": 3597,
+     "conditions": {
+      "factory": {
+       "BaseColor": "assets/textures/kmc9_lyra/att_grip_g2/factory/T_att_grip_g2_factory_BaseColor.png",
+       "ORM": "assets/textures/kmc9_lyra/att_grip_g2/factory/T_att_grip_g2_factory_ORM.png",
+       "Normal": "assets/textures/kmc9_lyra/att_grip_g2/factory/T_att_grip_g2_factory_Normal.png"
+      },
+      "field": {
+       "BaseColor": "assets/textures/kmc9_lyra/att_grip_g2/field/T_att_grip_g2_field_BaseColor.png",
+       "ORM": "assets/textures/kmc9_lyra/att_grip_g2/field/T_att_grip_g2_field_ORM.png",
+       "Normal": "assets/textures/kmc9_lyra/att_grip_g2/field/T_att_grip_g2_field_Normal.png"
+      },
+      "worn": {
+       "BaseColor": "assets/textures/kmc9_lyra/att_grip_g2/worn/T_att_grip_g2_worn_BaseColor.png",
+       "ORM": "assets/textures/kmc9_lyra/att_grip_g2/worn/T_att_grip_g2_worn_ORM.png",
+       "Normal": "assets/textures/kmc9_lyra/att_grip_g2/worn/T_att_grip_g2_worn_Normal.png"
+      },
+      "repaint": {
+       "BaseColor": "assets/textures/kmc9_lyra/att_grip_g2/repaint/T_att_grip_g2_repaint_BaseColor.png",
+       "ORM": "assets/textures/kmc9_lyra/att_grip_g2/repaint/T_att_grip_g2_repaint_ORM.png",
+       "Normal": "assets/textures/kmc9_lyra/att_grip_g2/repaint/T_att_grip_g2_repaint_Normal.png"
+      }
+     }
+    }
+   },
+   "materials": [
+    "M_att_grip_g2"
+   ],
+   "mount": {
+    "root": "ATT_att_grip_g2",
+    "slot": "grip",
+    "eye_point": null
+   },
+   "compatible_with": [
+    "adv.wpn.carbine.kmc9_lyra"
+   ],
+   "geometry": {
+    "tris": 1372,
+    "tris_glb": 1372
+   },
+   "icon": {
+    "path": "assets/icons/kmc9_lyra/adv_att_grip_kmc_g2.png",
+    "cells": [
+     1,
+     1
+    ],
+    "px": [
+     256,
+     459
+    ]
+   },
+   "validation": {
+    "intersections": {
+     "cfg_recon:adv.att.grip.kmc_g2": {
+      "tri_pairs_with_base": 14
+     }
+    }
+   },
+   "provenance": {
+    "author": "ADVANTAGE ARMORY-001 (AI production session)",
+    "created": "2026-12-02",
+    "third_party_assets": "none; fonts Roboto Condensed (Apache-2.0) / DejaVu (free license) used for markings",
+    "generator": "pipeline/*.py + Blender 4.2.3 LTS"
+   }
+  },
+  {
+   "id": "adv.att.stock.kmc_s1",
+   "display_name": "KMC S1 cheek-riser stock",
+   "kind": "attachment",
+   "slot": "stock",
+   "parent_family": "kmc9",
+   "manufacturer": "kestrel_mechanica",
+   "maturity": "A3-candidate",
+   "source": {
+    "definition": "assets/defs/kmc9_lyra.py",
+    "blend": "assets/blend/kmc9_lyra.blend",
+    "collection": "ATT_att_stock_s1"
+   },
+   "exports": {
+    "glb": "assets/export/glb/att/adv_att_stock_kmc_s1.glb"
+   },
+   "texture_sets": {
+    "att_stock_s1": {
+     "size": 1024,
+     "density_px_per_m": 3430,
+     "conditions": {
+      "factory": {
+       "BaseColor": "assets/textures/kmc9_lyra/att_stock_s1/factory/T_att_stock_s1_factory_BaseColor.png",
+       "ORM": "assets/textures/kmc9_lyra/att_stock_s1/factory/T_att_stock_s1_factory_ORM.png",
+       "Normal": "assets/textures/kmc9_lyra/att_stock_s1/factory/T_att_stock_s1_factory_Normal.png"
+      },
+      "field": {
+       "BaseColor": "assets/textures/kmc9_lyra/att_stock_s1/field/T_att_stock_s1_field_BaseColor.png",
+       "ORM": "assets/textures/kmc9_lyra/att_stock_s1/field/T_att_stock_s1_field_ORM.png",
+       "Normal": "assets/textures/kmc9_lyra/att_stock_s1/field/T_att_stock_s1_field_Normal.png"
+      },
+      "worn": {
+       "BaseColor": "assets/textures/kmc9_lyra/att_stock_s1/worn/T_att_stock_s1_worn_BaseColor.png",
+       "ORM": "assets/textures/kmc9_lyra/att_stock_s1/worn/T_att_stock_s1_worn_ORM.png",
+       "Normal": "assets/textures/kmc9_lyra/att_stock_s1/worn/T_att_stock_s1_worn_Normal.png"
+      },
+      "repaint": {
+       "BaseColor": "assets/textures/kmc9_lyra/att_stock_s1/repaint/T_att_stock_s1_repaint_BaseColor.png",
+       "ORM": "assets/textures/kmc9_lyra/att_stock_s1/repaint/T_att_stock_s1_repaint_ORM.png",
+       "Normal": "assets/textures/kmc9_lyra/att_stock_s1/repaint/T_att_stock_s1_repaint_Normal.png"
+      }
+     }
+    }
+   },
+   "materials": [
+    "M_att_stock_s1"
+   ],
+   "mount": {
+    "root": "ATT_att_stock_s1",
+    "slot": "stock",
+    "eye_point": null
+   },
+   "compatible_with": [
+    "adv.wpn.carbine.kmc9_lyra"
+   ],
+   "geometry": {
+    "tris": 1390,
+    "tris_glb": 1390
+   },
+   "icon": {
+    "path": "assets/icons/kmc9_lyra/adv_att_stock_kmc_s1.png",
+    "cells": [
+     1,
+     1
+    ],
+    "px": [
+     616,
+     431
+    ]
+   },
+   "validation": {
+    "intersections": {
+     "cfg_standard:adv.att.stock.kmc_s1": {
+      "tri_pairs_with_base": 0
+     }
+    }
+   },
+   "provenance": {
+    "author": "ADVANTAGE ARMORY-001 (AI production session)",
+    "created": "2026-12-02",
+    "third_party_assets": "none; fonts Roboto Condensed (Apache-2.0) / DejaVu (free license) used for markings",
+    "generator": "pipeline/*.py + Blender 4.2.3 LTS"
+   }
+  },
+  {
+   "id": "adv.att.stock.kmc_s2_lupus",
+   "display_name": "KMC S2 \"Lupus\" skeletal stock",
+   "kind": "attachment",
+   "slot": "stock",
+   "parent_family": "kmc9",
+   "manufacturer": "kestrel_mechanica",
+   "maturity": "A3-candidate",
+   "source": {
+    "definition": "assets/defs/kmc9_lyra.py",
+    "blend": "assets/blend/kmc9_lyra.blend",
+    "collection": "ATT_att_stock_s2"
+   },
+   "exports": {
+    "glb": "assets/export/glb/att/adv_att_stock_kmc_s2_lupus.glb"
+   },
+   "texture_sets": {
+    "att_stock_s2": {
+     "size": 1024,
+     "density_px_per_m": 3752,
+     "conditions": {
+      "factory": {
+       "BaseColor": "assets/textures/kmc9_lyra/att_stock_s2/factory/T_att_stock_s2_factory_BaseColor.png",
+       "ORM": "assets/textures/kmc9_lyra/att_stock_s2/factory/T_att_stock_s2_factory_ORM.png",
+       "Normal": "assets/textures/kmc9_lyra/att_stock_s2/factory/T_att_stock_s2_factory_Normal.png"
+      },
+      "field": {
+       "BaseColor": "assets/textures/kmc9_lyra/att_stock_s2/field/T_att_stock_s2_field_BaseColor.png",
+       "ORM": "assets/textures/kmc9_lyra/att_stock_s2/field/T_att_stock_s2_field_ORM.png",
+       "Normal": "assets/textures/kmc9_lyra/att_stock_s2/field/T_att_stock_s2_field_Normal.png"
+      },
+      "worn": {
+       "BaseColor": "assets/textures/kmc9_lyra/att_stock_s2/worn/T_att_stock_s2_worn_BaseColor.png",
+       "ORM": "assets/textures/kmc9_lyra/att_stock_s2/worn/T_att_stock_s2_worn_ORM.png",
+       "Normal": "assets/textures/kmc9_lyra/att_stock_s2/worn/T_att_stock_s2_worn_Normal.png"
+      },
+      "repaint": {
+       "BaseColor": "assets/textures/kmc9_lyra/att_stock_s2/repaint/T_att_stock_s2_repaint_BaseColor.png",
+       "ORM": "assets/textures/kmc9_lyra/att_stock_s2/repaint/T_att_stock_s2_repaint_ORM.png",
+       "Normal": "assets/textures/kmc9_lyra/att_stock_s2/repaint/T_att_stock_s2_repaint_Normal.png"
+      }
+     }
+    }
+   },
+   "materials": [
+    "M_att_stock_s2"
+   ],
+   "mount": {
+    "root": "ATT_att_stock_s2",
+    "slot": "stock",
+    "eye_point": null
+   },
+   "compatible_with": [
+    "adv.wpn.carbine.kmc9_lyra"
+   ],
+   "geometry": {
+    "tris": 1692,
+    "tris_glb": 1692
+   },
+   "icon": {
+    "path": "assets/icons/kmc9_lyra/adv_att_stock_kmc_s2_lupus.png",
+    "cells": [
+     1,
+     1
+    ],
+    "px": [
+     598,
+     408
+    ]
+   },
+   "validation": {
+    "intersections": {
+     "cfg_recon:adv.att.stock.kmc_s2_lupus": {
+      "tri_pairs_with_base": 0
+     }
+    }
+   },
+   "provenance": {
+    "author": "ADVANTAGE ARMORY-001 (AI production session)",
+    "created": "2026-12-02",
+    "third_party_assets": "none; fonts Roboto Condensed (Apache-2.0) / DejaVu (free license) used for markings",
+    "generator": "pipeline/*.py + Blender 4.2.3 LTS"
+   }
+  },
+  {
+   "id": "adv.att.mag.kmc_p30",
+   "display_name": "KMC P30 polymer magazine",
+   "kind": "attachment",
+   "slot": "magazine",
+   "parent_family": "kmc9",
+   "manufacturer": "kestrel_mechanica",
+   "maturity": "A3-candidate",
+   "source": {
+    "definition": "assets/defs/kmc9_lyra.py",
+    "blend": "assets/blend/kmc9_lyra.blend",
+    "collection": "ATT_att_mag_p30"
+   },
+   "exports": {
+    "glb": "assets/export/glb/att/adv_att_mag_kmc_p30.glb"
+   },
+   "texture_sets": {
+    "att_mag_p30": {
+     "size": 1024,
+     "density_px_per_m": 3512,
+     "conditions": {
+      "factory": {
+       "BaseColor": "assets/textures/kmc9_lyra/att_mag_p30/factory/T_att_mag_p30_factory_BaseColor.png",
+       "ORM": "assets/textures/kmc9_lyra/att_mag_p30/factory/T_att_mag_p30_factory_ORM.png",
+       "Normal": "assets/textures/kmc9_lyra/att_mag_p30/factory/T_att_mag_p30_factory_Normal.png"
+      },
+      "field": {
+       "BaseColor": "assets/textures/kmc9_lyra/att_mag_p30/field/T_att_mag_p30_field_BaseColor.png",
+       "ORM": "assets/textures/kmc9_lyra/att_mag_p30/field/T_att_mag_p30_field_ORM.png",
+       "Normal": "assets/textures/kmc9_lyra/att_mag_p30/field/T_att_mag_p30_field_Normal.png"
+      },
+      "worn": {
+       "BaseColor": "assets/textures/kmc9_lyra/att_mag_p30/worn/T_att_mag_p30_worn_BaseColor.png",
+       "ORM": "assets/textures/kmc9_lyra/att_mag_p30/worn/T_att_mag_p30_worn_ORM.png",
+       "Normal": "assets/textures/kmc9_lyra/att_mag_p30/worn/T_att_mag_p30_worn_Normal.png"
+      },
+      "repaint": {
+       "BaseColor": "assets/textures/kmc9_lyra/att_mag_p30/repaint/T_att_mag_p30_repaint_BaseColor.png",
+       "ORM": "assets/textures/kmc9_lyra/att_mag_p30/repaint/T_att_mag_p30_repaint_ORM.png",
+       "Normal": "assets/textures/kmc9_lyra/att_mag_p30/repaint/T_att_mag_p30_repaint_Normal.png"
+      }
+     }
+    }
+   },
+   "materials": [
+    "M_att_mag_p30"
+   ],
+   "mount": {
+    "root": "ATT_att_mag_p30",
+    "slot": "magazine",
+    "eye_point": null
+   },
+   "compatible_with": [
+    "adv.wpn.carbine.kmc9_lyra"
+   ],
+   "geometry": {
+    "tris": 1496,
+    "tris_glb": 1496
+   },
+   "icon": {
+    "path": "assets/icons/kmc9_lyra/adv_att_mag_kmc_p30.png",
+    "cells": [
+     1,
+     2
+    ],
+    "px": [
+     375,
+     860
+    ]
+   },
+   "validation": {
+    "intersections": {
+     "cfg_standard:adv.att.mag.kmc_p30": {
+      "tri_pairs_with_base": 0
+     }
+    }
+   },
+   "provenance": {
+    "author": "ADVANTAGE ARMORY-001 (AI production session)",
+    "created": "2026-12-02",
+    "third_party_assets": "none; fonts Roboto Condensed (Apache-2.0) / DejaVu (free license) used for markings",
+    "generator": "pipeline/*.py + Blender 4.2.3 LTS"
+   }
+  },
+  {
+   "id": "adv.att.mag.kmc_s30_od",
+   "display_name": "KMC S30 steel magazine (OD)",
+   "kind": "attachment",
+   "slot": "magazine",
+   "parent_family": "kmc9",
+   "manufacturer": "kestrel_mechanica",
+   "maturity": "A3-candidate",
+   "source": {
+    "definition": "assets/defs/kmc9_lyra.py",
+    "blend": "assets/blend/kmc9_lyra.blend",
+    "collection": "ATT_att_mag_s30"
+   },
+   "exports": {
+    "glb": "assets/export/glb/att/adv_att_mag_kmc_s30_od.glb"
+   },
+   "texture_sets": {
+    "att_mag_s30": {
+     "size": 512,
+     "density_px_per_m": 2318,
+     "conditions": {
+      "factory": {
+       "BaseColor": "assets/textures/kmc9_lyra/att_mag_s30/factory/T_att_mag_s30_factory_BaseColor.png",
+       "ORM": "assets/textures/kmc9_lyra/att_mag_s30/factory/T_att_mag_s30_factory_ORM.png",
+       "Normal": "assets/textures/kmc9_lyra/att_mag_s30/factory/T_att_mag_s30_factory_Normal.png"
+      },
+      "field": {
+       "BaseColor": "assets/textures/kmc9_lyra/att_mag_s30/field/T_att_mag_s30_field_BaseColor.png",
+       "ORM": "assets/textures/kmc9_lyra/att_mag_s30/field/T_att_mag_s30_field_ORM.png",
+       "Normal": "assets/textures/kmc9_lyra/att_mag_s30/field/T_att_mag_s30_field_Normal.png"
+      },
+      "worn": {
+       "BaseColor": "assets/textures/kmc9_lyra/att_mag_s30/worn/T_att_mag_s30_worn_BaseColor.png",
+       "ORM": "assets/textures/kmc9_lyra/att_mag_s30/worn/T_att_mag_s30_worn_ORM.png",
+       "Normal": "assets/textures/kmc9_lyra/att_mag_s30/worn/T_att_mag_s30_worn_Normal.png"
+      },
+      "repaint": {
+       "BaseColor": "assets/textures/kmc9_lyra/att_mag_s30/repaint/T_att_mag_s30_repaint_BaseColor.png",
+       "ORM": "assets/textures/kmc9_lyra/att_mag_s30/repaint/T_att_mag_s30_repaint_ORM.png",
+       "Normal": "assets/textures/kmc9_lyra/att_mag_s30/repaint/T_att_mag_s30_repaint_Normal.png"
+      }
+     }
+    }
+   },
+   "materials": [
+    "M_att_mag_s30"
+   ],
+   "mount": {
+    "root": "ATT_att_mag_s30",
+    "slot": "magazine",
+    "eye_point": null
+   },
+   "compatible_with": [
+    "adv.wpn.carbine.kmc9_lyra"
+   ],
+   "geometry": {
+    "tris": 2736,
+    "tris_glb": 2736
+   },
+   "icon": {
+    "path": "assets/icons/kmc9_lyra/adv_att_mag_kmc_s30_od.png",
+    "cells": [
+     1,
+     2
+    ],
+    "px": [
+     327,
+     816
+    ]
+   },
+   "validation": {
+    "intersections": {
+     "cfg_recon:adv.att.mag.kmc_s30_od": {
+      "tri_pairs_with_base": 0
+     }
+    }
+   },
+   "provenance": {
+    "author": "ADVANTAGE ARMORY-001 (AI production session)",
+    "created": "2026-12-02",
+    "third_party_assets": "none; fonts Roboto Condensed (Apache-2.0) / DejaVu (free license) used for markings",
+    "generator": "pipeline/*.py + Blender 4.2.3 LTS"
+   }
+  },
+  {
+   "id": "adv.att.muzzle.kmc_tri_comp",
+   "display_name": "KMC Tri-port compensator",
+   "kind": "attachment",
+   "slot": "muzzle",
+   "parent_family": "kmc9",
+   "manufacturer": "kestrel_mechanica",
+   "maturity": "A3-candidate",
+   "source": {
+    "definition": "assets/defs/kmc9_lyra.py",
+    "blend": "assets/blend/kmc9_lyra.blend",
+    "collection": "ATT_att_muzzle_tri"
+   },
+   "exports": {
+    "glb": "assets/export/glb/att/adv_att_muzzle_kmc_tri_comp.glb"
+   },
+   "texture_sets": {
+    "att_muzzle_tri": {
+     "size": 256,
+     "density_px_per_m": 2311,
+     "conditions": {
+      "factory": {
+       "BaseColor": "assets/textures/kmc9_lyra/att_muzzle_tri/factory/T_att_muzzle_tri_factory_BaseColor.png",
+       "ORM": "assets/textures/kmc9_lyra/att_muzzle_tri/factory/T_att_muzzle_tri_factory_ORM.png",
+       "Normal": "assets/textures/kmc9_lyra/att_muzzle_tri/factory/T_att_muzzle_tri_factory_Normal.png"
+      },
+      "field": {
+       "BaseColor": "assets/textures/kmc9_lyra/att_muzzle_tri/field/T_att_muzzle_tri_field_BaseColor.png",
+       "ORM": "assets/textures/kmc9_lyra/att_muzzle_tri/field/T_att_muzzle_tri_field_ORM.png",
+       "Normal": "assets/textures/kmc9_lyra/att_muzzle_tri/field/T_att_muzzle_tri_field_Normal.png"
+      },
+      "worn": {
+       "BaseColor": "assets/textures/kmc9_lyra/att_muzzle_tri/worn/T_att_muzzle_tri_worn_BaseColor.png",
+       "ORM": "assets/textures/kmc9_lyra/att_muzzle_tri/worn/T_att_muzzle_tri_worn_ORM.png",
+       "Normal": "assets/textures/kmc9_lyra/att_muzzle_tri/worn/T_att_muzzle_tri_worn_Normal.png"
+      },
+      "repaint": {
+       "BaseColor": "assets/textures/kmc9_lyra/att_muzzle_tri/repaint/T_att_muzzle_tri_repaint_BaseColor.png",
+       "ORM": "assets/textures/kmc9_lyra/att_muzzle_tri/repaint/T_att_muzzle_tri_repaint_ORM.png",
+       "Normal": "assets/textures/kmc9_lyra/att_muzzle_tri/repaint/T_att_muzzle_tri_repaint_Normal.png"
+      }
+     }
+    }
+   },
+   "materials": [
+    "M_att_muzzle_tri"
+   ],
+   "mount": {
+    "root": "ATT_att_muzzle_tri",
+    "slot": "muzzle",
+    "eye_point": null
+   },
+   "compatible_with": [
+    "adv.wpn.carbine.kmc9_lyra"
+   ],
+   "geometry": {
+    "tris": 3224,
+    "tris_glb": 3224
+   },
+   "icon": {
+    "path": "assets/icons/kmc9_lyra/adv_att_muzzle_kmc_tri_comp.png",
+    "cells": [
+     1,
+     1
+    ],
+    "px": [
+     256,
+     128
+    ]
+   },
+   "validation": {
+    "intersections": {
+     "cfg_standard:adv.att.muzzle.kmc_tri_comp": {
+      "tri_pairs_with_base": 0
+     }
+    }
+   },
+   "provenance": {
+    "author": "ADVANTAGE ARMORY-001 (AI production session)",
+    "created": "2026-12-02",
+    "third_party_assets": "none; fonts Roboto Condensed (Apache-2.0) / DejaVu (free license) used for markings",
+    "generator": "pipeline/*.py + Blender 4.2.3 LTS"
+   }
+  },
+  {
+   "id": "adv.att.muzzle.kmc_prong",
+   "display_name": "KMC four-prong flash cap",
+   "kind": "attachment",
+   "slot": "muzzle",
+   "parent_family": "kmc9",
+   "manufacturer": "kestrel_mechanica",
+   "maturity": "A3-candidate",
+   "source": {
+    "definition": "assets/defs/kmc9_lyra.py",
+    "blend": "assets/blend/kmc9_lyra.blend",
+    "collection": "ATT_att_muzzle_prong"
+   },
+   "exports": {
+    "glb": "assets/export/glb/att/adv_att_muzzle_kmc_prong.glb"
+   },
+   "texture_sets": {
+    "att_muzzle_prong": {
+     "size": 256,
+     "density_px_per_m": 2422,
+     "conditions": {
+      "factory": {
+       "BaseColor": "assets/textures/kmc9_lyra/att_muzzle_prong/factory/T_att_muzzle_prong_factory_BaseColor.png",
+       "ORM": "assets/textures/kmc9_lyra/att_muzzle_prong/factory/T_att_muzzle_prong_factory_ORM.png",
+       "Normal": "assets/textures/kmc9_lyra/att_muzzle_prong/factory/T_att_muzzle_prong_factory_Normal.png"
+      },
+      "field": {
+       "BaseColor": "assets/textures/kmc9_lyra/att_muzzle_prong/field/T_att_muzzle_prong_field_BaseColor.png",
+       "ORM": "assets/textures/kmc9_lyra/att_muzzle_prong/field/T_att_muzzle_prong_field_ORM.png",
+       "Normal": "assets/textures/kmc9_lyra/att_muzzle_prong/field/T_att_muzzle_prong_field_Normal.png"
+      },
+      "worn": {
+       "BaseColor": "assets/textures/kmc9_lyra/att_muzzle_prong/worn/T_att_muzzle_prong_worn_BaseColor.png",
+       "ORM": "assets/textures/kmc9_lyra/att_muzzle_prong/worn/T_att_muzzle_prong_worn_ORM.png",
+       "Normal": "assets/textures/kmc9_lyra/att_muzzle_prong/worn/T_att_muzzle_prong_worn_Normal.png"
+      },
+      "repaint": {
+       "BaseColor": "assets/textures/kmc9_lyra/att_muzzle_prong/repaint/T_att_muzzle_prong_repaint_BaseColor.png",
+       "ORM": "assets/textures/kmc9_lyra/att_muzzle_prong/repaint/T_att_muzzle_prong_repaint_ORM.png",
+       "Normal": "assets/textures/kmc9_lyra/att_muzzle_prong/repaint/T_att_muzzle_prong_repaint_Normal.png"
+      }
+     }
+    }
+   },
+   "materials": [
+    "M_att_muzzle_prong"
+   ],
+   "mount": {
+    "root": "ATT_att_muzzle_prong",
+    "slot": "muzzle",
+    "eye_point": null
+   },
+   "compatible_with": [
+    "adv.wpn.carbine.kmc9_lyra"
+   ],
+   "geometry": {
+    "tris": 3048,
+    "tris_glb": 3048
+   },
+   "icon": {
+    "path": "assets/icons/kmc9_lyra/adv_att_muzzle_kmc_prong.png",
+    "cells": [
+     1,
+     1
+    ],
+    "px": [
+     270,
+     128
+    ]
+   },
+   "validation": {
+    "intersections": {
+     "cfg_recon:adv.att.muzzle.kmc_prong": {
+      "tri_pairs_with_base": 0
+     }
+    }
+   },
+   "provenance": {
+    "author": "ADVANTAGE ARMORY-001 (AI production session)",
+    "created": "2026-12-02",
+    "third_party_assets": "none; fonts Roboto Condensed (Apache-2.0) / DejaVu (free license) used for markings",
+    "generator": "pipeline/*.py + Blender 4.2.3 LTS"
+   }
+  },
+  {
+   "id": "adv.att.optic.lo1_ara",
+   "display_name": "Lumen Ostra LO-1 \"Ara\" window sight",
+   "kind": "attachment",
+   "slot": "optic",
+   "parent_family": "kmc9",
+   "manufacturer": "lumen_ostra",
+   "maturity": "A3-candidate",
+   "source": {
+    "definition": "assets/defs/kmc9_lyra.py",
+    "blend": "assets/blend/kmc9_lyra.blend",
+    "collection": "ATT_att_optic_ara"
+   },
+   "exports": {
+    "glb": "assets/export/glb/att/adv_att_optic_lo1_ara.glb"
+   },
+   "texture_sets": {
+    "att_optic_ara": {
+     "size": 512,
+     "density_px_per_m": 2557,
+     "conditions": {
+      "factory": {
+       "BaseColor": "assets/textures/kmc9_lyra/att_optic_ara/factory/T_att_optic_ara_factory_BaseColor.png",
+       "ORM": "assets/textures/kmc9_lyra/att_optic_ara/factory/T_att_optic_ara_factory_ORM.png",
+       "Normal": "assets/textures/kmc9_lyra/att_optic_ara/factory/T_att_optic_ara_factory_Normal.png"
+      },
+      "field": {
+       "BaseColor": "assets/textures/kmc9_lyra/att_optic_ara/field/T_att_optic_ara_field_BaseColor.png",
+       "ORM": "assets/textures/kmc9_lyra/att_optic_ara/field/T_att_optic_ara_field_ORM.png",
+       "Normal": "assets/textures/kmc9_lyra/att_optic_ara/field/T_att_optic_ara_field_Normal.png"
+      },
+      "worn": {
+       "BaseColor": "assets/textures/kmc9_lyra/att_optic_ara/worn/T_att_optic_ara_worn_BaseColor.png",
+       "ORM": "assets/textures/kmc9_lyra/att_optic_ara/worn/T_att_optic_ara_worn_ORM.png",
+       "Normal": "assets/textures/kmc9_lyra/att_optic_ara/worn/T_att_optic_ara_worn_Normal.png"
+      },
+      "repaint": {
+       "BaseColor": "assets/textures/kmc9_lyra/att_optic_ara/repaint/T_att_optic_ara_repaint_BaseColor.png",
+       "ORM": "assets/textures/kmc9_lyra/att_optic_ara/repaint/T_att_optic_ara_repaint_ORM.png",
+       "Normal": "assets/textures/kmc9_lyra/att_optic_ara/repaint/T_att_optic_ara_repaint_Normal.png"
+      }
+     }
+    }
+   },
+   "materials": [
+    "M_att_optic_ara",
+    "M_glass_window",
+    "M_reticle_ara"
+   ],
+   "mount": {
+    "root": "ATT_att_optic_ara",
+    "slot": "optic",
+    "eye_point": "EYE_ara"
+   },
+   "compatible_with": [
+    "adv.wpn.carbine.kmc9_lyra"
+   ],
+   "geometry": {
+    "tris": 3128,
+    "tris_glb": 3128
+   },
+   "icon": {
+    "path": "assets/icons/kmc9_lyra/adv_att_optic_lo1_ara.png",
+    "cells": [
+     1,
+     1
+    ],
+    "px": [
+     377,
+     285
+    ]
+   },
+   "validation": {
+    "intersections": {
+     "cfg_standard:adv.att.optic.lo1_ara": {
+      "tri_pairs_with_base": 0
+     }
+    }
+   },
+   "provenance": {
+    "author": "ADVANTAGE ARMORY-001 (AI production session)",
+    "created": "2026-12-02",
+    "third_party_assets": "none; fonts Roboto Condensed (Apache-2.0) / DejaVu (free license) used for markings",
+    "generator": "pipeline/*.py + Blender 4.2.3 LTS"
+   }
+  },
+  {
+   "id": "adv.att.optic.lo4_norma",
+   "display_name": "Lumen Ostra LO-4 \"Norma\" scope",
+   "kind": "attachment",
+   "slot": "optic",
+   "parent_family": "kmc9",
+   "manufacturer": "lumen_ostra",
+   "maturity": "A3-candidate",
+   "source": {
+    "definition": "assets/defs/kmc9_lyra.py",
+    "blend": "assets/blend/kmc9_lyra.blend",
+    "collection": "ATT_att_optic_norma"
+   },
+   "exports": {
+    "glb": "assets/export/glb/att/adv_att_optic_lo4_norma.glb"
+   },
+   "texture_sets": {
+    "att_optic_norma": {
+     "size": 1024,
+     "density_px_per_m": 3257,
+     "conditions": {
+      "factory": {
+       "BaseColor": "assets/textures/kmc9_lyra/att_optic_norma/factory/T_att_optic_norma_factory_BaseColor.png",
+       "ORM": "assets/textures/kmc9_lyra/att_optic_norma/factory/T_att_optic_norma_factory_ORM.png",
+       "Normal": "assets/textures/kmc9_lyra/att_optic_norma/factory/T_att_optic_norma_factory_Normal.png"
+      },
+      "field": {
+       "BaseColor": "assets/textures/kmc9_lyra/att_optic_norma/field/T_att_optic_norma_field_BaseColor.png",
+       "ORM": "assets/textures/kmc9_lyra/att_optic_norma/field/T_att_optic_norma_field_ORM.png",
+       "Normal": "assets/textures/kmc9_lyra/att_optic_norma/field/T_att_optic_norma_field_Normal.png"
+      },
+      "worn": {
+       "BaseColor": "assets/textures/kmc9_lyra/att_optic_norma/worn/T_att_optic_norma_worn_BaseColor.png",
+       "ORM": "assets/textures/kmc9_lyra/att_optic_norma/worn/T_att_optic_norma_worn_ORM.png",
+       "Normal": "assets/textures/kmc9_lyra/att_optic_norma/worn/T_att_optic_norma_worn_Normal.png"
+      },
+      "repaint": {
+       "BaseColor": "assets/textures/kmc9_lyra/att_optic_norma/repaint/T_att_optic_norma_repaint_BaseColor.png",
+       "ORM": "assets/textures/kmc9_lyra/att_optic_norma/repaint/T_att_optic_norma_repaint_ORM.png",
+       "Normal": "assets/textures/kmc9_lyra/att_optic_norma/repaint/T_att_optic_norma_repaint_Normal.png"
+      }
+     }
+    }
+   },
+   "materials": [
+    "M_att_optic_norma",
+    "M_glass_lens"
+   ],
+   "mount": {
+    "root": "ATT_att_optic_norma",
+    "slot": "optic",
+    "eye_point": "EYE_norma"
+   },
+   "compatible_with": [
+    "adv.wpn.carbine.kmc9_lyra"
+   ],
+   "geometry": {
+    "tris": 8124,
+    "tris_glb": 8124
+   },
+   "icon": {
+    "path": "assets/icons/kmc9_lyra/adv_att_optic_lo4_norma.png",
+    "cells": [
+     2,
+     1
+    ],
+    "px": [
+     640,
+     231
+    ]
+   },
+   "validation": {
+    "intersections": {
+     "cfg_recon:adv.att.optic.lo4_norma": {
+      "tri_pairs_with_base": 0
+     }
+    }
+   },
+   "provenance": {
+    "author": "ADVANTAGE ARMORY-001 (AI production session)",
+    "created": "2026-12-02",
+    "third_party_assets": "none; fonts Roboto Condensed (Apache-2.0) / DejaVu (free license) used for markings",
+    "generator": "pipeline/*.py + Blender 4.2.3 LTS"
+   }
+  },
+  {
+   "id": "adv.wpn.sidearm.cvn17_pyxis",
+   "display_name": "Corvane CV-17 \"Pyxis\"",
+   "kind": "base_weapon",
+   "category": "sidearm",
+   "family": "cvn17",
+   "manufacturer": "corvane_polymer_systems",
+   "maturity": "planned",
+   "planned_stage": "A3 reference #2"
+  },
+  {
+   "id": "adv.wpn.rifle.grz74_lupus",
+   "display_name": "Gorizont GRZ-74 \"Lupus\"",
+   "kind": "base_weapon",
+   "category": "rifle",
+   "family": "grz74",
+   "manufacturer": "gorizont_works",
+   "maturity": "planned",
+   "planned_stage": "A3 reference #3 (wood, stamped steel)"
+  },
+  {
+   "id": "adv.wpn.compact.ash02_corvus",
+   "display_name": "Ashgrove ASH-02 \"Corvus\"",
+   "kind": "base_weapon",
+   "category": "compact_automatic",
+   "family": "ash02",
+   "manufacturer": "ashgrove_salvage",
+   "maturity": "planned",
+   "planned_stage": "A3 reference #4 (ZODIAC-native salvage)"
+  },
+  {
+   "id": "adv.wpn.shotgun.kmc12_ara",
+   "display_name": "Kestrel Mechanica KMC-12 \"Ara\"",
+   "kind": "base_weapon",
+   "category": "shotgun",
+   "family": "kmc12",
+   "manufacturer": "kestrel_mechanica",
+   "maturity": "planned",
+   "planned_stage": "A3 reference #5"
+  },
+  {
+   "id": "adv.wpn.bullpup.cvn30_vela",
+   "display_name": "Corvane CV-30 \"Vela\"",
+   "kind": "base_weapon",
+   "category": "bullpup",
+   "family": "cvn30",
+   "manufacturer": "corvane_polymer_systems",
+   "maturity": "planned",
+   "planned_stage": "A6"
+  },
+  {
+   "id": "adv.wpn.precision.kmc21_norma",
+   "display_name": "Kestrel Mechanica KMC-21 \"Norma\"",
+   "kind": "base_weapon",
+   "category": "precision_rifle",
+   "family": "kmc21",
+   "manufacturer": "kestrel_mechanica",
+   "maturity": "planned",
+   "planned_stage": "A6"
+  },
+  {
+   "id": "adv.wpn.support.grz90_taurus",
+   "display_name": "Gorizont GRZ-90 \"Taurus\"",
+   "kind": "base_weapon",
+   "category": "support",
+   "family": "grz90",
+   "manufacturer": "gorizont_works",
+   "maturity": "planned",
+   "planned_stage": "A6"
+  },
+  {
+   "id": "adv.wpn.sidearm.grz6_pictor",
+   "display_name": "Gorizont GRZ-6 \"Pictor\"",
+   "kind": "base_weapon",
+   "category": "sidearm",
+   "family": "grz6",
+   "manufacturer": "gorizont_works",
+   "maturity": "planned",
+   "planned_stage": "A6"
+  }
+ ]
+}
