@@ -1,0 +1,6 @@
+GLB magic=b'glTF' version=2 declared_len=1427964 actual_len=1427964 match=True
+meshes=1 materials=['ZODIAC_Crate_PaintedSteel'] images=3 textures=3
+attributes=POSITION,NORMAL,TEXCOORD_0
+material0={"doubleSided": true, "name": "ZODIAC_Crate_PaintedSteel", "normalTexture": {"index": 0}, "pbrMetallicRoughness": {"baseColorTexture": {"index": 1}, "metallicRoughnessTexture": {"index": 2}}}
+trimesh verts=5568 faces=6168 bounds=[[-0.672, 0.0, -0.445], [0.672, 0.61, 0.446]] has_uv=True uv_range=(-0.13,1.13)
+NBT gzip ok size=[Int(5), Int(4), Int(5)] blocks=81 palette=['minecraft:air', 'minecraft:stone_bricks', 'minecraft:oak_planks', 'minecraft:barrel', 'minecraft:spruce_slab'] DataVersion=Int(3955)
