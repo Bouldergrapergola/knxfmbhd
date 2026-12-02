@@ -1,0 +1,14 @@
+[
+ {"mesh": {"box": null, "clip_y": null, "plants": false},
+  "shots": [
+   {"name": "01_overview_from_southeast", "cam": [884, 236, 452], "target": [400, 70, 250], "lens": 24, "samples": 40},
+   {"name": "02_dam_downstream_face", "cam": [452, 118, 338], "target": [290, 96, 258], "lens": 28, "samples": 40},
+   {"name": "03_drawdown_and_drowned_church", "cam": [70, 122, 150], "target": [240, 92, 250], "lens": 30, "samples": 40},
+   {"name": "04_company_town", "cam": [790, 128, 340], "target": [640, 76, 205], "lens": 35, "samples": 40},
+   {"name": "05_crest_road_looking_south", "cam": [268, 131, 112], "target": [267, 124, 300], "lens": 22, "samples": 40}
+  ]},
+ {"mesh": {"box": [300, 56, 196, 356, 92, 266], "clip_y": 80, "plants": true},
+  "shots": [
+   {"name": "10_powerhouse_cutaway", "cam": [392, 128, 300], "target": [330, 66, 231], "lens": 38, "samples": 48, "sun_elev": 55}
+  ]}
+]

@@ -1,0 +1,12 @@
+advantage/maps/*/out/
+advantage/dist/
+advantage/.cache/
+__pycache__/
+*.pyc
+*.blend1
+advantage/archive/capability_test/src/*.blend
+advantage/assets/props/**/*.blend
+advantage/assets/props/**/*.glb
+advantage/assets/props/**/textures/
+advantage/assets/props/**/uv_layout.png
+advantage/assets/props/**/preview_detail.png
