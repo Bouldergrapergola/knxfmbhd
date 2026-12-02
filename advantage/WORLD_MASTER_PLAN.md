@@ -55,6 +55,8 @@ Rationale:
 
 ## 4. Intended gameplay experience
 - Raid target: 10-14 players, 35-40 minutes (design assumption, to be tuned by the gameplay team).
+  This sits inside the range the research found for the reference game (7-16 players, 20-45
+  minutes, mostly 35-40), which comes from a guide site rather than the developer.
 - Spawns on the periphery in four groups (west, north, east, south); assigned extracts lie across
   the map, so every raid crosses the dam line or the town.
 - Loot-risk gradient rises toward the dam: Powerhouse control gallery, relay house, admin safe room,

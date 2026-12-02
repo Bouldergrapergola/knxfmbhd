@@ -48,6 +48,15 @@ Last updated: 2026-12-02 (session 2). Words follow `WORLD_QUALITY_STANDARD.md`.
 Client-side appearance and frame rate; loading in any version other than 1.21.1; WorldEdit;
 anything in the ZODIAC runtime; walkability of every route (no reachability test yet).
 
+## Research reliability
+Both research notes were written from search snippets and secondary sites: the reference game's
+wiki and the Minecraft Wiki refused every page fetch (HTTP 403). Each figure in them is marked
+sourced, estimate or snippet-only. Treat them as orientation, not as authority. Still open from
+that research: per-map dimensions of the reference maps (none found), client cost of display
+entities (one anecdote only), whether the structure folder name changed in later versions, and
+whether chunk serialisation changed after 1.21.1. `.schem` files here are Sponge v2; current
+WorldEdit also reads v3.
+
 ## Defects found in review of the renders (blockout stage)
 1. Lawns and terraces are flat uniform green: no paths, kerbs, fences, yard wear or litter.
 2. Mineral ring on the upstream dam face is salt-and-pepper noise; should be horizontal bands.
