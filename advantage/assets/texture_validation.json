@@ -1,0 +1,3801 @@
+{
+ "summary": {
+  "files": 102,
+  "files_with_errors": 3,
+  "files_with_warnings": 8,
+  "hard_failures": 3,
+  "warnings": 8,
+  "tileable_files_checked": 68,
+  "worst_seam_score": 3.821,
+  "thresholds": {
+   "seam_warn": 1.6,
+   "seam_fail": 2.5,
+   "repetition_warn": 0.55
+  },
+  "passed": false
+ },
+ "results": [
+  {
+   "file": "assets/materials/asphalt_cracked/asphalt_cracked_albedo.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    27,
+    27,
+    28
+   ],
+   "channel_max": [
+    144,
+    141,
+    137
+   ],
+   "channel_mean": [
+    63.77,
+    63.63,
+    65.38
+   ],
+   "kind": "albedo",
+   "mean_luminance": 0.25,
+   "seam_score": {
+    "x": 0.992,
+    "y": 1.01
+   },
+   "repetition": {
+    "peak": 0.02,
+    "lag_px": [
+     -43,
+     0
+    ],
+    "periodic_by_design": false
+   }
+  },
+  {
+   "file": "assets/materials/asphalt_cracked/asphalt_cracked_height.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "L",
+   "channel_min": [
+    0
+   ],
+   "channel_max": [
+    255
+   ],
+   "channel_mean": [
+    237.58
+   ],
+   "kind": "height",
+   "seam_score": {
+    "x": 1.003,
+    "y": 0.991
+   }
+  },
+  {
+   "file": "assets/materials/asphalt_cracked/asphalt_cracked_normal.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    4,
+    5,
+    152
+   ],
+   "channel_max": [
+    249,
+    250,
+    255
+   ],
+   "channel_mean": [
+    127.5,
+    127.5,
+    253.07
+   ],
+   "kind": "normal",
+   "normal": {
+    "mean_blue": 0.992,
+    "mean_len": 1.0,
+    "max_len_dev": 0.006,
+    "mean_len_dev": 0.0018,
+    "flat_zero_pixels": 0.0,
+    "mean_xy": [
+     0.0,
+     -0.0
+    ]
+   },
+   "seam_score": {
+    "x": 0.963,
+    "y": 1.003
+   }
+  },
+  {
+   "file": "assets/materials/asphalt_cracked/asphalt_cracked_orm.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    64,
+    89,
+    0
+   ],
+   "channel_max": [
+    255,
+    245,
+    0
+   ],
+   "channel_mean": [
+    240.28,
+    221.35,
+    0.0
+   ],
+   "kind": "orm",
+   "orm": {
+    "ao": [
+     0.251,
+     1.0,
+     0.942
+    ],
+    "roughness": [
+     0.349,
+     0.961,
+     0.868
+    ],
+    "metallic": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "seam_score": {
+    "x": 1.036,
+    "y": 0.949
+   }
+  },
+  {
+   "file": "assets/materials/brick_red_weathered/brick_red_weathered_albedo.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    75,
+    35,
+    28
+   ],
+   "channel_max": [
+    210,
+    161,
+    147
+   ],
+   "channel_mean": [
+    143.01,
+    83.32,
+    66.48
+   ],
+   "kind": "albedo",
+   "mean_luminance": 0.372,
+   "seam_score": {
+    "x": 0.971,
+    "y": 0.964
+   },
+   "repetition": {
+    "peak": 0.814,
+    "lag_px": [
+     -128,
+     -73
+    ],
+    "periodic_by_design": true
+   }
+  },
+  {
+   "file": "assets/materials/brick_red_weathered/brick_red_weathered_height.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "L",
+   "channel_min": [
+    0
+   ],
+   "channel_max": [
+    255
+   ],
+   "channel_mean": [
+    193.21
+   ],
+   "kind": "height",
+   "seam_score": {
+    "x": 0.976,
+    "y": 0.99
+   }
+  },
+  {
+   "file": "assets/materials/brick_red_weathered/brick_red_weathered_normal.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    14,
+    13,
+    181
+   ],
+   "channel_max": [
+    241,
+    241,
+    255
+   ],
+   "channel_mean": [
+    127.49,
+    127.46,
+    249.24
+   ],
+   "kind": "normal",
+   "normal": {
+    "mean_blue": 0.977,
+    "mean_len": 1.0,
+    "max_len_dev": 0.006,
+    "mean_len_dev": 0.0019,
+    "flat_zero_pixels": 0.0,
+    "mean_xy": [
+     -0.0001,
+     -0.0003
+    ]
+   },
+   "seam_score": {
+    "x": 1.008,
+    "y": 0.996
+   }
+  },
+  {
+   "file": "assets/materials/brick_red_weathered/brick_red_weathered_orm.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    64,
+    219,
+    0
+   ],
+   "channel_max": [
+    255,
+    238,
+    0
+   ],
+   "channel_mean": [
+    221.7,
+    222.07,
+    0.0
+   ],
+   "kind": "orm",
+   "orm": {
+    "ao": [
+     0.251,
+     1.0,
+     0.869
+    ],
+    "roughness": [
+     0.859,
+     0.933,
+     0.871
+    ],
+    "metallic": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "seam_score": {
+    "x": 1.006,
+    "y": 1.043
+   }
+  },
+  {
+   "file": "assets/materials/concrete_cast_aged/concrete_cast_aged_albedo.png",
+   "errors": [],
+   "warnings": [
+    "seam score 2.08 > 1.6"
+   ],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    26,
+    23,
+    21
+   ],
+   "channel_max": [
+    158,
+    155,
+    145
+   ],
+   "channel_mean": [
+    118.87,
+    117.0,
+    110.49
+   ],
+   "kind": "albedo",
+   "mean_luminance": 0.459,
+   "seam_score": {
+    "x": 1.019,
+    "y": 2.078
+   },
+   "repetition": {
+    "peak": 0.293,
+    "lag_px": [
+     -41,
+     0
+    ],
+    "periodic_by_design": true
+   }
+  },
+  {
+   "file": "assets/materials/concrete_cast_aged/concrete_cast_aged_height.png",
+   "errors": [],
+   "warnings": [
+    "seam score 1.83 > 1.6"
+   ],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "L",
+   "channel_min": [
+    0
+   ],
+   "channel_max": [
+    255
+   ],
+   "channel_mean": [
+    202.65
+   ],
+   "kind": "height",
+   "seam_score": {
+    "x": 1.082,
+    "y": 1.829
+   }
+  },
+  {
+   "file": "assets/materials/concrete_cast_aged/concrete_cast_aged_normal.png",
+   "errors": [],
+   "warnings": [
+    "seam score 2.07 > 1.6"
+   ],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    26,
+    25,
+    195
+   ],
+   "channel_max": [
+    227,
+    229,
+    255
+   ],
+   "channel_mean": [
+    127.5,
+    127.49,
+    254.57
+   ],
+   "kind": "normal",
+   "normal": {
+    "mean_blue": 0.998,
+    "mean_len": 1.001,
+    "max_len_dev": 0.005,
+    "mean_len_dev": 0.0015,
+    "flat_zero_pixels": 0.0,
+    "mean_xy": [
+     0.0,
+     -0.0001
+    ]
+   },
+   "seam_score": {
+    "x": 2.069,
+    "y": 0.809
+   }
+  },
+  {
+   "file": "assets/materials/concrete_cast_aged/concrete_cast_aged_orm.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    64,
+    191,
+    0
+   ],
+   "channel_max": [
+    255,
+    242,
+    0
+   ],
+   "channel_mean": [
+    248.4,
+    222.74,
+    0.0
+   ],
+   "kind": "orm",
+   "orm": {
+    "ao": [
+     0.251,
+     1.0,
+     0.974
+    ],
+    "roughness": [
+     0.749,
+     0.949,
+     0.873
+    ],
+    "metallic": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "seam_score": {
+    "x": 0.377,
+    "y": 1.165
+   }
+  },
+  {
+   "file": "assets/materials/concrete_spalled/concrete_spalled_albedo.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    61,
+    44,
+    27
+   ],
+   "channel_max": [
+    170,
+    163,
+    154
+   ],
+   "channel_mean": [
+    123.66,
+    119.23,
+    111.43
+   ],
+   "kind": "albedo",
+   "mean_luminance": 0.469,
+   "seam_score": {
+    "x": 0.946,
+    "y": 1.012
+   },
+   "repetition": {
+    "peak": 0.035,
+    "lag_px": [
+     40,
+     2
+    ],
+    "periodic_by_design": false
+   }
+  },
+  {
+   "file": "assets/materials/concrete_spalled/concrete_spalled_height.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "L",
+   "channel_min": [
+    0
+   ],
+   "channel_max": [
+    255
+   ],
+   "channel_mean": [
+    241.52
+   ],
+   "kind": "height",
+   "seam_score": {
+    "x": 0.996,
+    "y": 0.917
+   }
+  },
+  {
+   "file": "assets/materials/concrete_spalled/concrete_spalled_normal.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    7,
+    3,
+    154
+   ],
+   "channel_max": [
+    245,
+    252,
+    255
+   ],
+   "channel_mean": [
+    127.51,
+    127.51,
+    252.87
+   ],
+   "kind": "normal",
+   "normal": {
+    "mean_blue": 0.992,
+    "mean_len": 1.001,
+    "max_len_dev": 0.006,
+    "mean_len_dev": 0.0009,
+    "flat_zero_pixels": 0.0,
+    "mean_xy": [
+     0.0001,
+     0.0001
+    ]
+   },
+   "seam_score": {
+    "x": 0.954,
+    "y": 0.96
+   }
+  },
+  {
+   "file": "assets/materials/concrete_spalled/concrete_spalled_orm.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    64,
+    204,
+    0
+   ],
+   "channel_max": [
+    255,
+    245,
+    0
+   ],
+   "channel_mean": [
+    243.24,
+    226.85,
+    0.0
+   ],
+   "kind": "orm",
+   "orm": {
+    "ao": [
+     0.251,
+     1.0,
+     0.954
+    ],
+    "roughness": [
+     0.8,
+     0.961,
+     0.89
+    ],
+    "metallic": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "seam_score": {
+    "x": 0.988,
+    "y": 0.97
+   }
+  },
+  {
+   "file": "assets/materials/floor_industrial_painted/floor_industrial_painted_albedo.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    36,
+    36,
+    27
+   ],
+   "channel_max": [
+    190,
+    156,
+    144
+   ],
+   "channel_mean": [
+    100.9,
+    110.79,
+    93.58
+   ],
+   "kind": "albedo",
+   "mean_luminance": 0.421,
+   "seam_score": {
+    "x": 0.213,
+    "y": 0.236
+   },
+   "repetition": {
+    "peak": 0.284,
+    "lag_px": [
+     511,
+     0
+    ],
+    "periodic_by_design": true
+   }
+  },
+  {
+   "file": "assets/materials/floor_industrial_painted/floor_industrial_painted_height.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "L",
+   "channel_min": [
+    0
+   ],
+   "channel_max": [
+    255
+   ],
+   "channel_mean": [
+    243.63
+   ],
+   "kind": "height",
+   "seam_score": {
+    "x": 0.09,
+    "y": 0.081
+   }
+  },
+  {
+   "file": "assets/materials/floor_industrial_painted/floor_industrial_painted_normal.png",
+   "errors": [],
+   "warnings": [
+    "seam score 2.34 > 1.6"
+   ],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    26,
+    26,
+    191
+   ],
+   "channel_max": [
+    230,
+    229,
+    255
+   ],
+   "channel_mean": [
+    127.83,
+    127.84,
+    254.49
+   ],
+   "kind": "normal",
+   "normal": {
+    "mean_blue": 0.998,
+    "mean_len": 1.0,
+    "max_len_dev": 0.006,
+    "mean_len_dev": 0.0001,
+    "flat_zero_pixels": 0.0,
+    "mean_xy": [
+     0.0026,
+     0.0026
+    ]
+   },
+   "seam_score": {
+    "x": 1.222,
+    "y": 2.344
+   }
+  },
+  {
+   "file": "assets/materials/floor_industrial_painted/floor_industrial_painted_orm.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    64,
+    98,
+    0
+   ],
+   "channel_max": [
+    255,
+    235,
+    0
+   ],
+   "channel_mean": [
+    252.49,
+    143.55,
+    0.0
+   ],
+   "kind": "orm",
+   "orm": {
+    "ao": [
+     0.251,
+     1.0,
+     0.99
+    ],
+    "roughness": [
+     0.384,
+     0.922,
+     0.563
+    ],
+    "metallic": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "seam_score": {
+    "x": 0.13,
+    "y": 0.127
+   }
+  },
+  {
+   "file": "assets/materials/glass_dirty/glass_dirty_albedo.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    107,
+    104,
+    92
+   ],
+   "channel_max": [
+    183,
+    202,
+    195
+   ],
+   "channel_mean": [
+    146.86,
+    161.27,
+    150.66
+   ],
+   "kind": "albedo",
+   "mean_luminance": 0.617,
+   "seam_score": {
+    "x": 1.131,
+    "y": 0.973
+   },
+   "repetition": {
+    "peak": 0.085,
+    "lag_px": [
+     0,
+     -41
+    ],
+    "periodic_by_design": false
+   }
+  },
+  {
+   "file": "assets/materials/glass_dirty/glass_dirty_height.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "L",
+   "channel_min": [
+    0
+   ],
+   "channel_max": [
+    255
+   ],
+   "channel_mean": [
+    43.03
+   ],
+   "kind": "height",
+   "seam_score": {
+    "x": 1.055,
+    "y": 0.967
+   }
+  },
+  {
+   "file": "assets/materials/glass_dirty/glass_dirty_normal.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    112,
+    112,
+    254
+   ],
+   "channel_max": [
+    143,
+    143,
+    255
+   ],
+   "channel_mean": [
+    127.5,
+    127.5,
+    254.99
+   ],
+   "kind": "normal",
+   "normal": {
+    "mean_blue": 1.0,
+    "mean_len": 1.0,
+    "max_len_dev": 0.004,
+    "mean_len_dev": 0.0004,
+    "flat_zero_pixels": 0.0,
+    "mean_xy": [
+     0.0,
+     0.0
+    ]
+   },
+   "seam_score": {
+    "x": 0.965,
+    "y": 0.984
+   }
+  },
+  {
+   "file": "assets/materials/glass_dirty/glass_dirty_orm.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    244,
+    13,
+    0
+   ],
+   "channel_max": [
+    255,
+    242,
+    0
+   ],
+   "channel_mean": [
+    254.09,
+    74.5,
+    0.0
+   ],
+   "kind": "orm",
+   "orm": {
+    "ao": [
+     0.957,
+     1.0,
+     0.996
+    ],
+    "roughness": [
+     0.051,
+     0.949,
+     0.292
+    ],
+    "metallic": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "seam_score": {
+    "x": 1.156,
+    "y": 0.942
+   }
+  },
+  {
+   "file": "assets/materials/glass_dirty/glass_dirty_transmission.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "L",
+   "channel_min": [
+    18
+   ],
+   "channel_max": [
+    255
+   ],
+   "channel_mean": [
+    185.1
+   ],
+   "kind": "other"
+  },
+  {
+   "file": "assets/materials/paint_steel_ivory_worn/paint_steel_ivory_worn_albedo.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    37,
+    37,
+    30
+   ],
+   "channel_max": [
+    211,
+    204,
+    174
+   ],
+   "channel_mean": [
+    194.27,
+    185.4,
+    155.89
+   ],
+   "kind": "albedo",
+   "mean_luminance": 0.726,
+   "seam_score": {
+    "x": 0.975,
+    "y": 1.006
+   },
+   "repetition": {
+    "peak": 0.291,
+    "lag_px": [
+     0,
+     -511
+    ],
+    "periodic_by_design": true
+   }
+  },
+  {
+   "file": "assets/materials/paint_steel_ivory_worn/paint_steel_ivory_worn_height.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "L",
+   "channel_min": [
+    0
+   ],
+   "channel_max": [
+    255
+   ],
+   "channel_mean": [
+    195.65
+   ],
+   "kind": "height",
+   "seam_score": {
+    "x": 0.886,
+    "y": 0.883
+   }
+  },
+  {
+   "file": "assets/materials/paint_steel_ivory_worn/paint_steel_ivory_worn_normal.png",
+   "errors": [
+    "visible seam (score 3.15 > 2.5)"
+   ],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    54,
+    55,
+    224
+   ],
+   "channel_max": [
+    202,
+    199,
+    255
+   ],
+   "channel_mean": [
+    127.5,
+    127.5,
+    254.7
+   ],
+   "kind": "normal",
+   "normal": {
+    "mean_blue": 0.999,
+    "mean_len": 1.001,
+    "max_len_dev": 0.006,
+    "mean_len_dev": 0.0007,
+    "flat_zero_pixels": 0.0,
+    "mean_xy": [
+     0.0,
+     -0.0
+    ]
+   },
+   "seam_score": {
+    "x": 1.584,
+    "y": 3.153
+   }
+  },
+  {
+   "file": "assets/materials/paint_steel_ivory_worn/paint_steel_ivory_worn_orm.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    64,
+    91,
+    0
+   ],
+   "channel_max": [
+    255,
+    206,
+    250
+   ],
+   "channel_mean": [
+    252.55,
+    111.01,
+    0.22
+   ],
+   "kind": "orm",
+   "orm": {
+    "ao": [
+     0.251,
+     1.0,
+     0.99
+    ],
+    "roughness": [
+     0.357,
+     0.808,
+     0.435
+    ],
+    "metallic": [
+     0.0,
+     0.98,
+     0.001
+    ]
+   },
+   "seam_score": {
+    "x": 0.494,
+    "y": 0.292
+   }
+  },
+  {
+   "file": "assets/materials/paint_steel_reseda_worn/paint_steel_reseda_worn_albedo.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    36,
+    33,
+    25
+   ],
+   "channel_max": [
+    150,
+    146,
+    120
+   ],
+   "channel_mean": [
+    86.41,
+    94.83,
+    76.13
+   ],
+   "kind": "albedo",
+   "mean_luminance": 0.36,
+   "seam_score": {
+    "x": 1.057,
+    "y": 0.603
+   },
+   "repetition": {
+    "peak": 0.192,
+    "lag_px": [
+     0,
+     -511
+    ],
+    "periodic_by_design": true
+   }
+  },
+  {
+   "file": "assets/materials/paint_steel_reseda_worn/paint_steel_reseda_worn_height.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "L",
+   "channel_min": [
+    0
+   ],
+   "channel_max": [
+    255
+   ],
+   "channel_mean": [
+    39.71
+   ],
+   "kind": "height",
+   "seam_score": {
+    "x": 0.964,
+    "y": 0.139
+   }
+  },
+  {
+   "file": "assets/materials/paint_steel_reseda_worn/paint_steel_reseda_worn_normal.png",
+   "errors": [
+    "visible seam (score 2.88 > 2.5)"
+   ],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    23,
+    43,
+    195
+   ],
+   "channel_max": [
+    233,
+    216,
+    255
+   ],
+   "channel_mean": [
+    127.5,
+    127.5,
+    254.42
+   ],
+   "kind": "normal",
+   "normal": {
+    "mean_blue": 0.998,
+    "mean_len": 1.001,
+    "max_len_dev": 0.006,
+    "mean_len_dev": 0.0016,
+    "flat_zero_pixels": 0.0,
+    "mean_xy": [
+     -0.0,
+     -0.0
+    ]
+   },
+   "seam_score": {
+    "x": 0.99,
+    "y": 2.878
+   }
+  },
+  {
+   "file": "assets/materials/paint_steel_reseda_worn/paint_steel_reseda_worn_orm.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    69,
+    97,
+    0
+   ],
+   "channel_max": [
+    255,
+    219,
+    255
+   ],
+   "channel_mean": [
+    250.16,
+    143.8,
+    0.45
+   ],
+   "kind": "orm",
+   "orm": {
+    "ao": [
+     0.271,
+     1.0,
+     0.981
+    ],
+    "roughness": [
+     0.38,
+     0.859,
+     0.564
+    ],
+    "metallic": [
+     0.0,
+     1.0,
+     0.002
+    ]
+   },
+   "seam_score": {
+    "x": 1.022,
+    "y": 0.284
+   }
+  },
+  {
+   "file": "assets/materials/plaster_peeling/plaster_peeling_albedo.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    77,
+    35,
+    27
+   ],
+   "channel_max": [
+    203,
+    198,
+    178
+   ],
+   "channel_mean": [
+    164.51,
+    156.47,
+    136.24
+   ],
+   "kind": "albedo",
+   "mean_luminance": 0.615,
+   "seam_score": {
+    "x": 0.67,
+    "y": 0.886
+   },
+   "repetition": {
+    "peak": 0.048,
+    "lag_px": [
+     -54,
+     0
+    ],
+    "periodic_by_design": false
+   }
+  },
+  {
+   "file": "assets/materials/plaster_peeling/plaster_peeling_height.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "L",
+   "channel_min": [
+    0
+   ],
+   "channel_max": [
+    255
+   ],
+   "channel_mean": [
+    204.71
+   ],
+   "kind": "height",
+   "seam_score": {
+    "x": 0.758,
+    "y": 1.007
+   }
+  },
+  {
+   "file": "assets/materials/plaster_peeling/plaster_peeling_normal.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    6,
+    5,
+    160
+   ],
+   "channel_max": [
+    249,
+    250,
+    255
+   ],
+   "channel_mean": [
+    127.9,
+    127.9,
+    252.48
+   ],
+   "kind": "normal",
+   "normal": {
+    "mean_blue": 0.99,
+    "mean_len": 1.0,
+    "max_len_dev": 0.006,
+    "mean_len_dev": 0.0003,
+    "flat_zero_pixels": 0.0,
+    "mean_xy": [
+     0.0031,
+     0.0031
+    ]
+   },
+   "seam_score": {
+    "x": 1.194,
+    "y": 1.152
+   }
+  },
+  {
+   "file": "assets/materials/plaster_peeling/plaster_peeling_orm.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    64,
+    204,
+    0
+   ],
+   "channel_max": [
+    255,
+    229,
+    0
+   ],
+   "channel_mean": [
+    244.46,
+    215.79,
+    0.0
+   ],
+   "kind": "orm",
+   "orm": {
+    "ao": [
+     0.251,
+     1.0,
+     0.959
+    ],
+    "roughness": [
+     0.8,
+     0.898,
+     0.846
+    ],
+    "metallic": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "seam_score": {
+    "x": 0.829,
+    "y": 1.192
+   }
+  },
+  {
+   "file": "assets/materials/rubber_black_worn/rubber_black_worn_albedo.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    8,
+    8,
+    8
+   ],
+   "channel_max": [
+    83,
+    82,
+    82
+   ],
+   "channel_mean": [
+    38.43,
+    38.02,
+    38.19
+   ],
+   "kind": "albedo",
+   "mean_luminance": 0.149,
+   "seam_score": {
+    "x": 0.946,
+    "y": 1.438
+   },
+   "repetition": {
+    "peak": 0.356,
+    "lag_px": [
+     0,
+     -64
+    ],
+    "periodic_by_design": true
+   }
+  },
+  {
+   "file": "assets/materials/rubber_black_worn/rubber_black_worn_height.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "L",
+   "channel_min": [
+    0
+   ],
+   "channel_max": [
+    255
+   ],
+   "channel_mean": [
+    160.94
+   ],
+   "kind": "height",
+   "seam_score": {
+    "x": 1.066,
+    "y": 1.091
+   }
+  },
+  {
+   "file": "assets/materials/rubber_black_worn/rubber_black_worn_normal.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    19,
+    27,
+    184
+   ],
+   "channel_max": [
+    232,
+    227,
+    255
+   ],
+   "channel_mean": [
+    127.5,
+    127.5,
+    254.02
+   ],
+   "kind": "normal",
+   "normal": {
+    "mean_blue": 0.996,
+    "mean_len": 1.0,
+    "max_len_dev": 0.006,
+    "mean_len_dev": 0.0018,
+    "flat_zero_pixels": 0.0,
+    "mean_xy": [
+     0.0,
+     -0.0
+    ]
+   },
+   "seam_score": {
+    "x": 0.949,
+    "y": 0.967
+   }
+  },
+  {
+   "file": "assets/materials/rubber_black_worn/rubber_black_worn_orm.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    98,
+    122,
+    0
+   ],
+   "channel_max": [
+    255,
+    221,
+    0
+   ],
+   "channel_mean": [
+    243.33,
+    203.69,
+    0.0
+   ],
+   "kind": "orm",
+   "orm": {
+    "ao": [
+     0.384,
+     1.0,
+     0.954
+    ],
+    "roughness": [
+     0.478,
+     0.867,
+     0.799
+    ],
+    "metallic": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "seam_score": {
+    "x": 1.061,
+    "y": 1.145
+   }
+  },
+  {
+   "file": "assets/materials/steel_checker_plate/steel_checker_plate_albedo.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    41,
+    42,
+    41
+   ],
+   "channel_max": [
+    146,
+    148,
+    146
+   ],
+   "channel_mean": [
+    65.05,
+    65.5,
+    63.46
+   ],
+   "kind": "albedo",
+   "mean_luminance": 0.256,
+   "seam_score": {
+    "x": 0.912,
+    "y": 0.925
+   },
+   "repetition": {
+    "peak": 0.952,
+    "lag_px": [
+     0,
+     -64
+    ],
+    "periodic_by_design": true
+   }
+  },
+  {
+   "file": "assets/materials/steel_checker_plate/steel_checker_plate_height.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "L",
+   "channel_min": [
+    0
+   ],
+   "channel_max": [
+    255
+   ],
+   "channel_mean": [
+    57.05
+   ],
+   "kind": "height",
+   "seam_score": {
+    "x": 0.618,
+    "y": 0.618
+   }
+  },
+  {
+   "file": "assets/materials/steel_checker_plate/steel_checker_plate_normal.png",
+   "errors": [],
+   "warnings": [
+    "seam score 1.96 > 1.6"
+   ],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    72,
+    72,
+    242
+   ],
+   "channel_max": [
+    183,
+    183,
+    255
+   ],
+   "channel_mean": [
+    127.82,
+    127.82,
+    253.04
+   ],
+   "kind": "normal",
+   "normal": {
+    "mean_blue": 0.992,
+    "mean_len": 1.0,
+    "max_len_dev": 0.005,
+    "mean_len_dev": 0.0006,
+    "flat_zero_pixels": 0.0,
+    "mean_xy": [
+     0.0025,
+     0.0025
+    ]
+   },
+   "seam_score": {
+    "x": 1.516,
+    "y": 1.961
+   }
+  },
+  {
+   "file": "assets/materials/steel_checker_plate/steel_checker_plate_orm.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    200,
+    68,
+    54
+   ],
+   "channel_max": [
+    255,
+    211,
+    255
+   ],
+   "channel_mean": [
+    229.83,
+    155.42,
+    226.11
+   ],
+   "kind": "orm",
+   "orm": {
+    "ao": [
+     0.784,
+     1.0,
+     0.901
+    ],
+    "roughness": [
+     0.267,
+     0.827,
+     0.61
+    ],
+    "metallic": [
+     0.212,
+     1.0,
+     0.887
+    ]
+   },
+   "seam_score": {
+    "x": 1.241,
+    "y": 1.242
+   }
+  },
+  {
+   "file": "assets/materials/steel_galvanised/steel_galvanised_albedo.png",
+   "errors": [],
+   "warnings": [
+    "seam score 2.17 > 1.6"
+   ],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    125,
+    70,
+    40
+   ],
+   "channel_max": [
+    199,
+    203,
+    205
+   ],
+   "channel_mean": [
+    153.44,
+    158.46,
+    159.56
+   ],
+   "kind": "albedo",
+   "mean_luminance": 0.618,
+   "seam_score": {
+    "x": 1.639,
+    "y": 2.174
+   },
+   "repetition": {
+    "peak": 0.023,
+    "lag_px": [
+     148,
+     19
+    ],
+    "periodic_by_design": false
+   }
+  },
+  {
+   "file": "assets/materials/steel_galvanised/steel_galvanised_height.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "L",
+   "channel_min": [
+    0
+   ],
+   "channel_max": [
+    255
+   ],
+   "channel_mean": [
+    177.24
+   ],
+   "kind": "height",
+   "seam_score": {
+    "x": 0.991,
+    "y": 0.885
+   }
+  },
+  {
+   "file": "assets/materials/steel_galvanised/steel_galvanised_normal.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    113,
+    114,
+    254
+   ],
+   "channel_max": [
+    142,
+    141,
+    255
+   ],
+   "channel_mean": [
+    127.69,
+    127.69,
+    254.99
+   ],
+   "kind": "normal",
+   "normal": {
+    "mean_blue": 1.0,
+    "mean_len": 1.001,
+    "max_len_dev": 0.004,
+    "mean_len_dev": 0.0007,
+    "flat_zero_pixels": 0.0,
+    "mean_xy": [
+     0.0015,
+     0.0015
+    ]
+   },
+   "seam_score": {
+    "x": 0.875,
+    "y": 0.989
+   }
+  },
+  {
+   "file": "assets/materials/steel_galvanised/steel_galvanised_orm.png",
+   "errors": [],
+   "warnings": [
+    "seam score 1.68 > 1.6"
+   ],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    238,
+    73,
+    0
+   ],
+   "channel_max": [
+    255,
+    229,
+    255
+   ],
+   "channel_mean": [
+    252.63,
+    118.59,
+    237.99
+   ],
+   "kind": "orm",
+   "orm": {
+    "ao": [
+     0.933,
+     1.0,
+     0.991
+    ],
+    "roughness": [
+     0.286,
+     0.898,
+     0.465
+    ],
+    "metallic": [
+     0.0,
+     1.0,
+     0.933
+    ]
+   },
+   "seam_score": {
+    "x": 1.358,
+    "y": 1.684
+   }
+  },
+  {
+   "file": "assets/materials/steel_rust_heavy/steel_rust_heavy_albedo.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    40,
+    28,
+    24
+   ],
+   "channel_max": [
+    159,
+    94,
+    67
+   ],
+   "channel_mean": [
+    97.61,
+    65.79,
+    46.95
+   ],
+   "kind": "albedo",
+   "mean_luminance": 0.279,
+   "seam_score": {
+    "x": 0.96,
+    "y": 1.019
+   },
+   "repetition": {
+    "peak": 0.014,
+    "lag_px": [
+     -103,
+     -395
+    ],
+    "periodic_by_design": false
+   }
+  },
+  {
+   "file": "assets/materials/steel_rust_heavy/steel_rust_heavy_height.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "L",
+   "channel_min": [
+    0
+   ],
+   "channel_max": [
+    255
+   ],
+   "channel_mean": [
+    128.29
+   ],
+   "kind": "height",
+   "seam_score": {
+    "x": 1.063,
+    "y": 1.081
+   }
+  },
+  {
+   "file": "assets/materials/steel_rust_heavy/steel_rust_heavy_normal.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    5,
+    6,
+    153
+   ],
+   "channel_max": [
+    248,
+    250,
+    255
+   ],
+   "channel_mean": [
+    127.51,
+    127.62,
+    249.52
+   ],
+   "kind": "normal",
+   "normal": {
+    "mean_blue": 0.978,
+    "mean_len": 1.0,
+    "max_len_dev": 0.006,
+    "mean_len_dev": 0.0014,
+    "flat_zero_pixels": 0.0,
+    "mean_xy": [
+     0.0001,
+     0.0009
+    ]
+   },
+   "seam_score": {
+    "x": 1.047,
+    "y": 1.007
+   }
+  },
+  {
+   "file": "assets/materials/steel_rust_heavy/steel_rust_heavy_orm.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    64,
+    148,
+    18
+   ],
+   "channel_max": [
+    255,
+    250,
+    230
+   ],
+   "channel_mean": [
+    237.71,
+    203.96,
+    91.65
+   ],
+   "kind": "orm",
+   "orm": {
+    "ao": [
+     0.251,
+     1.0,
+     0.932
+    ],
+    "roughness": [
+     0.58,
+     0.98,
+     0.8
+    ],
+    "metallic": [
+     0.071,
+     0.902,
+     0.359
+    ]
+   },
+   "seam_score": {
+    "x": 1.058,
+    "y": 1.043
+   }
+  },
+  {
+   "file": "assets/materials/terrazzo_floor/terrazzo_floor_albedo.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    48,
+    53,
+    50
+   ],
+   "channel_max": [
+    246,
+    242,
+    229
+   ],
+   "channel_mean": [
+    175.17,
+    168.09,
+    150.68
+   ],
+   "kind": "albedo",
+   "mean_luminance": 0.66,
+   "seam_score": {
+    "x": 0.203,
+    "y": 0.195
+   },
+   "repetition": {
+    "peak": 0.024,
+    "lag_px": [
+     0,
+     -304
+    ],
+    "periodic_by_design": false
+   }
+  },
+  {
+   "file": "assets/materials/terrazzo_floor/terrazzo_floor_height.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "L",
+   "channel_min": [
+    0
+   ],
+   "channel_max": [
+    255
+   ],
+   "channel_mean": [
+    193.29
+   ],
+   "kind": "height",
+   "seam_score": {
+    "x": 0.256,
+    "y": 0.347
+   }
+  },
+  {
+   "file": "assets/materials/terrazzo_floor/terrazzo_floor_normal.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    80,
+    80,
+    242
+   ],
+   "channel_max": [
+    175,
+    175,
+    255
+   ],
+   "channel_mean": [
+    127.82,
+    127.82,
+    254.89
+   ],
+   "kind": "normal",
+   "normal": {
+    "mean_blue": 1.0,
+    "mean_len": 1.0,
+    "max_len_dev": 0.005,
+    "mean_len_dev": 0.0002,
+    "flat_zero_pixels": 0.0,
+    "mean_xy": [
+     0.0025,
+     0.0025
+    ]
+   },
+   "seam_score": {
+    "x": 1.032,
+    "y": 0.911
+   }
+  },
+  {
+   "file": "assets/materials/terrazzo_floor/terrazzo_floor_orm.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    174,
+    46,
+    0
+   ],
+   "channel_max": [
+    255,
+    230,
+    255
+   ],
+   "channel_mean": [
+    253.93,
+    82.32,
+    1.98
+   ],
+   "kind": "orm",
+   "orm": {
+    "ao": [
+     0.682,
+     1.0,
+     0.996
+    ],
+    "roughness": [
+     0.18,
+     0.902,
+     0.323
+    ],
+    "metallic": [
+     0.0,
+     1.0,
+     0.008
+    ]
+   },
+   "seam_score": {
+    "x": 0.17,
+    "y": 0.143
+   }
+  },
+  {
+   "file": "assets/materials/tile_ceramic_white_glazed/tile_ceramic_white_glazed_albedo.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    81,
+    73,
+    52
+   ],
+   "channel_max": [
+    238,
+    238,
+    230
+   ],
+   "channel_mean": [
+    214.38,
+    212.61,
+    202.78
+   ],
+   "kind": "albedo",
+   "mean_luminance": 0.832,
+   "seam_score": {
+    "x": 0.135,
+    "y": 0.136
+   },
+   "repetition": {
+    "peak": 0.75,
+    "lag_px": [
+     -341,
+     -341
+    ],
+    "periodic_by_design": true
+   }
+  },
+  {
+   "file": "assets/materials/tile_ceramic_white_glazed/tile_ceramic_white_glazed_height.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "L",
+   "channel_min": [
+    0
+   ],
+   "channel_max": [
+    255
+   ],
+   "channel_mean": [
+    182.76
+   ],
+   "kind": "height",
+   "seam_score": {
+    "x": 0.015,
+    "y": 0.013
+   }
+  },
+  {
+   "file": "assets/materials/tile_ceramic_white_glazed/tile_ceramic_white_glazed_normal.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    55,
+    55,
+    220
+   ],
+   "channel_max": [
+    200,
+    200,
+    255
+   ],
+   "channel_mean": [
+    127.51,
+    127.51,
+    254.16
+   ],
+   "kind": "normal",
+   "normal": {
+    "mean_blue": 0.997,
+    "mean_len": 1.0,
+    "max_len_dev": 0.006,
+    "mean_len_dev": 0.0002,
+    "flat_zero_pixels": 0.0,
+    "mean_xy": [
+     0.0001,
+     0.0001
+    ]
+   },
+   "seam_score": {
+    "x": 0.564,
+    "y": 0.607
+   }
+  },
+  {
+   "file": "assets/materials/tile_ceramic_white_glazed/tile_ceramic_white_glazed_orm.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    137,
+    19,
+    0
+   ],
+   "channel_max": [
+    255,
+    242,
+    0
+   ],
+   "channel_mean": [
+    249.31,
+    58.42,
+    0.0
+   ],
+   "kind": "orm",
+   "orm": {
+    "ao": [
+     0.537,
+     1.0,
+     0.978
+    ],
+    "roughness": [
+     0.075,
+     0.949,
+     0.229
+    ],
+    "metallic": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "seam_score": {
+    "x": 0.044,
+    "y": 0.056
+   }
+  },
+  {
+   "file": "assets/materials/trim_industrial/trim_industrial_albedo.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    8,
+    8,
+    8
+   ],
+   "channel_max": [
+    214,
+    184,
+    181
+   ],
+   "channel_mean": [
+    102.77,
+    97.3,
+    85.34
+   ],
+   "kind": "albedo",
+   "mean_luminance": 0.383,
+   "seam_score": {
+    "x": 1.115
+   },
+   "repetition": {
+    "peak": 0.846,
+    "lag_px": [
+     -256,
+     0
+    ],
+    "periodic_by_design": true
+   }
+  },
+  {
+   "file": "assets/materials/trim_industrial/trim_industrial_height.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "L",
+   "channel_min": [
+    0
+   ],
+   "channel_max": [
+    255
+   ],
+   "channel_mean": [
+    115.52
+   ],
+   "kind": "height",
+   "seam_score": {
+    "x": 1.035
+   }
+  },
+  {
+   "file": "assets/materials/trim_industrial/trim_industrial_normal.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    21,
+    15,
+    185
+   ],
+   "channel_max": [
+    234,
+    236,
+    255
+   ],
+   "channel_mean": [
+    127.9,
+    127.82,
+    253.99
+   ],
+   "kind": "normal",
+   "normal": {
+    "mean_blue": 0.996,
+    "mean_len": 1.0,
+    "max_len_dev": 0.005,
+    "mean_len_dev": 0.0006,
+    "flat_zero_pixels": 0.0,
+    "mean_xy": [
+     0.0031,
+     0.0025
+    ]
+   },
+   "seam_score": {
+    "x": 0.916
+   }
+  },
+  {
+   "file": "assets/materials/trim_industrial/trim_industrial_orm.png",
+   "errors": [],
+   "warnings": [
+    "seam score 1.74 > 1.6"
+   ],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    83,
+    64,
+    0
+   ],
+   "channel_max": [
+    255,
+    229,
+    255
+   ],
+   "channel_mean": [
+    247.76,
+    145.63,
+    91.93
+   ],
+   "kind": "orm",
+   "orm": {
+    "ao": [
+     0.325,
+     1.0,
+     0.972
+    ],
+    "roughness": [
+     0.251,
+     0.898,
+     0.571
+    ],
+    "metallic": [
+     0.0,
+     1.0,
+     0.361
+    ]
+   },
+   "seam_score": {
+    "x": 1.742
+   }
+  },
+  {
+   "file": "assets/materials/wood_planks_weathered/wood_planks_weathered_albedo.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    32,
+    27,
+    23
+   ],
+   "channel_max": [
+    176,
+    163,
+    146
+   ],
+   "channel_mean": [
+    121.8,
+    107.9,
+    92.27
+   ],
+   "kind": "albedo",
+   "mean_luminance": 0.43,
+   "seam_score": {
+    "x": 0.999,
+    "y": 0.833
+   },
+   "repetition": {
+    "peak": 0.4,
+    "lag_px": [
+     -41,
+     0
+    ],
+    "periodic_by_design": true
+   }
+  },
+  {
+   "file": "assets/materials/wood_planks_weathered/wood_planks_weathered_height.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "L",
+   "channel_min": [
+    0
+   ],
+   "channel_max": [
+    255
+   ],
+   "channel_mean": [
+    186.24
+   ],
+   "kind": "height",
+   "seam_score": {
+    "x": 1.021,
+    "y": 0.749
+   }
+  },
+  {
+   "file": "assets/materials/wood_planks_weathered/wood_planks_weathered_normal.png",
+   "errors": [
+    "visible seam (score 3.82 > 2.5)"
+   ],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    14,
+    11,
+    180
+   ],
+   "channel_max": [
+    240,
+    242,
+    255
+   ],
+   "channel_mean": [
+    127.5,
+    127.5,
+    252.03
+   ],
+   "kind": "normal",
+   "normal": {
+    "mean_blue": 0.988,
+    "mean_len": 1.0,
+    "max_len_dev": 0.006,
+    "mean_len_dev": 0.0018,
+    "flat_zero_pixels": 0.0,
+    "mean_xy": [
+     -0.0,
+     0.0
+    ]
+   },
+   "seam_score": {
+    "x": 1.018,
+    "y": 3.821
+   }
+  },
+  {
+   "file": "assets/materials/wood_planks_weathered/wood_planks_weathered_orm.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    64,
+    134,
+    0
+   ],
+   "channel_max": [
+    255,
+    240,
+    184
+   ],
+   "channel_mean": [
+    243.97,
+    210.38,
+    0.13
+   ],
+   "kind": "orm",
+   "orm": {
+    "ao": [
+     0.251,
+     1.0,
+     0.957
+    ],
+    "roughness": [
+     0.525,
+     0.941,
+     0.825
+    ],
+    "metallic": [
+     0.0,
+     0.722,
+     0.001
+    ]
+   },
+   "seam_score": {
+    "x": 0.967,
+    "y": 0.741
+   }
+  },
+  {
+   "file": "assets/props/control_desk_a/textures/control_desk_a_albedo.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    0,
+    0,
+    0
+   ],
+   "channel_max": [
+    231,
+    227,
+    210
+   ],
+   "channel_mean": [
+    111.38,
+    110.75,
+    104.79
+   ],
+   "kind": "albedo",
+   "mean_luminance": 0.433
+  },
+  {
+   "file": "assets/props/control_desk_a/textures/control_desk_a_normal.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    17,
+    14,
+    186
+   ],
+   "channel_max": [
+    238,
+    240,
+    255
+   ],
+   "channel_mean": [
+    127.58,
+    127.56,
+    251.92
+   ],
+   "kind": "normal",
+   "normal": {
+    "mean_blue": 0.988,
+    "mean_len": 1.0,
+    "max_len_dev": 0.006,
+    "mean_len_dev": 0.0011,
+    "flat_zero_pixels": 0.0,
+    "mean_xy": [
+     0.0006,
+     0.0005
+    ]
+   }
+  },
+  {
+   "file": "assets/props/control_desk_a/textures/control_desk_a_orm.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    42,
+    38,
+    0
+   ],
+   "channel_max": [
+    255,
+    244,
+    255
+   ],
+   "channel_mean": [
+    236.9,
+    156.87,
+    7.02
+   ],
+   "kind": "orm",
+   "orm": {
+    "ao": [
+     0.165,
+     1.0,
+     0.929
+    ],
+    "roughness": [
+     0.149,
+     0.957,
+     0.615
+    ],
+    "metallic": [
+     0.0,
+     1.0,
+     0.028
+    ]
+   }
+  },
+  {
+   "file": "assets/props/distribution_transformer_a/textures/distribution_transformer_a_albedo.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    14,
+    14,
+    14
+   ],
+   "channel_max": [
+    238,
+    234,
+    217
+   ],
+   "channel_mean": [
+    100.06,
+    98.53,
+    84.14
+   ],
+   "kind": "albedo",
+   "mean_luminance": 0.384
+  },
+  {
+   "file": "assets/props/distribution_transformer_a/textures/distribution_transformer_a_normal.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    6,
+    6,
+    165
+   ],
+   "channel_max": [
+    249,
+    249,
+    255
+   ],
+   "channel_mean": [
+    127.6,
+    127.56,
+    251.38
+   ],
+   "kind": "normal",
+   "normal": {
+    "mean_blue": 0.986,
+    "mean_len": 1.0,
+    "max_len_dev": 0.006,
+    "mean_len_dev": 0.001,
+    "flat_zero_pixels": 0.0,
+    "mean_xy": [
+     0.0008,
+     0.0005
+    ]
+   }
+  },
+  {
+   "file": "assets/props/distribution_transformer_a/textures/distribution_transformer_a_orm.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    60,
+    16,
+    0
+   ],
+   "channel_max": [
+    255,
+    245,
+    255
+   ],
+   "channel_mean": [
+    230.94,
+    150.62,
+    27.81
+   ],
+   "kind": "orm",
+   "orm": {
+    "ao": [
+     0.235,
+     1.0,
+     0.906
+    ],
+    "roughness": [
+     0.063,
+     0.961,
+     0.591
+    ],
+    "metallic": [
+     0.0,
+     1.0,
+     0.109
+    ]
+   }
+  },
+  {
+   "file": "assets/props/gate_valve_dn300/textures/gate_valve_dn300_albedo.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    12,
+    12,
+    8
+   ],
+   "channel_max": [
+    230,
+    225,
+    208
+   ],
+   "channel_mean": [
+    108.11,
+    92.47,
+    78.52
+   ],
+   "kind": "albedo",
+   "mean_luminance": 0.372
+  },
+  {
+   "file": "assets/props/gate_valve_dn300/textures/gate_valve_dn300_normal.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    6,
+    6,
+    151
+   ],
+   "channel_max": [
+    250,
+    252,
+    255
+   ],
+   "channel_mean": [
+    127.61,
+    127.57,
+    251.03
+   ],
+   "kind": "normal",
+   "normal": {
+    "mean_blue": 0.984,
+    "mean_len": 1.0,
+    "max_len_dev": 0.006,
+    "mean_len_dev": 0.0012,
+    "flat_zero_pixels": 0.0,
+    "mean_xy": [
+     0.0009,
+     0.0006
+    ]
+   }
+  },
+  {
+   "file": "assets/props/gate_valve_dn300/textures/gate_valve_dn300_orm.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    60,
+    69,
+    0
+   ],
+   "channel_max": [
+    255,
+    245,
+    255
+   ],
+   "channel_mean": [
+    229.92,
+    190.59,
+    29.01
+   ],
+   "kind": "orm",
+   "orm": {
+    "ao": [
+     0.235,
+     1.0,
+     0.902
+    ],
+    "roughness": [
+     0.271,
+     0.961,
+     0.747
+    ],
+    "metallic": [
+     0.0,
+     1.0,
+     0.114
+    ]
+   }
+  },
+  {
+   "file": "assets/props/junction_box_wall_a/textures/junction_box_wall_a_albedo.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    0,
+    0,
+    0
+   ],
+   "channel_max": [
+    251,
+    246,
+    230
+   ],
+   "channel_mean": [
+    122.82,
+    122.86,
+    116.08
+   ],
+   "kind": "albedo",
+   "mean_luminance": 0.48
+  },
+  {
+   "file": "assets/props/junction_box_wall_a/textures/junction_box_wall_a_normal.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    1,
+    1,
+    139
+   ],
+   "channel_max": [
+    254,
+    254,
+    255
+   ],
+   "channel_mean": [
+    127.59,
+    127.55,
+    246.43
+   ],
+   "kind": "normal",
+   "normal": {
+    "mean_blue": 0.966,
+    "mean_len": 1.0,
+    "max_len_dev": 0.006,
+    "mean_len_dev": 0.0014,
+    "flat_zero_pixels": 0.0,
+    "mean_xy": [
+     0.0007,
+     0.0004
+    ]
+   }
+  },
+  {
+   "file": "assets/props/junction_box_wall_a/textures/junction_box_wall_a_orm.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    42,
+    38,
+    0
+   ],
+   "channel_max": [
+    255,
+    221,
+    255
+   ],
+   "channel_mean": [
+    227.36,
+    120.24,
+    45.87
+   ],
+   "kind": "orm",
+   "orm": {
+    "ao": [
+     0.165,
+     1.0,
+     0.892
+    ],
+    "roughness": [
+     0.149,
+     0.867,
+     0.472
+    ],
+    "metallic": [
+     0.0,
+     1.0,
+     0.18
+    ]
+   }
+  },
+  {
+   "file": "assets/props/oil_drum_200l/textures/oil_drum_200l_albedo.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    16,
+    15,
+    14
+   ],
+   "channel_max": [
+    240,
+    236,
+    219
+   ],
+   "channel_mean": [
+    117.47,
+    86.06,
+    73.05
+   ],
+   "kind": "albedo",
+   "mean_luminance": 0.36
+  },
+  {
+   "file": "assets/props/oil_drum_200l/textures/oil_drum_200l_normal.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    3,
+    3,
+    153
+   ],
+   "channel_max": [
+    252,
+    252,
+    255
+   ],
+   "channel_mean": [
+    127.59,
+    127.57,
+    250.77
+   ],
+   "kind": "normal",
+   "normal": {
+    "mean_blue": 0.983,
+    "mean_len": 1.0,
+    "max_len_dev": 0.006,
+    "mean_len_dev": 0.0013,
+    "flat_zero_pixels": 0.0,
+    "mean_xy": [
+     0.0007,
+     0.0005
+    ]
+   }
+  },
+  {
+   "file": "assets/props/oil_drum_200l/textures/oil_drum_200l_orm.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    60,
+    45,
+    0
+   ],
+   "channel_max": [
+    255,
+    244,
+    255
+   ],
+   "channel_mean": [
+    229.24,
+    166.1,
+    17.08
+   ],
+   "kind": "orm",
+   "orm": {
+    "ao": [
+     0.235,
+     1.0,
+     0.899
+    ],
+    "roughness": [
+     0.176,
+     0.957,
+     0.651
+    ],
+    "metallic": [
+     0.0,
+     1.0,
+     0.067
+    ]
+   }
+  },
+  {
+   "file": "assets/props/relay_cabinet_a/textures/relay_cabinet_a_albedo.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    11,
+    11,
+    11
+   ],
+   "channel_max": [
+    249,
+    245,
+    233
+   ],
+   "channel_mean": [
+    97.62,
+    101.12,
+    85.8
+   ],
+   "kind": "albedo",
+   "mean_luminance": 0.389
+  },
+  {
+   "file": "assets/props/relay_cabinet_a/textures/relay_cabinet_a_normal.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    3,
+    3,
+    154
+   ],
+   "channel_max": [
+    252,
+    251,
+    255
+   ],
+   "channel_mean": [
+    127.55,
+    127.53,
+    251.01
+   ],
+   "kind": "normal",
+   "normal": {
+    "mean_blue": 0.984,
+    "mean_len": 1.001,
+    "max_len_dev": 0.006,
+    "mean_len_dev": 0.0011,
+    "flat_zero_pixels": 0.0,
+    "mean_xy": [
+     0.0004,
+     0.0002
+    ]
+   }
+  },
+  {
+   "file": "assets/props/relay_cabinet_a/textures/relay_cabinet_a_orm.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    38,
+    37,
+    0
+   ],
+   "channel_max": [
+    255,
+    244,
+    255
+   ],
+   "channel_mean": [
+    233.71,
+    149.65,
+    9.2
+   ],
+   "kind": "orm",
+   "orm": {
+    "ao": [
+     0.149,
+     1.0,
+     0.917
+    ],
+    "roughness": [
+     0.145,
+     0.957,
+     0.587
+    ],
+    "metallic": [
+     0.0,
+     1.0,
+     0.036
+    ]
+   }
+  },
+  {
+   "file": "assets/props/shelving_steel_a_loaded/textures/shelving_steel_a_loaded_albedo.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    11,
+    11,
+    11
+   ],
+   "channel_max": [
+    231,
+    223,
+    207
+   ],
+   "channel_mean": [
+    114.58,
+    111.07,
+    102.33
+   ],
+   "kind": "albedo",
+   "mean_luminance": 0.436
+  },
+  {
+   "file": "assets/props/shelving_steel_a_loaded/textures/shelving_steel_a_loaded_normal.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    18,
+    16,
+    187
+   ],
+   "channel_max": [
+    237,
+    240,
+    255
+   ],
+   "channel_mean": [
+    127.52,
+    127.49,
+    251.69
+   ],
+   "kind": "normal",
+   "normal": {
+    "mean_blue": 0.987,
+    "mean_len": 1.0,
+    "max_len_dev": 0.006,
+    "mean_len_dev": 0.0009,
+    "flat_zero_pixels": 0.0,
+    "mean_xy": [
+     0.0001,
+     -0.0001
+    ]
+   }
+  },
+  {
+   "file": "assets/props/shelving_steel_a_loaded/textures/shelving_steel_a_loaded_orm.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    60,
+    85,
+    0
+   ],
+   "channel_max": [
+    255,
+    250,
+    255
+   ],
+   "channel_mean": [
+    230.73,
+    167.31,
+    10.29
+   ],
+   "kind": "orm",
+   "orm": {
+    "ao": [
+     0.235,
+     1.0,
+     0.905
+    ],
+    "roughness": [
+     0.333,
+     0.98,
+     0.656
+    ],
+    "metallic": [
+     0.0,
+     1.0,
+     0.04
+    ]
+   }
+  },
+  {
+   "file": "assets/props/steel_locker_double/textures/steel_locker_double_albedo.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    11,
+    11,
+    11
+   ],
+   "channel_max": [
+    246,
+    242,
+    230
+   ],
+   "channel_mean": [
+    112.58,
+    116.82,
+    103.08
+   ],
+   "kind": "albedo",
+   "mean_luminance": 0.451
+  },
+  {
+   "file": "assets/props/steel_locker_double/textures/steel_locker_double_normal.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    3,
+    3,
+    153
+   ],
+   "channel_max": [
+    252,
+    252,
+    255
+   ],
+   "channel_mean": [
+    127.54,
+    127.44,
+    251.6
+   ],
+   "kind": "normal",
+   "normal": {
+    "mean_blue": 0.987,
+    "mean_len": 1.0,
+    "max_len_dev": 0.006,
+    "mean_len_dev": 0.0011,
+    "flat_zero_pixels": 0.0,
+    "mean_xy": [
+     0.0003,
+     -0.0005
+    ]
+   }
+  },
+  {
+   "file": "assets/props/steel_locker_double/textures/steel_locker_double_orm.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    38,
+    17,
+    0
+   ],
+   "channel_max": [
+    255,
+    254,
+    255
+   ],
+   "channel_mean": [
+    227.75,
+    153.12,
+    13.06
+   ],
+   "kind": "orm",
+   "orm": {
+    "ao": [
+     0.149,
+     1.0,
+     0.893
+    ],
+    "roughness": [
+     0.067,
+     0.996,
+     0.6
+    ],
+    "metallic": [
+     0.0,
+     1.0,
+     0.051
+    ]
+   }
+  },
+  {
+   "file": "assets/props/switchgear_panel_a/textures/switchgear_panel_a_albedo.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    9,
+    9,
+    9
+   ],
+   "channel_max": [
+    249,
+    245,
+    242
+   ],
+   "channel_mean": [
+    113.92,
+    115.63,
+    108.52
+   ],
+   "kind": "albedo",
+   "mean_luminance": 0.45
+  },
+  {
+   "file": "assets/props/switchgear_panel_a/textures/switchgear_panel_a_normal.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    5,
+    6,
+    159
+   ],
+   "channel_max": [
+    246,
+    249,
+    255
+   ],
+   "channel_mean": [
+    127.59,
+    127.57,
+    251.24
+   ],
+   "kind": "normal",
+   "normal": {
+    "mean_blue": 0.985,
+    "mean_len": 1.0,
+    "max_len_dev": 0.006,
+    "mean_len_dev": 0.0011,
+    "flat_zero_pixels": 0.0,
+    "mean_xy": [
+     0.0007,
+     0.0005
+    ]
+   }
+  },
+  {
+   "file": "assets/props/switchgear_panel_a/textures/switchgear_panel_a_orm.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    40,
+    13,
+    0
+   ],
+   "channel_max": [
+    255,
+    245,
+    255
+   ],
+   "channel_mean": [
+    235.22,
+    142.5,
+    13.85
+   ],
+   "kind": "orm",
+   "orm": {
+    "ao": [
+     0.157,
+     1.0,
+     0.922
+    ],
+    "roughness": [
+     0.051,
+     0.961,
+     0.559
+    ],
+    "metallic": [
+     0.0,
+     1.0,
+     0.054
+    ]
+   }
+  },
+  {
+   "file": "assets/props/tool_cabinet_a/textures/tool_cabinet_a_albedo.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    20,
+    17,
+    14
+   ],
+   "channel_max": [
+    235,
+    229,
+    207
+   ],
+   "channel_mean": [
+    122.22,
+    119.4,
+    100.96
+   ],
+   "kind": "albedo",
+   "mean_luminance": 0.465
+  },
+  {
+   "file": "assets/props/tool_cabinet_a/textures/tool_cabinet_a_normal.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    15,
+    16,
+    185
+   ],
+   "channel_max": [
+    239,
+    239,
+    255
+   ],
+   "channel_mean": [
+    127.52,
+    127.49,
+    252.08
+   ],
+   "kind": "normal",
+   "normal": {
+    "mean_blue": 0.989,
+    "mean_len": 1.0,
+    "max_len_dev": 0.006,
+    "mean_len_dev": 0.0009,
+    "flat_zero_pixels": 0.0,
+    "mean_xy": [
+     0.0002,
+     -0.0001
+    ]
+   }
+  },
+  {
+   "file": "assets/props/tool_cabinet_a/textures/tool_cabinet_a_orm.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    60,
+    38,
+    0
+   ],
+   "channel_max": [
+    255,
+    248,
+    255
+   ],
+   "channel_mean": [
+    235.58,
+    178.33,
+    4.35
+   ],
+   "kind": "orm",
+   "orm": {
+    "ao": [
+     0.235,
+     1.0,
+     0.924
+    ],
+    "roughness": [
+     0.149,
+     0.973,
+     0.699
+    ],
+    "metallic": [
+     0.0,
+     1.0,
+     0.017
+    ]
+   }
+  },
+  {
+   "file": "assets/props/workbench_steel_a/textures/workbench_steel_a_albedo.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    19,
+    19,
+    17
+   ],
+   "channel_max": [
+    231,
+    224,
+    208
+   ],
+   "channel_mean": [
+    115.41,
+    103.42,
+    79.59
+   ],
+   "kind": "albedo",
+   "mean_luminance": 0.409
+  },
+  {
+   "file": "assets/props/workbench_steel_a/textures/workbench_steel_a_normal.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    29,
+    15,
+    188
+   ],
+   "channel_max": [
+    226,
+    240,
+    255
+   ],
+   "channel_mean": [
+    127.55,
+    127.52,
+    252.85
+   ],
+   "kind": "normal",
+   "normal": {
+    "mean_blue": 0.992,
+    "mean_len": 1.0,
+    "max_len_dev": 0.006,
+    "mean_len_dev": 0.001,
+    "flat_zero_pixels": 0.0,
+    "mean_xy": [
+     0.0004,
+     0.0002
+    ]
+   }
+  },
+  {
+   "file": "assets/props/workbench_steel_a/textures/workbench_steel_a_orm.png",
+   "errors": [],
+   "warnings": [],
+   "size": [
+    1024,
+    1024
+   ],
+   "mode": "RGB",
+   "channel_min": [
+    60,
+    52,
+    0
+   ],
+   "channel_max": [
+    255,
+    244,
+    255
+   ],
+   "channel_mean": [
+    234.24,
+    164.44,
+    21.58
+   ],
+   "kind": "orm",
+   "orm": {
+    "ao": [
+     0.235,
+     1.0,
+     0.919
+    ],
+    "roughness": [
+     0.204,
+     0.957,
+     0.645
+    ],
+    "metallic": [
+     0.0,
+     1.0,
+     0.085
+    ]
+   }
+  }
+ ]
+}
