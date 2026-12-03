@@ -38,7 +38,8 @@ DAM = dict(x_up=262, crest_w=10, crest_y=126, slope=0.72, lift=3,
            gallery_low=dict(x=267, y=69, z0=150, z1=372), gallery_high=dict(x=266, y=100, z0=132, z1=384))
 
 PADS = [  # flattened ground: id, rect, y, blend distance
-    dict(id="pad_powerhouse", rect=(316, 202, 346, 260), y=65, blend=3),
+    dict(id="pad_powerhouse", rect=(316, 202, 352, 260), y=65, blend=3),
+    dict(id="pad_yard", rect=(314, 176, 358, 203), y=65, blend=2),
     dict(id="pad_switchyard", rect=(430, 186, 494, 236), y=72, blend=10),
     dict(id="pad_works", rect=(500, 372, 724, 426), y=68, blend=10),
     dict(id="pad_square", rect=(594, 156, 642, 206), y=75, blend=8),
@@ -52,7 +53,7 @@ QUARRY = dict(cx=500, cz=64, benches=[(26, 104), (42, 116), (56, 128)])
 # pts are (x, z, y); y None = follow (smoothed) terrain. kind: asphalt|dirt|rail
 ROADS = [
     dict(id="R1", name="Valley Road", kind="asphalt", w=7, pts=[(895, 306, None), (862, 292, None), (820, 264, None), (700, 262, None), (520, 262, None)]),
-    dict(id="R2", name="Powerhouse Road", kind="asphalt", w=6, pts=[(520, 262, None), (470, 250, None), (420, 246, None), (380, 242, 67), (347, 254, 65)]),
+    dict(id="R2", name="Powerhouse Road", kind="asphalt", w=6, pts=[(520, 262, None), (470, 250, None), (420, 232, None), (392, 210, None), (372, 192, 66), (358, 182, 65)]),
     dict(id="R3", name="Upper Road", kind="asphalt", w=6, contour=dict(x_from=790, x_to=272, y_from=77, y_to=126, side="N"),
          tail=[(268, 112, 126), (267, 124, 126)], head=[(800, 206, None), (800, 176, None)]),
     dict(id="R4", name="Founders' Prospect", kind="asphalt", w=7, pts=[(618, 262, None), (618, 206, None)]),

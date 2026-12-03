@@ -1,0 +1,95 @@
+{
+ "id": "chair_wood_a",
+ "file": "chair_wood_a/chair_wood_a.glb",
+ "bytes": 3076160,
+ "header": {
+  "magic": "glTF",
+  "version": 2,
+  "declared_length": 3076160,
+  "actual_length": 3076160,
+  "ok": true
+ },
+ "trimesh_reload": {
+  "ok": true,
+  "geometries": 5,
+  "vertices": 668,
+  "triangles": 380,
+  "has_uv": true,
+  "bounds_min": [
+   -0.22,
+   -0.0007,
+   -0.244
+  ],
+  "bounds_max": [
+   0.22,
+   0.8457,
+   0.218
+  ]
+ },
+ "attributes": [
+  "NORMAL",
+  "POSITION",
+  "TEXCOORD_0"
+ ],
+ "required_attributes_present": true,
+ "materials": 1,
+ "textures": 3,
+ "images": 3,
+ "double_sided": false,
+ "triangles": 380,
+ "vertices": 668,
+ "dimensions_m": {
+  "width_x_m": 0.44,
+  "depth_y_m": 0.462,
+  "height_z_m": 0.846
+ },
+ "uv": {
+  "method": "strict-inside pixel-centre raster of every triangle at 2048x2048; a pixel claimed by 2 different triangles = overlap",
+  "overlapping_pixels": 0,
+  "covered_pixels": 3447172,
+  "overlap_fraction": 0.0,
+  "result": "PASS",
+  "mirrored_triangles": 0,
+  "degenerate_uv_triangles": 0,
+  "texel_density_px_per_m_1024": {
+   "min": 133.3,
+   "p10": 236.1,
+   "median": 372.2,
+   "p90": 827.1,
+   "max": 1194.3
+  },
+  "uv_stretch_ratio_area_weighted": {
+   "median": 1.003,
+   "p95": 1.055
+  },
+  "texel_density_area_weighted_px_per_m_1024": {
+   "p10": 364.2,
+   "median": 731.0,
+   "p90": 1194.3
+  },
+  "uv_stretch_ratio": {
+   "median": 1.008,
+   "p95": 1.055,
+   "max": 1.35
+  }
+ },
+ "texture_sizes_px": {
+  "albedo": [
+   1024,
+   1024
+  ],
+  "normal": [
+   1024,
+   1024
+  ],
+  "orm": [
+   1024,
+   1024
+  ]
+ },
+ "object_count": 5,
+ "pass": true,
+ "flipped_vs_normals": 0,
+ "bake_s": 10.3,
+ "blender_s": 81.5
+}
