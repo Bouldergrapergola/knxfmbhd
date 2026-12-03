@@ -689,7 +689,12 @@ def build_all(w, ctx):
         x0, z0, x1, z1 = b["rect"]
         occupied[x0 - 3:x1 + 4, z0 - 5:z1 + 6] = True
         if b["style"] == "powerhouse":
-            info = powerhouse(w, b, ctx)
+            import slice_powerhouse as SP
+            ctx["rep_slice"] = SP.build(w, ctx)
+            ctx["containers"].extend(ctx["placements"].anchors.get("containers", []))
+            sx0, sz0, sx1, sz1 = SP.SLICE_BOX
+            occupied[sx0:sx1 + 1, sz0:sz1 + 1] = True
+            info = dict(floor_y=SP.FL, top_y=SP.EAVE + 5, slice="M4 vertical slice")
         elif b["style"] == "batching_plant":
             info = batching_plant(w, b, ctx)
         else:
@@ -698,7 +703,7 @@ def build_all(w, ctx):
             info.update(INTERIOR[st["interior"]](w, f, gy, b, st, rng))
         resolved.append(dict(id=b["id"], name=b["name"], style=b["style"], rect=list(b["rect"]), front=b["front"],
                              floors=b["floors"], storey_height=b["fh"], district=b["district"],
-                             status="first detailed pass" if b["id"] == "P01" else b["status"], **info))
+                             status="vertical slice (M4)" if b["id"] == "P01" else b["status"], **info))
         if "chimney" in b:
             cx, cz, h = b["chimney"]
             gy = int(ctx["Hi"][cx, cz])
@@ -730,6 +735,7 @@ def build_all(w, ctx):
     rep["props_placed"] = len(ctx["props"])
     rep["containers_placed"] = len(ctx["containers"])
     ctx["buildings_resolved"] = resolved
+    rep["slice"] = ctx.get("rep_slice")
     import gameplay as G
     ctx["gameplay"] = G.build(w, ctx)
     rep["gameplay_validation"] = ctx["gameplay"]["validation"]
