@@ -83,7 +83,18 @@ def main():
             stage("structures", t)
 
     t = time.time()
+    from zworld.connect import fix_connections
+    rep["connections_fixed"] = fix_connections(w)
+    stage("connections", t)
+
+    t = time.time()
     rep["unsupported_water_blocks"] = validate.water_containment(w)
+    rpt = ROOT / ".cache" / "mc" / "blocks-1.21.1.json"
+    if rpt.exists():
+        from zworld.states import check_palette
+        rep["block_states"] = check_palette(w, str(rpt))
+    else:
+        rep["block_states"] = "skipped: run tools/mc_server.py reports first"
     rep["palette_size"] = len(w.palette)
     rep["non_air_blocks"] = int((w.b != 0).sum())
     w.save(out / "world.npz")
@@ -104,6 +115,23 @@ def main():
     plan_json["ROADS_RESOLVED"] = rroads
     plan_json["BUILDINGS_RESOLVED"] = ctx.get("buildings_resolved", [])
     (out / "data" / "masterplan.json").write_text(json.dumps(plan_json, indent=1))
+    Pl = ctx.get("placements")
+    if Pl:
+        (out / "data" / "placements_layerB.json").write_text(json.dumps(dict(
+            schema="zodiac.advantage.placements/0.1", map=P.MAP["id"], units="metres = blocks",
+            axes="x east, y up, z south; pos is the asset origin (floor props: footprint centre on the floor top)",
+            yaw="degrees, 0 = asset front faces south (+Z), 90 west, 180 north, 270 east",
+            layers="Layer A = vanilla blocks in the world data (fallback_cells); Layer B = this manifest",
+            items=Pl.items), indent=1))
+        (out / "data" / "rooms.json").write_text(json.dumps(Pl.rooms, indent=1))
+        t = time.time()
+        from zworld import reach as RC
+        rbox = (280, 55, 168, 372, 112, 312)
+        res = RC.reach(w, rbox, [(360, 66, 182), (362, 66, 186)])
+        targets = {k: v for k, v in Pl.anchors.items() if k != "containers"}
+        targets.update({c["id"]: c["pos"] for c in Pl.anchors.get("containers", [])})
+        rep["slice_reachability"] = RC.report(res, targets, Pl.rooms)
+        stage("reachability", t)
     if gp:
         (out / "data" / "gameplay.json").write_text(json.dumps(gp, indent=1))
 

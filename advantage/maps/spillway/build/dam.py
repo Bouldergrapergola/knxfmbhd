@@ -112,10 +112,7 @@ def build_dam(w, rng):
         w.fill(xu - 5, 92, zu - 2, xu - 4, 103, zu + 2, "air")
         w.fill(xu - 5, 92, zu - 2, xu - 5, 103, zu + 2, "iron_bars[north=true,south=true]")
         w.fill(xu - 5, 109, zu - 3, xu - 1, 109, zu + 3, "smooth_stone_slab[type=bottom]")
-        for y in range(84, 104):
-            x = face_x(y)
-            w.fill(x + 1, y, zu - 1, x + 2, y, zu + 1, "gray_concrete" if y % 6 == 0 else "cyan_terracotta")
-        w.fill(face_x(84) + 1, 82, zu - 1, 317, 84, zu + 1, "cyan_terracotta")
+        # downstream penstocks are authored in slice_powerhouse.penstocks (M4)
 
     # --- inspection galleries, shaft, adits ---------------------------------
     gl, gh = D["gallery_low"], D["gallery_high"]
