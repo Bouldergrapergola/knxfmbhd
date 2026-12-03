@@ -1,0 +1,103 @@
+{
+ "bands": [
+  {
+   "index": 0,
+   "name": "hazard_stripe",
+   "v_range_px": [
+    0,
+    127
+   ],
+   "v_range_uv": [
+    0.875,
+    1.0
+   ]
+  },
+  {
+   "index": 1,
+   "name": "painted_edge_strip",
+   "v_range_px": [
+    128,
+    255
+   ],
+   "v_range_uv": [
+    0.75,
+    0.875
+   ]
+  },
+  {
+   "index": 2,
+   "name": "bolt_row",
+   "v_range_px": [
+    256,
+    383
+   ],
+   "v_range_uv": [
+    0.625,
+    0.75
+   ]
+  },
+  {
+   "index": 3,
+   "name": "rubber_gasket",
+   "v_range_px": [
+    384,
+    511
+   ],
+   "v_range_uv": [
+    0.5,
+    0.625
+   ]
+  },
+  {
+   "index": 4,
+   "name": "cable_tray_rail",
+   "v_range_px": [
+    512,
+    639
+   ],
+   "v_range_uv": [
+    0.375,
+    0.5
+   ]
+  },
+  {
+   "index": 5,
+   "name": "kick_plate",
+   "v_range_px": [
+    640,
+    767
+   ],
+   "v_range_uv": [
+    0.25,
+    0.375
+   ]
+  },
+  {
+   "index": 6,
+   "name": "door_frame_steel",
+   "v_range_px": [
+    768,
+    895
+   ],
+   "v_range_uv": [
+    0.125,
+    0.25
+   ]
+  },
+  {
+   "index": 7,
+   "name": "primer_red_strip",
+   "v_range_px": [
+    896,
+    1023
+   ],
+   "v_range_uv": [
+    0.0,
+    0.125
+   ]
+  }
+ ],
+ "tile_m_u": 1.024,
+ "band_height_m": 0.128,
+ "tileable": "u-only"
+}
