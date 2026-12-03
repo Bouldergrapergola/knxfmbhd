@@ -12,6 +12,7 @@ import plan as P
 
 def build(w, ctx):
     Hi = ctx["Hi"]
+    A = ctx["placements"].anchors if ctx.get("placements") else {}
 
     def g(x, z):
         return [int(x), int(Hi[x, z]) + 1, int(z)]
@@ -60,12 +61,21 @@ def build(w, ctx):
         dict(id="NPC_CREST_PATROL", name="Dam crest patrol", archetype="guard", count=[2, 3],
              path=[[267, 127, 124], [267, 127, 258], [267, 127, 388]]),
         dict(id="NPC_BOSS_POWERHOUSE", name="Powerhouse holdout ('the Shift Engineer')", archetype="boss", count=[1, 1],
-             escort=[3, 4], spawn_chance=0.3, anchors=[[322, 73, 226], [336, 66, 230], [267, 70, 250]]),
+             escort=[3, 4], spawn_chance=0.3, anchors=[A["control_room"], A["boss_camp"], A["turbine_gallery"]]),
     ]
     L = lambda i, name, bld, tier, tags, **kw: dict(id=i, name=name, building=bld, tier=tier, tags=tags, **kw)  # noqa: E731
     loot = [
-        L("LZ_P01_CONTROL", "Control gallery", "P01", 5, ["electronics", "documents", "keys"], locked="KEY_CONTROL_GALLERY"),
-        L("LZ_P01_HALL", "Generator floor and unit 3 pit", "P01", 3, ["tools", "industrial", "copper"]),
+        L("LZ_P01_CONTROL", "Unit control room and relay room", "P01", 5, ["electronics", "documents", "keys"],
+          locked="KEY_CONTROL_GALLERY", rooms=["P01-control", "P01-relay", "P01-office"]),
+        L("LZ_P01_HALL", "Generator floor, erection bay and unit 3 pit", "P01", 3, ["tools", "industrial", "copper"],
+          rooms=["P01-hall", "P01-erection-bay"]),
+        L("LZ_P01_SERVICE", "Workshop, spares store and switchgear room", "P01", 3, ["tools", "electronics", "industrial"],
+          rooms=["P01-workshop", "P01-stores", "P01-switchgear"]),
+        L("LZ_P01_TURBINE", "Turbine gallery (partly flooded)", "P01", 4, ["stash", "copper"], rooms=["P01-turbine-gallery"]),
+        L("LZ_A01_OFFICES", "Service block offices and archive", "A01", 3, ["documents", "valuables", "keys"],
+          rooms=["A01-chief", "A01-maint", "A01-drawing", "A01-archive", "A01-guard"]),
+        L("LZ_A01_SERVICES", "Service block lockers, canteen, battery room", "A01", 2, ["clothing", "provisions", "electronics"],
+          rooms=["A01-lockers", "A01-canteen", "A01-battery", "A01-comms"]),
         L("LZ_DAM_HIGH_ADIT", "Upper gallery north dead end", "D01", 4, ["stash", "military"]),
         L("LZ_DAM_LOW", "Lower gallery", "D01", 2, ["tools", "industrial"]),
         L("LZ_P04_HOIST", "Spillway hoist house", "P04", 3, ["tools", "keys"]),
@@ -96,8 +106,8 @@ def build(w, ctx):
     pois += [dict(id=m["id"], name=m["name"], kind="landmark", pos=g(m["x"], m["z"]), height=m["h"]) for m in P.LANDMARKS]
     quests = [
         dict(id="QL_GATE3", name="Jammed gate No. 3", pos=[266, 127, 288], tags=["inspect", "photograph"]),
-        dict(id="QL_LOGBOOK", name="Shift logbook, control gallery", pos=[322, 73, 226], tags=["retrieve", "documents"]),
-        dict(id="QL_UNIT3", name="Unit 3 stator pit", pos=[331, 62, 234], tags=["plant_item", "inspect"]),
+        dict(id="QL_LOGBOOK", name="Shift logbook, control room", pos=A["logbook"], tags=["retrieve", "documents"]),
+        dict(id="QL_UNIT3", name="Unit 3 turbine pit", pos=A["g3_pit_bottom"], tags=["plant_item", "inspect"]),
         dict(id="QL_BELFRY", name="Drowned church bell", pos=bell, tags=["interact", "signal"]),
         dict(id="QL_ADMIN_SAFE", name="Payroll safe", pos=fb("T02", 575, 232), tags=["retrieve", "valuables"]),
         dict(id="QL_T2", name="Burnt transformer T2", pos=g(455, 226), tags=["inspect", "sample"]),
@@ -110,7 +120,8 @@ def build(w, ctx):
         dict(id="IO_RELAY_BREAKER", name="110 kV breaker control", pos=fb("P02", 482, 195), effect="EV_POWER_RESTORE"),
         dict(id="IO_BOTTOM_OUTLET", name="Bottom outlet hoist", pos=fb("P04", 263, 391), effect="EV_OUTLET_SURGE"),
         dict(id="IO_CREST_BARRIER", name="Crest road barrier", pos=[267, 127, 122], effect="toggle_passage"),
-        dict(id="IO_ADIT_DOOR", name="Gallery adit door", pos=[318, 66, 250], effect="door", locked="KEY_GALLERY"),
+        dict(id="IO_ADIT_DOOR", name="Gallery adit door", pos=A["adit_door"], effect="door", locked="KEY_GALLERY"),
+        dict(id="IO_TOE_STAIR", name="Dam face maintenance stair (bottom)", pos=A["toe_stair_bottom"], effect="route"),
         dict(id="IO_DIVERSION_HATCH", name="Diversion tunnel hatch", pos=[290, 72, 330], effect="EX_DIVERSION"),
         dict(id="IO_CHURCH_BELL", name="Church bell", pos=bell, effect="EV_BELL"),
         dict(id="IO_FIRE_SIREN", name="Fire station siren", pos=fb("T14", 599, 280), effect="EV_SIREN"),
@@ -136,7 +147,7 @@ def build(w, ctx):
               player_spawn_regions=spawns, extraction_zones=extracts, npc_spawn_regions=npcs, loot_zones=loot,
               containers=ctx["containers"], points_of_interest=pois, quest_locations=quests,
               interactive_objects=inter, restricted_regions=restricted, environmental_events=events,
-              prop_instances=ctx["props"],
+              rooms=ctx["placements"].rooms if ctx.get("placements") else [],
               assumptions=["10-14 players per raid, 35-40 min raid (design target, untested)",
                            "spawn group -> allowed extracts mapping is a proposal",
                            "keys, items and NPC archetypes are placeholder tags"])
@@ -146,8 +157,8 @@ def build(w, ctx):
 
 def validate(w, gp):
     bad, y0 = [], w.y0
-    passable = {0} | {i for i, s in enumerate(w.palette) if s.split("[")[0] in (
-        "minecraft:short_grass", "minecraft:fern", "minecraft:rail", "minecraft:water")}
+    from zworld.reach import passable_ids
+    passable = set(int(i) for i in passable_ids(w))
 
     def standable(pos, ident):
         x, y, z = pos
