@@ -1,0 +1,540 @@
+{
+ "library": "SPILLWAY / ZODIAC industrial material library",
+ "version": 1,
+ "generator": "tools/materials/build_materials.py",
+ "colour_space": {
+  "albedo": "sRGB",
+  "normal": "linear",
+  "orm": "linear"
+ },
+ "materials": [
+  {
+   "id": "concrete_cast_aged",
+   "category": "mineral",
+   "files": {
+    "albedo": "concrete_cast_aged/concrete_cast_aged_albedo.png",
+    "height": "concrete_cast_aged/concrete_cast_aged_height.png",
+    "normal": "concrete_cast_aged/concrete_cast_aged_normal.png",
+    "orm": "concrete_cast_aged/concrete_cast_aged_orm.png"
+   },
+   "resolution": [
+    1024,
+    1024
+   ],
+   "tile_size_m": [
+    2.0,
+    2.0
+   ],
+   "intended_use": "dam face, powerhouse walls, retaining walls, plinths",
+   "pbr_notes": "board-formed, 125 mm boards, tie holes (half plugged), lift joint at 1.25 m with lime bleed and wet tracks; roughness 0.8-0.95",
+   "base_colour": "mid grey, slightly warm",
+   "mean_albedo_srgb": [
+    119,
+    117,
+    110
+   ],
+   "normal_convention": "OpenGL (+Y up), tangent space",
+   "orm": "R=AO G=roughness B=metallic",
+   "transmission": false,
+   "tileable_axes": "xy",
+   "periodic_by_design": true
+  },
+  {
+   "id": "concrete_spalled",
+   "category": "mineral",
+   "files": {
+    "albedo": "concrete_spalled/concrete_spalled_albedo.png",
+    "height": "concrete_spalled/concrete_spalled_height.png",
+    "normal": "concrete_spalled/concrete_spalled_normal.png",
+    "orm": "concrete_spalled/concrete_spalled_orm.png"
+   },
+   "resolution": [
+    1024,
+    1024
+   ],
+   "tile_size_m": [
+    2.0,
+    2.0
+   ],
+   "intended_use": "damaged walls and slabs, penstock gallery, spillway piers",
+   "pbr_notes": "spalls with fractured aggregate, exposed rebar (30/42 mm cover), rust run-off, efflorescence at rims; height range 52 mm",
+   "base_colour": "grey with rust-orange bars and pale spalls",
+   "mean_albedo_srgb": [
+    124,
+    119,
+    111
+   ],
+   "normal_convention": "OpenGL (+Y up), tangent space",
+   "orm": "R=AO G=roughness B=metallic",
+   "transmission": false,
+   "tileable_axes": "xy",
+   "periodic_by_design": false
+  },
+  {
+   "id": "paint_steel_reseda_worn",
+   "category": "painted_metal",
+   "files": {
+    "albedo": "paint_steel_reseda_worn/paint_steel_reseda_worn_albedo.png",
+    "height": "paint_steel_reseda_worn/paint_steel_reseda_worn_height.png",
+    "normal": "paint_steel_reseda_worn/paint_steel_reseda_worn_normal.png",
+    "orm": "paint_steel_reseda_worn/paint_steel_reseda_worn_orm.png"
+   },
+   "resolution": [
+    1024,
+    1024
+   ],
+   "tile_size_m": [
+    1.0,
+    1.0
+   ],
+   "intended_use": "machine housings, generator enclosures, gates, door leaves, railings",
+   "pbr_notes": "reseda machine enamel over red-oxide primer over steel; chips follow edges, rivets and seams (exposure-driven); rust bleeds downward; satin, roughness 0.4-0.6; bare steel patches metallic=1",
+   "base_colour": "grey-green (82,97,78)",
+   "mean_albedo_srgb": [
+    86,
+    95,
+    76
+   ],
+   "normal_convention": "OpenGL (+Y up), tangent space",
+   "orm": "R=AO G=roughness B=metallic",
+   "transmission": false,
+   "tileable_axes": "xy",
+   "periodic_by_design": true
+  },
+  {
+   "id": "paint_steel_ivory_worn",
+   "category": "painted_metal",
+   "files": {
+    "albedo": "paint_steel_ivory_worn/paint_steel_ivory_worn_albedo.png",
+    "height": "paint_steel_ivory_worn/paint_steel_ivory_worn_height.png",
+    "normal": "paint_steel_ivory_worn/paint_steel_ivory_worn_normal.png",
+    "orm": "paint_steel_ivory_worn/paint_steel_ivory_worn_orm.png"
+   },
+   "resolution": [
+    1024,
+    1024
+   ],
+   "tile_size_m": [
+    1.0,
+    1.0
+   ],
+   "intended_use": "instrument panels, control desks, relay cabinets, cream enamel covers",
+   "pbr_notes": "ivory enamel yellowed with age, crazed, corner screws with grease halos, butt gaps; chips reveal older reseda coat then primer",
+   "base_colour": "cream/ivory (205,198,170)",
+   "mean_albedo_srgb": [
+    194,
+    185,
+    156
+   ],
+   "normal_convention": "OpenGL (+Y up), tangent space",
+   "orm": "R=AO G=roughness B=metallic",
+   "transmission": false,
+   "tileable_axes": "xy",
+   "periodic_by_design": true
+  },
+  {
+   "id": "steel_rust_heavy",
+   "category": "metal",
+   "files": {
+    "albedo": "steel_rust_heavy/steel_rust_heavy_albedo.png",
+    "height": "steel_rust_heavy/steel_rust_heavy_height.png",
+    "normal": "steel_rust_heavy/steel_rust_heavy_normal.png",
+    "orm": "steel_rust_heavy/steel_rust_heavy_orm.png"
+   },
+   "resolution": [
+    1024,
+    1024
+   ],
+   "tile_size_m": [
+    1.0,
+    1.0
+   ],
+   "intended_use": "stripped/exposed plate, neglected pipework, gate leaves, tanks",
+   "pbr_notes": "blistered rust scale, flaked pits, remnants of green paint, run-off; roughness 0.85-0.98; metallic only on bare patches",
+   "base_colour": "oxide orange-brown",
+   "mean_albedo_srgb": [
+    98,
+    66,
+    47
+   ],
+   "normal_convention": "OpenGL (+Y up), tangent space",
+   "orm": "R=AO G=roughness B=metallic",
+   "transmission": false,
+   "tileable_axes": "xy",
+   "periodic_by_design": false
+  },
+  {
+   "id": "steel_galvanised",
+   "category": "metal",
+   "files": {
+    "albedo": "steel_galvanised/steel_galvanised_albedo.png",
+    "height": "steel_galvanised/steel_galvanised_height.png",
+    "normal": "steel_galvanised/steel_galvanised_normal.png",
+    "orm": "steel_galvanised/steel_galvanised_orm.png"
+   },
+   "resolution": [
+    1024,
+    1024
+   ],
+   "tile_size_m": [
+    1.0,
+    1.0
+   ],
+   "intended_use": "cable trays, ducts, roof sheet, galvanised cabinets, fixings",
+   "pbr_notes": "spangled zinc, white-rust bloom near moisture sources, scratches exposing steel with rust specks; metallic 1",
+   "base_colour": "light grey-blue",
+   "mean_albedo_srgb": [
+    153,
+    158,
+    160
+   ],
+   "normal_convention": "OpenGL (+Y up), tangent space",
+   "orm": "R=AO G=roughness B=metallic",
+   "transmission": false,
+   "tileable_axes": "xy",
+   "periodic_by_design": false
+  },
+  {
+   "id": "steel_checker_plate",
+   "category": "metal",
+   "files": {
+    "albedo": "steel_checker_plate/steel_checker_plate_albedo.png",
+    "height": "steel_checker_plate/steel_checker_plate_height.png",
+    "normal": "steel_checker_plate/steel_checker_plate_normal.png",
+    "orm": "steel_checker_plate/steel_checker_plate_orm.png"
+   },
+   "resolution": [
+    1024,
+    1024
+   ],
+   "tile_size_m": [
+    1.0,
+    1.0
+   ],
+   "intended_use": "walkway and platform floors, stair treads, catwalks",
+   "pbr_notes": "32 lugs/m (31 mm pitch), alternating 90 degree bars, lug crowns polished in walking lanes, grime in valleys; height 3 mm",
+   "base_colour": "dark steel with bright worn crowns",
+   "mean_albedo_srgb": [
+    65,
+    65,
+    63
+   ],
+   "normal_convention": "OpenGL (+Y up), tangent space",
+   "orm": "R=AO G=roughness B=metallic",
+   "transmission": false,
+   "tileable_axes": "xy",
+   "periodic_by_design": true
+  },
+  {
+   "id": "wood_planks_weathered",
+   "category": "wood",
+   "files": {
+    "albedo": "wood_planks_weathered/wood_planks_weathered_albedo.png",
+    "height": "wood_planks_weathered/wood_planks_weathered_height.png",
+    "normal": "wood_planks_weathered/wood_planks_weathered_normal.png",
+    "orm": "wood_planks_weathered/wood_planks_weathered_orm.png"
+   },
+   "resolution": [
+    1024,
+    1024
+   ],
+   "tile_size_m": [
+    1.0,
+    1.0
+   ],
+   "intended_use": "decking, pallets, site huts, shelving, crates",
+   "pbr_notes": "8 planks per metre (125 mm), staggered butt joints, nail heads, checks along grain, silver-grey weathering, damp mould low",
+   "base_colour": "grey-brown",
+   "mean_albedo_srgb": [
+    122,
+    108,
+    92
+   ],
+   "normal_convention": "OpenGL (+Y up), tangent space",
+   "orm": "R=AO G=roughness B=metallic",
+   "transmission": false,
+   "tileable_axes": "xy",
+   "periodic_by_design": true
+  },
+  {
+   "id": "rubber_black_worn",
+   "category": "rubber",
+   "files": {
+    "albedo": "rubber_black_worn/rubber_black_worn_albedo.png",
+    "height": "rubber_black_worn/rubber_black_worn_height.png",
+    "normal": "rubber_black_worn/rubber_black_worn_normal.png",
+    "orm": "rubber_black_worn/rubber_black_worn_orm.png"
+   },
+   "resolution": [
+    1024,
+    1024
+   ],
+   "tile_size_m": [
+    0.4,
+    0.4
+   ],
+   "intended_use": "stud floor mats, stair nosing, cable boots, gaskets",
+   "pbr_notes": "25 mm pitch round studs, worn flat and shiny in traffic zones, dust in valleys, one tear",
+   "base_colour": "near-black",
+   "mean_albedo_srgb": [
+    38,
+    38,
+    38
+   ],
+   "normal_convention": "OpenGL (+Y up), tangent space",
+   "orm": "R=AO G=roughness B=metallic",
+   "transmission": false,
+   "tileable_axes": "xy",
+   "periodic_by_design": true
+  },
+  {
+   "id": "glass_dirty",
+   "category": "glass",
+   "files": {
+    "albedo": "glass_dirty/glass_dirty_albedo.png",
+    "height": "glass_dirty/glass_dirty_height.png",
+    "normal": "glass_dirty/glass_dirty_normal.png",
+    "orm": "glass_dirty/glass_dirty_orm.png",
+    "transmission": "glass_dirty/glass_dirty_transmission.png"
+   },
+   "resolution": [
+    1024,
+    1024
+   ],
+   "tile_size_m": [
+    1.0,
+    1.0
+   ],
+   "intended_use": "window panes, instrument glazing, control-room glass",
+   "pbr_notes": "TRANSMISSIVE material: use albedo as tint/dirt colour, roughness from ORM, transmission weight from glass_dirty_transmission.png (1 = clear); dirt gathers toward the bottom edge, rain tracks wash clean lines, hand-wiped arc, dried water spots",
+   "base_colour": "pale green tint with brown dust",
+   "mean_albedo_srgb": [
+    147,
+    161,
+    151
+   ],
+   "normal_convention": "OpenGL (+Y up), tangent space",
+   "orm": "R=AO G=roughness B=metallic",
+   "transmission": true,
+   "tileable_axes": "xy",
+   "periodic_by_design": false
+  },
+  {
+   "id": "brick_red_weathered",
+   "category": "mineral",
+   "files": {
+    "albedo": "brick_red_weathered/brick_red_weathered_albedo.png",
+    "height": "brick_red_weathered/brick_red_weathered_height.png",
+    "normal": "brick_red_weathered/brick_red_weathered_normal.png",
+    "orm": "brick_red_weathered/brick_red_weathered_orm.png"
+   },
+   "resolution": [
+    1024,
+    1024
+   ],
+   "tile_size_m": [
+    1.0,
+    1.0
+   ],
+   "intended_use": "boiler house, workshops, settlement walls, chimneys",
+   "pbr_notes": "running bond, 4 bricks per metre, 14 courses; per-brick colour, recessed eroded mortar, efflorescence, sooty upper arrises washing down, spalled faces",
+   "base_colour": "red-brown with grey mortar",
+   "mean_albedo_srgb": [
+    143,
+    83,
+    66
+   ],
+   "normal_convention": "OpenGL (+Y up), tangent space",
+   "orm": "R=AO G=roughness B=metallic",
+   "transmission": false,
+   "tileable_axes": "xy",
+   "periodic_by_design": true
+  },
+  {
+   "id": "plaster_peeling",
+   "category": "mineral",
+   "files": {
+    "albedo": "plaster_peeling/plaster_peeling_albedo.png",
+    "height": "plaster_peeling/plaster_peeling_height.png",
+    "normal": "plaster_peeling/plaster_peeling_normal.png",
+    "orm": "plaster_peeling/plaster_peeling_orm.png"
+   },
+   "resolution": [
+    1024,
+    1024
+   ],
+   "tile_size_m": [
+    1.0,
+    1.0
+   ],
+   "intended_use": "interior walls of offices and corridors",
+   "pbr_notes": "pale green paint over older ochre coat over plaster over brick (same scale as brick_red_weathered); loss concentrated at the wall head where water enters; curled paint lips, salts at plaster edge",
+   "base_colour": "pale green-grey",
+   "mean_albedo_srgb": [
+    164,
+    156,
+    136
+   ],
+   "normal_convention": "OpenGL (+Y up), tangent space",
+   "orm": "R=AO G=roughness B=metallic",
+   "transmission": false,
+   "tileable_axes": "xy",
+   "periodic_by_design": false
+  },
+  {
+   "id": "asphalt_cracked",
+   "category": "mineral",
+   "files": {
+    "albedo": "asphalt_cracked/asphalt_cracked_albedo.png",
+    "height": "asphalt_cracked/asphalt_cracked_height.png",
+    "normal": "asphalt_cracked/asphalt_cracked_normal.png",
+    "orm": "asphalt_cracked/asphalt_cracked_orm.png"
+   },
+   "resolution": [
+    1024,
+    1024
+   ],
+   "tile_size_m": [
+    2.0,
+    2.0
+   ],
+   "intended_use": "roads, yards, parking, settlement lanes",
+   "pbr_notes": "aggregate speckle, wheel-path polish at x=0.33 m and x=0.76 of the tile, alligator cracking zone, 3 sealed patch repairs, pothole, oil stains",
+   "base_colour": "dark grey",
+   "mean_albedo_srgb": [
+    64,
+    64,
+    65
+   ],
+   "normal_convention": "OpenGL (+Y up), tangent space",
+   "orm": "R=AO G=roughness B=metallic",
+   "transmission": false,
+   "tileable_axes": "xy",
+   "periodic_by_design": false
+  },
+  {
+   "id": "floor_industrial_painted",
+   "category": "floor",
+   "files": {
+    "albedo": "floor_industrial_painted/floor_industrial_painted_albedo.png",
+    "height": "floor_industrial_painted/floor_industrial_painted_height.png",
+    "normal": "floor_industrial_painted/floor_industrial_painted_normal.png",
+    "orm": "floor_industrial_painted/floor_industrial_painted_orm.png"
+   },
+   "resolution": [
+    1024,
+    1024
+   ],
+   "tile_size_m": [
+    2.0,
+    2.0
+   ],
+   "intended_use": "machine hall floor, workshops, corridors",
+   "pbr_notes": "grey-green floor paint worn through to polished slab along two walking routes, yellow safety line eaten away where crossed, 1 m saw-cut joints with chipped arrises, forklift arcs, oil",
+   "base_colour": "grey-green over concrete",
+   "mean_albedo_srgb": [
+    101,
+    111,
+    94
+   ],
+   "normal_convention": "OpenGL (+Y up), tangent space",
+   "orm": "R=AO G=roughness B=metallic",
+   "transmission": false,
+   "tileable_axes": "xy",
+   "periodic_by_design": true
+  },
+  {
+   "id": "tile_ceramic_white_glazed",
+   "category": "ceramic",
+   "files": {
+    "albedo": "tile_ceramic_white_glazed/tile_ceramic_white_glazed_albedo.png",
+    "height": "tile_ceramic_white_glazed/tile_ceramic_white_glazed_height.png",
+    "normal": "tile_ceramic_white_glazed/tile_ceramic_white_glazed_normal.png",
+    "orm": "tile_ceramic_white_glazed/tile_ceramic_white_glazed_orm.png"
+   },
+   "resolution": [
+    1024,
+    1024
+   ],
+   "tile_size_m": [
+    0.9,
+    0.9
+   ],
+   "intended_use": "washrooms, laboratory, control-room dado, kitchen",
+   "pbr_notes": "6x6 tiles of 150 mm with 3 mm grout, crazing, corner chips (biscuit visible), two missing tiles, yellowed replacement tiles, grime in grout, rust trail from a bracket",
+   "base_colour": "white",
+   "mean_albedo_srgb": [
+    214,
+    212,
+    203
+   ],
+   "normal_convention": "OpenGL (+Y up), tangent space",
+   "orm": "R=AO G=roughness B=metallic",
+   "transmission": false,
+   "tileable_axes": "xy",
+   "periodic_by_design": true
+  },
+  {
+   "id": "terrazzo_floor",
+   "category": "floor",
+   "files": {
+    "albedo": "terrazzo_floor/terrazzo_floor_albedo.png",
+    "height": "terrazzo_floor/terrazzo_floor_height.png",
+    "normal": "terrazzo_floor/terrazzo_floor_normal.png",
+    "orm": "terrazzo_floor/terrazzo_floor_orm.png"
+   },
+   "resolution": [
+    1024,
+    1024
+   ],
+   "tile_size_m": [
+    1.0,
+    1.0
+   ],
+   "intended_use": "entrance hall, administration corridor, stair landings",
+   "pbr_notes": "cream matrix with three chip scales and five stone colours, brass divider strips on the 1 m grid, polish worn along a traffic path, one long crack",
+   "base_colour": "cream with green/terracotta/black chips",
+   "mean_albedo_srgb": [
+    175,
+    168,
+    151
+   ],
+   "normal_convention": "OpenGL (+Y up), tangent space",
+   "orm": "R=AO G=roughness B=metallic",
+   "transmission": false,
+   "tileable_axes": "xy",
+   "periodic_by_design": false
+  },
+  {
+   "id": "trim_industrial",
+   "category": "trim_sheet",
+   "files": {
+    "albedo": "trim_industrial/trim_industrial_albedo.png",
+    "height": "trim_industrial/trim_industrial_height.png",
+    "normal": "trim_industrial/trim_industrial_normal.png",
+    "orm": "trim_industrial/trim_industrial_orm.png"
+   },
+   "resolution": [
+    1024,
+    1024
+   ],
+   "tile_size_m": [
+    1.024,
+    1.024
+   ],
+   "intended_use": "hazard stripes, edge strips, bolt rows, gaskets, cable-tray rails, kick plates, door frames",
+   "pbr_notes": "8 bands of 128 px (1 px = 1 mm); tile in U only; see trim_industrial/trim_bands.json for V ranges; UV-map strips into one band, never cross bands",
+   "base_colour": "mixed",
+   "mean_albedo_srgb": [
+    103,
+    97,
+    85
+   ],
+   "normal_convention": "OpenGL (+Y up), tangent space",
+   "orm": "R=AO G=roughness B=metallic",
+   "transmission": false,
+   "tileable_axes": "x",
+   "periodic_by_design": true
+  }
+ ]
+}
