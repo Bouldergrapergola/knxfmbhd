@@ -1,0 +1,95 @@
+{
+ "id": "desk_office_a",
+ "file": "desk_office_a/desk_office_a.glb",
+ "bytes": 3809920,
+ "header": {
+  "magic": "glTF",
+  "version": 2,
+  "declared_length": 3809920,
+  "actual_length": 3809920,
+  "ok": true
+ },
+ "trimesh_reload": {
+  "ok": true,
+  "geometries": 5,
+  "vertices": 1422,
+  "triangles": 856,
+  "has_uv": true,
+  "bounds_min": [
+   -0.7,
+   0.0,
+   -0.35
+  ],
+  "bounds_max": [
+   0.7,
+   0.75,
+   0.6
+  ]
+ },
+ "attributes": [
+  "NORMAL",
+  "POSITION",
+  "TEXCOORD_0"
+ ],
+ "required_attributes_present": true,
+ "materials": 1,
+ "textures": 3,
+ "images": 3,
+ "double_sided": false,
+ "triangles": 856,
+ "vertices": 1422,
+ "dimensions_m": {
+  "width_x_m": 1.4,
+  "depth_y_m": 0.95,
+  "height_z_m": 0.75
+ },
+ "uv": {
+  "method": "strict-inside pixel-centre raster of every triangle at 2048x2048; a pixel claimed by 2 different triangles = overlap",
+  "overlapping_pixels": 0,
+  "covered_pixels": 3659897,
+  "overlap_fraction": 0.0,
+  "result": "PASS",
+  "mirrored_triangles": 0,
+  "degenerate_uv_triangles": 0,
+  "texel_density_px_per_m_1024": {
+   "min": 60.3,
+   "p10": 100.0,
+   "median": 170.0,
+   "p90": 354.4,
+   "max": 354.6
+  },
+  "uv_stretch_ratio_area_weighted": {
+   "median": 1.002,
+   "p95": 1.097
+  },
+  "texel_density_area_weighted_px_per_m_1024": {
+   "p10": 166.2,
+   "median": 332.0,
+   "p90": 332.6
+  },
+  "uv_stretch_ratio": {
+   "median": 1.087,
+   "p95": 6.968,
+   "max": 13.754
+  }
+ },
+ "texture_sizes_px": {
+  "albedo": [
+   1024,
+   1024
+  ],
+  "normal": [
+   1024,
+   1024
+  ],
+  "orm": [
+   1024,
+   1024
+  ]
+ },
+ "object_count": 5,
+ "pass": true,
+ "flipped_vs_normals": 0,
+ "bake_s": 18.7,
+ "blender_s": 97.9
+}

@@ -1,0 +1,95 @@
+{
+ "id": "workbench_steel_a",
+ "file": "workbench_steel_a/workbench_steel_a.glb",
+ "bytes": 3728784,
+ "header": {
+  "magic": "glTF",
+  "version": 2,
+  "declared_length": 3728784,
+  "actual_length": 3728784,
+  "ok": true
+ },
+ "trimesh_reload": {
+  "ok": true,
+  "geometries": 11,
+  "vertices": 4315,
+  "triangles": 2580,
+  "has_uv": true,
+  "bounds_min": [
+   -1.0,
+   0.0,
+   -0.4
+  ],
+  "bounds_max": [
+   1.0,
+   1.005,
+   0.628
+  ]
+ },
+ "attributes": [
+  "NORMAL",
+  "POSITION",
+  "TEXCOORD_0"
+ ],
+ "required_attributes_present": true,
+ "materials": 1,
+ "textures": 3,
+ "images": 3,
+ "double_sided": false,
+ "triangles": 2580,
+ "vertices": 4315,
+ "dimensions_m": {
+  "width_x_m": 2.0,
+  "depth_y_m": 1.028,
+  "height_z_m": 1.005
+ },
+ "uv": {
+  "method": "strict-inside pixel-centre raster of every triangle at 2048x2048; a pixel claimed by 2 different triangles = overlap",
+  "overlapping_pixels": 0,
+  "covered_pixels": 3565357,
+  "overlap_fraction": 0.0,
+  "result": "PASS",
+  "mirrored_triangles": 0,
+  "degenerate_uv_triangles": 0,
+  "texel_density_px_per_m_1024": {
+   "min": 54.8,
+   "p10": 83.5,
+   "median": 149.1,
+   "p90": 283.8,
+   "max": 569.0
+  },
+  "uv_stretch_ratio_area_weighted": {
+   "median": 1.001,
+   "p95": 1.097
+  },
+  "texel_density_area_weighted_px_per_m_1024": {
+   "p10": 156.2,
+   "median": 276.1,
+   "p90": 276.5
+  },
+  "uv_stretch_ratio": {
+   "median": 1.138,
+   "p95": 20.789,
+   "max": 39.987
+  }
+ },
+ "texture_sizes_px": {
+  "albedo": [
+   1024,
+   1024
+  ],
+  "normal": [
+   1024,
+   1024
+  ],
+  "orm": [
+   1024,
+   1024
+  ]
+ },
+ "object_count": 11,
+ "pass": true,
+ "flipped_vs_normals": 0,
+ "bake_s": 19.2,
+ "blender_s": 101.3
+}
